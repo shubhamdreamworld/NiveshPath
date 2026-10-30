@@ -1,0 +1,1153 @@
+{
+  "formatVersion": 1,
+  "database": {
+    "version": 1,
+    "identityHash": "790a8398583576e236dc748b52a5f840",
+    "entities": [
+      {
+        "tableName": "profile",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` INTEGER NOT NULL, `age` INTEGER NOT NULL, `monthlyTakeHome` REAL NOT NULL, `dependants` INTEGER NOT NULL, `basicDaMonthly` REAL NOT NULL, `hraMonthly` REAL NOT NULL, `riskBand` INTEGER NOT NULL, `riskAnswersJson` TEXT NOT NULL, `horizonYears` INTEGER NOT NULL, `incomeStability` INTEGER NOT NULL, `hasTermCover` INTEGER NOT NULL, `hasHealthCover` INTEGER NOT NULL, `riskTakenAt` INTEGER NOT NULL, `createdAt` INTEGER NOT NULL, PRIMARY KEY(`id`))",
+        "fields": [
+          {
+            "fieldPath": "id",
+            "columnName": "id",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "age",
+            "columnName": "age",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "monthlyTakeHome",
+            "columnName": "monthlyTakeHome",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "dependants",
+            "columnName": "dependants",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "basicDaMonthly",
+            "columnName": "basicDaMonthly",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "hraMonthly",
+            "columnName": "hraMonthly",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "riskBand",
+            "columnName": "riskBand",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "riskAnswersJson",
+            "columnName": "riskAnswersJson",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "horizonYears",
+            "columnName": "horizonYears",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "incomeStability",
+            "columnName": "incomeStability",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "hasTermCover",
+            "columnName": "hasTermCover",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "hasHealthCover",
+            "columnName": "hasHealthCover",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "riskTakenAt",
+            "columnName": "riskTakenAt",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "createdAt",
+            "columnName": "createdAt",
+            "affinity": "INTEGER",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "id"
+          ]
+        }
+      },
+      {
+        "tableName": "cashflow",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` INTEGER NOT NULL, `takeHome` REAL NOT NULL, `fixedOutgoings` REAL NOT NULL, `variableEstimate` REAL NOT NULL, `essentialExpenses` REAL NOT NULL, `emergencyFundBalance` REAL NOT NULL, `emergencyMonths` INTEGER NOT NULL, `updatedAt` INTEGER NOT NULL, PRIMARY KEY(`id`))",
+        "fields": [
+          {
+            "fieldPath": "id",
+            "columnName": "id",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "takeHome",
+            "columnName": "takeHome",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "fixedOutgoings",
+            "columnName": "fixedOutgoings",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "variableEstimate",
+            "columnName": "variableEstimate",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "essentialExpenses",
+            "columnName": "essentialExpenses",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "emergencyFundBalance",
+            "columnName": "emergencyFundBalance",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "emergencyMonths",
+            "columnName": "emergencyMonths",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "updatedAt",
+            "columnName": "updatedAt",
+            "affinity": "INTEGER",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "id"
+          ]
+        }
+      },
+      {
+        "tableName": "loans",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, `name` TEXT NOT NULL, `type` TEXT NOT NULL, `principal` REAL NOT NULL, `ratePct` REAL NOT NULL, `tenureMonths` INTEGER NOT NULL, `startEpochDay` INTEGER NOT NULL, `emi` REAL NOT NULL, `isSelfOccupiedHome` INTEGER NOT NULL)",
+        "fields": [
+          {
+            "fieldPath": "id",
+            "columnName": "id",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "name",
+            "columnName": "name",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "type",
+            "columnName": "type",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "principal",
+            "columnName": "principal",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "ratePct",
+            "columnName": "ratePct",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "tenureMonths",
+            "columnName": "tenureMonths",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "startEpochDay",
+            "columnName": "startEpochDay",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "emi",
+            "columnName": "emi",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "isSelfOccupiedHome",
+            "columnName": "isSelfOccupiedHome",
+            "affinity": "INTEGER",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": true,
+          "columnNames": [
+            "id"
+          ]
+        }
+      },
+      {
+        "tableName": "goals",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, `type` TEXT NOT NULL, `name` TEXT NOT NULL, `targetAmountToday` REAL NOT NULL, `targetEpochDay` INTEGER NOT NULL, `inflationPct` REAL NOT NULL, `existingSavings` REAL NOT NULL, `plannedMonthly` REAL NOT NULL, `stepUpPct` REAL NOT NULL, `equityShare` REAL NOT NULL, `priority` INTEGER NOT NULL, `status` TEXT NOT NULL, `monthlyExpensesToday` REAL NOT NULL, `swrPct` REAL NOT NULL, `createdAt` INTEGER NOT NULL)",
+        "fields": [
+          {
+            "fieldPath": "id",
+            "columnName": "id",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "type",
+            "columnName": "type",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "name",
+            "columnName": "name",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "targetAmountToday",
+            "columnName": "targetAmountToday",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "targetEpochDay",
+            "columnName": "targetEpochDay",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "inflationPct",
+            "columnName": "inflationPct",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "existingSavings",
+            "columnName": "existingSavings",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "plannedMonthly",
+            "columnName": "plannedMonthly",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "stepUpPct",
+            "columnName": "stepUpPct",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "equityShare",
+            "columnName": "equityShare",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "priority",
+            "columnName": "priority",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "status",
+            "columnName": "status",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "monthlyExpensesToday",
+            "columnName": "monthlyExpensesToday",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "swrPct",
+            "columnName": "swrPct",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "createdAt",
+            "columnName": "createdAt",
+            "affinity": "INTEGER",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": true,
+          "columnNames": [
+            "id"
+          ]
+        }
+      },
+      {
+        "tableName": "contributions",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, `goalId` INTEGER NOT NULL, `amount` REAL NOT NULL, `epochDay` INTEGER NOT NULL, `note` TEXT NOT NULL)",
+        "fields": [
+          {
+            "fieldPath": "id",
+            "columnName": "id",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "goalId",
+            "columnName": "goalId",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "amount",
+            "columnName": "amount",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "epochDay",
+            "columnName": "epochDay",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "note",
+            "columnName": "note",
+            "affinity": "TEXT",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": true,
+          "columnNames": [
+            "id"
+          ]
+        },
+        "indices": [
+          {
+            "name": "index_contributions_goalId",
+            "unique": false,
+            "columnNames": [
+              "goalId"
+            ],
+            "orders": [],
+            "createSql": "CREATE INDEX IF NOT EXISTS `index_contributions_goalId` ON `${TABLE_NAME}` (`goalId`)"
+          }
+        ]
+      },
+      {
+        "tableName": "holdings",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, `name` TEXT NOT NULL, `kind` TEXT NOT NULL, `assetClass` TEXT NOT NULL, `categoryId` TEXT, `isUnitised` INTEGER NOT NULL, `latestPrice` REAL, `priceAsOfEpochDay` INTEGER, `manualValue` REAL, `valueAsOfEpochDay` INTEGER, `terPct` REAL, `goalId` INTEGER, `isLiability` INTEGER NOT NULL, `folio` TEXT, `isin` TEXT, `notes` TEXT NOT NULL, `createdAt` INTEGER NOT NULL)",
+        "fields": [
+          {
+            "fieldPath": "id",
+            "columnName": "id",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "name",
+            "columnName": "name",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "kind",
+            "columnName": "kind",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "assetClass",
+            "columnName": "assetClass",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "categoryId",
+            "columnName": "categoryId",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "isUnitised",
+            "columnName": "isUnitised",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "latestPrice",
+            "columnName": "latestPrice",
+            "affinity": "REAL"
+          },
+          {
+            "fieldPath": "priceAsOfEpochDay",
+            "columnName": "priceAsOfEpochDay",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "manualValue",
+            "columnName": "manualValue",
+            "affinity": "REAL"
+          },
+          {
+            "fieldPath": "valueAsOfEpochDay",
+            "columnName": "valueAsOfEpochDay",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "terPct",
+            "columnName": "terPct",
+            "affinity": "REAL"
+          },
+          {
+            "fieldPath": "goalId",
+            "columnName": "goalId",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "isLiability",
+            "columnName": "isLiability",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "folio",
+            "columnName": "folio",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "isin",
+            "columnName": "isin",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "notes",
+            "columnName": "notes",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "createdAt",
+            "columnName": "createdAt",
+            "affinity": "INTEGER",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": true,
+          "columnNames": [
+            "id"
+          ]
+        },
+        "indices": [
+          {
+            "name": "index_holdings_goalId",
+            "unique": false,
+            "columnNames": [
+              "goalId"
+            ],
+            "orders": [],
+            "createSql": "CREATE INDEX IF NOT EXISTS `index_holdings_goalId` ON `${TABLE_NAME}` (`goalId`)"
+          }
+        ]
+      },
+      {
+        "tableName": "transactions",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, `holdingId` INTEGER NOT NULL, `type` TEXT NOT NULL, `epochDay` INTEGER NOT NULL, `units` REAL NOT NULL, `pricePerUnit` REAL NOT NULL, `amount` REAL NOT NULL, `source` TEXT NOT NULL, `importBatchId` INTEGER, `note` TEXT NOT NULL)",
+        "fields": [
+          {
+            "fieldPath": "id",
+            "columnName": "id",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "holdingId",
+            "columnName": "holdingId",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "type",
+            "columnName": "type",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "epochDay",
+            "columnName": "epochDay",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "units",
+            "columnName": "units",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "pricePerUnit",
+            "columnName": "pricePerUnit",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "amount",
+            "columnName": "amount",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "source",
+            "columnName": "source",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "importBatchId",
+            "columnName": "importBatchId",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "note",
+            "columnName": "note",
+            "affinity": "TEXT",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": true,
+          "columnNames": [
+            "id"
+          ]
+        },
+        "indices": [
+          {
+            "name": "index_transactions_holdingId",
+            "unique": false,
+            "columnNames": [
+              "holdingId"
+            ],
+            "orders": [],
+            "createSql": "CREATE INDEX IF NOT EXISTS `index_transactions_holdingId` ON `${TABLE_NAME}` (`holdingId`)"
+          },
+          {
+            "name": "index_transactions_importBatchId",
+            "unique": false,
+            "columnNames": [
+              "importBatchId"
+            ],
+            "orders": [],
+            "createSql": "CREATE INDEX IF NOT EXISTS `index_transactions_importBatchId` ON `${TABLE_NAME}` (`importBatchId`)"
+          }
+        ]
+      },
+      {
+        "tableName": "nav_entries",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, `holdingId` INTEGER NOT NULL, `price` REAL NOT NULL, `asOfEpochDay` INTEGER NOT NULL)",
+        "fields": [
+          {
+            "fieldPath": "id",
+            "columnName": "id",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "holdingId",
+            "columnName": "holdingId",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "price",
+            "columnName": "price",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "asOfEpochDay",
+            "columnName": "asOfEpochDay",
+            "affinity": "INTEGER",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": true,
+          "columnNames": [
+            "id"
+          ]
+        },
+        "indices": [
+          {
+            "name": "index_nav_entries_holdingId",
+            "unique": false,
+            "columnNames": [
+              "holdingId"
+            ],
+            "orders": [],
+            "createSql": "CREATE INDEX IF NOT EXISTS `index_nav_entries_holdingId` ON `${TABLE_NAME}` (`holdingId`)"
+          }
+        ]
+      },
+      {
+        "tableName": "net_worth_snapshots",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`month` TEXT NOT NULL, `assets` REAL NOT NULL, `liabilities` REAL NOT NULL, `equity` REAL NOT NULL, `debt` REAL NOT NULL, `cash` REAL NOT NULL, `gold` REAL NOT NULL, `realEstate` REAL NOT NULL, `retirement` REAL NOT NULL, `other` REAL NOT NULL, `createdAt` INTEGER NOT NULL, PRIMARY KEY(`month`))",
+        "fields": [
+          {
+            "fieldPath": "month",
+            "columnName": "month",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "assets",
+            "columnName": "assets",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "liabilities",
+            "columnName": "liabilities",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "equity",
+            "columnName": "equity",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "debt",
+            "columnName": "debt",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "cash",
+            "columnName": "cash",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "gold",
+            "columnName": "gold",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "realEstate",
+            "columnName": "realEstate",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "retirement",
+            "columnName": "retirement",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "other",
+            "columnName": "other",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "createdAt",
+            "columnName": "createdAt",
+            "affinity": "INTEGER",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "month"
+          ]
+        }
+      },
+      {
+        "tableName": "tax_profiles",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`fiscalYear` TEXT NOT NULL, `ageBand` TEXT NOT NULL, `isSalaried` INTEGER NOT NULL, `grossSalary` REAL NOT NULL, `basicDaAnnual` REAL NOT NULL, `hraReceivedAnnual` REAL NOT NULL, `rentPaidAnnual` REAL NOT NULL, `livesInMetro` INTEGER NOT NULL, `otherIncome` REAL NOT NULL, `deduction80C` REAL NOT NULL, `deduction80CCD1B` REAL NOT NULL, `deduction80DSelf` REAL NOT NULL, `selfOrSpouseSenior` INTEGER NOT NULL, `deduction80DParents` REAL NOT NULL, `parentsSenior` INTEGER NOT NULL, `homeLoanInterestSelfOccupied` REAL NOT NULL, `homeLoanInterestLetOut` REAL NOT NULL, `employerNps80CCD2` REAL NOT NULL, `deduction80TTA` REAL NOT NULL, `otherOldRegimeDeductions` REAL NOT NULL, `stcg111A` REAL NOT NULL, `ltcg112A` REAL NOT NULL, `ltcgOther125` REAL NOT NULL, `updatedAt` INTEGER NOT NULL, PRIMARY KEY(`fiscalYear`))",
+        "fields": [
+          {
+            "fieldPath": "fiscalYear",
+            "columnName": "fiscalYear",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "ageBand",
+            "columnName": "ageBand",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "isSalaried",
+            "columnName": "isSalaried",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "grossSalary",
+            "columnName": "grossSalary",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "basicDaAnnual",
+            "columnName": "basicDaAnnual",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "hraReceivedAnnual",
+            "columnName": "hraReceivedAnnual",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "rentPaidAnnual",
+            "columnName": "rentPaidAnnual",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "livesInMetro",
+            "columnName": "livesInMetro",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "otherIncome",
+            "columnName": "otherIncome",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "deduction80C",
+            "columnName": "deduction80C",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "deduction80CCD1B",
+            "columnName": "deduction80CCD1B",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "deduction80DSelf",
+            "columnName": "deduction80DSelf",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "selfOrSpouseSenior",
+            "columnName": "selfOrSpouseSenior",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "deduction80DParents",
+            "columnName": "deduction80DParents",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "parentsSenior",
+            "columnName": "parentsSenior",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "homeLoanInterestSelfOccupied",
+            "columnName": "homeLoanInterestSelfOccupied",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "homeLoanInterestLetOut",
+            "columnName": "homeLoanInterestLetOut",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "employerNps80CCD2",
+            "columnName": "employerNps80CCD2",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "deduction80TTA",
+            "columnName": "deduction80TTA",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "otherOldRegimeDeductions",
+            "columnName": "otherOldRegimeDeductions",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "stcg111A",
+            "columnName": "stcg111A",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "ltcg112A",
+            "columnName": "ltcg112A",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "ltcgOther125",
+            "columnName": "ltcgOther125",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "updatedAt",
+            "columnName": "updatedAt",
+            "affinity": "INTEGER",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "fiscalYear"
+          ]
+        }
+      },
+      {
+        "tableName": "lesson_progress",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`lessonId` TEXT NOT NULL, `status` TEXT NOT NULL, `startedAt` INTEGER, `completedAt` INTEGER, `bestScorePct` INTEGER NOT NULL, `nextReviewAt` INTEGER, `repetitions` INTEGER NOT NULL, `intervalDays` INTEGER NOT NULL, `ease` REAL NOT NULL, `pairedActionDoneAt` INTEGER, PRIMARY KEY(`lessonId`))",
+        "fields": [
+          {
+            "fieldPath": "lessonId",
+            "columnName": "lessonId",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "status",
+            "columnName": "status",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "startedAt",
+            "columnName": "startedAt",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "completedAt",
+            "columnName": "completedAt",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "bestScorePct",
+            "columnName": "bestScorePct",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "nextReviewAt",
+            "columnName": "nextReviewAt",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "repetitions",
+            "columnName": "repetitions",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "intervalDays",
+            "columnName": "intervalDays",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "ease",
+            "columnName": "ease",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "pairedActionDoneAt",
+            "columnName": "pairedActionDoneAt",
+            "affinity": "INTEGER"
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "lessonId"
+          ]
+        }
+      },
+      {
+        "tableName": "quiz_results",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, `lessonId` TEXT NOT NULL, `attemptAt` INTEGER NOT NULL, `correct` INTEGER NOT NULL, `total` INTEGER NOT NULL, `isReview` INTEGER NOT NULL)",
+        "fields": [
+          {
+            "fieldPath": "id",
+            "columnName": "id",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "lessonId",
+            "columnName": "lessonId",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "attemptAt",
+            "columnName": "attemptAt",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "correct",
+            "columnName": "correct",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "total",
+            "columnName": "total",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "isReview",
+            "columnName": "isReview",
+            "affinity": "INTEGER",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": true,
+          "columnNames": [
+            "id"
+          ]
+        },
+        "indices": [
+          {
+            "name": "index_quiz_results_lessonId",
+            "unique": false,
+            "columnNames": [
+              "lessonId"
+            ],
+            "orders": [],
+            "createSql": "CREATE INDEX IF NOT EXISTS `index_quiz_results_lessonId` ON `${TABLE_NAME}` (`lessonId`)"
+          }
+        ]
+      },
+      {
+        "tableName": "reminders",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, `type` TEXT NOT NULL, `title` TEXT NOT NULL, `intervalDays` INTEGER NOT NULL, `nextFireAtEpochDay` INTEGER NOT NULL, `enabled` INTEGER NOT NULL, `lastFiredAtEpochDay` INTEGER, `note` TEXT NOT NULL)",
+        "fields": [
+          {
+            "fieldPath": "id",
+            "columnName": "id",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "type",
+            "columnName": "type",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "title",
+            "columnName": "title",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "intervalDays",
+            "columnName": "intervalDays",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "nextFireAtEpochDay",
+            "columnName": "nextFireAtEpochDay",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "enabled",
+            "columnName": "enabled",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "lastFiredAtEpochDay",
+            "columnName": "lastFiredAtEpochDay",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "note",
+            "columnName": "note",
+            "affinity": "TEXT",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": true,
+          "columnNames": [
+            "id"
+          ]
+        }
+      },
+      {
+        "tableName": "import_batches",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, `importedAt` INTEGER NOT NULL, `layout` TEXT NOT NULL, `statementEpochDay` INTEGER, `rowCount` INTEGER NOT NULL, `duplicatesSkipped` INTEGER NOT NULL, `skippedRows` INTEGER NOT NULL, `fileName` TEXT NOT NULL)",
+        "fields": [
+          {
+            "fieldPath": "id",
+            "columnName": "id",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "importedAt",
+            "columnName": "importedAt",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "layout",
+            "columnName": "layout",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "statementEpochDay",
+            "columnName": "statementEpochDay",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "rowCount",
+            "columnName": "rowCount",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "duplicatesSkipped",
+            "columnName": "duplicatesSkipped",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "skippedRows",
+            "columnName": "skippedRows",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "fileName",
+            "columnName": "fileName",
+            "affinity": "TEXT",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": true,
+          "columnNames": [
+            "id"
+          ]
+        }
+      },
+      {
+        "tableName": "checklist_state",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`itemId` TEXT NOT NULL, `checked` INTEGER NOT NULL, `updatedAt` INTEGER NOT NULL, PRIMARY KEY(`itemId`))",
+        "fields": [
+          {
+            "fieldPath": "itemId",
+            "columnName": "itemId",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "checked",
+            "columnName": "checked",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "updatedAt",
+            "columnName": "updatedAt",
+            "affinity": "INTEGER",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "itemId"
+          ]
+        }
+      }
+    ],
+    "setupQueries": [
+      "CREATE TABLE IF NOT EXISTS room_master_table (id INTEGER PRIMARY KEY,identity_hash TEXT)",
+      "INSERT OR REPLACE INTO room_master_table (id,identity_hash) VALUES(42, '790a8398583576e236dc748b52a5f840')"
+    ]
+  }
+}

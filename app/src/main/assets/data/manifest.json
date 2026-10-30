@@ -1,0 +1,16 @@
+{
+  "datasetVersion": "2026Q4.1",
+  "appVersionMin": "1.0.0",
+  "asOfDate": "2026-10-23",
+  "assets": [
+    {"name": "rulepacks/FY2025-26.json", "asOf": "2026-10-23", "cadenceDays": 365, "sources": ["https://cleartax.in/s/income-tax-slabs", "https://cleartax.in/s/long-term-capital-gains-ltcg-tax", "https://cleartax.in/s/tds-rate-chart"]},
+    {"name": "rulepacks/FY2026-27.json", "asOf": "2026-10-23", "cadenceDays": 365, "sources": ["https://cleartax.in/s/income-tax-slabs", "https://razorpay.com/learn/union-budget-2026-27-new-tax-rules-highlights-and-more/", "https://www.sahi.com/blogs/ltcg-tax-mutual-funds-stocks-budget-2026", "https://www.tatamutualfund.com/blogs/post-budget-2026-new-tax-map-equity-investors"]},
+    {"name": "instruments.json", "asOf": "2026-10-01", "cadenceDays": 100, "sources": ["https://www.outlookmoney.com/retirement/pension/small-savings-rates-unchanged-ppf-at-710-per-cent-nsc-at-770-per-cent", "https://cleartax.in/s/post-office-saving-schemes", "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63065", "https://npstrust.org.in/about-msf", "https://www.rbi.org.in/Scripts/FAQView.aspx?Id=145"]},
+    {"name": "market_context.json", "asOf": "2026-10-23", "cadenceDays": 120, "sources": ["https://www.rbi.org.in/", "https://www.mospi.gov.in/", "https://www.amfiindia.com/mutual-fund", "https://www.cdslindia.com/", "https://www.nsdl.com/about-us/statistics"]},
+    {"name": "mf_categories.json", "asOf": "2017-10-06", "cadenceDays": 200, "sources": ["https://taxguru.in/sebi/categorization-rationalization-mutual-fund-schemes.html"]},
+    {"name": "templates.json", "asOf": "2026-10-23", "cadenceDays": 365, "sources": ["https://www.basunivesh.com/safe-withdrawal-rate-india/"]},
+    {"name": "checklists.json", "asOf": "2026-10-23", "cadenceDays": 365, "sources": ["https://investor.sebi.gov.in/", "https://www.sebi.gov.in/sebi_data/attachdocs/1358779330956.pdf"]},
+    {"name": "disclaimers.json", "asOf": "2026-10-23", "cadenceDays": 365, "sources": []},
+    {"name": "curriculum/manifest.json", "asOf": "2026-10-23", "cadenceDays": 365, "sources": ["https://zerodha.com/varsity/modules/", "https://www.nism.ac.in/curriculum-investment-adviser-level-1"]}
+  ]
+}

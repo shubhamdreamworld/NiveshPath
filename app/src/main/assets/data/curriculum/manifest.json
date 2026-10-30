@@ -1,0 +1,20 @@
+{
+  "contentVersion": "2026.10",
+  "languages": ["en", "hi"],
+  "levelFiles": ["levels/level0.json", "levels/level1.json", "levels/level2.json", "levels/level3.json", "levels/level4.json", "levels/level5.json"],
+  "diagnostic": {
+    "items": [
+      {"id": "D1", "skill": "COMPOUND_INTEREST", "q": {"en": "₹10,000 earns 10% a year, compounded. After 2 years you have…", "hi": "₹10,000 पर 10% वार्षिक चक्रवृद्धि ब्याज मिलता है। 2 साल बाद आपके पास होंगे…"}, "options": [{"en": "₹12,000", "hi": "₹12,000"}, {"en": "₹12,100", "hi": "₹12,100"}, {"en": "₹11,000", "hi": "₹11,000"}], "answer": 1},
+      {"id": "D2", "skill": "INFLATION", "q": {"en": "If prices rise 6% a year and your savings earn 4%, your purchasing power…", "hi": "अगर कीमतें 6% बढ़ें और बचत पर 4% मिले, तो आपकी खरीद-शक्ति…"}, "options": [{"en": "Rises", "hi": "बढ़ती है"}, {"en": "Stays the same", "hi": "वैसी ही रहती है"}, {"en": "Falls", "hi": "घटती है"}], "answer": 2},
+      {"id": "D3", "skill": "EMERGENCY_FUND", "q": {"en": "An emergency fund is best kept in…", "hi": "आपातकालीन निधि सबसे अच्छी कहाँ रखी जाती है…"}, "options": [{"en": "Small-cap equity funds", "hi": "स्मॉल-कैप इक्विटी फंड"}, {"en": "Savings account, liquid instruments and FDs", "hi": "बचत खाता, लिक्विड साधन और FD"}, {"en": "Gold jewellery", "hi": "सोने के आभूषण"}], "answer": 1},
+      {"id": "D4", "skill": "REGULATOR", "q": {"en": "Which body regulates mutual funds and stock exchanges in India?", "hi": "भारत में म्यूचुअल फंड और स्टॉक एक्सचेंज को कौन नियंत्रित करता है?"}, "options": [{"en": "RBI", "hi": "RBI"}, {"en": "SEBI", "hi": "SEBI"}, {"en": "IRDAI", "hi": "IRDAI"}], "answer": 1},
+      {"id": "D5", "skill": "DIVERSIFICATION", "q": {"en": "Spreading money across asset classes mainly…", "hi": "अलग-अलग परिसंपत्ति वर्गों में पैसा बाँटने से मुख्यतः…"}, "options": [{"en": "Guarantees higher returns", "hi": "ज़्यादा रिटर्न की गारंटी मिलती है"}, {"en": "Reduces the impact of any one asset falling", "hi": "किसी एक परिसंपत्ति के गिरने का असर कम होता है"}, {"en": "Removes all risk", "hi": "सारा जोखिम हट जाता है"}], "answer": 1},
+      {"id": "D6", "skill": "TER", "q": {"en": "A fund's expense ratio is…", "hi": "फंड का एक्सपेंस रेशियो है…"}, "options": [{"en": "A yearly cost deducted from your returns", "hi": "आपके रिटर्न से हर साल काटी जाने वाली लागत"}, {"en": "A one-time entry fee", "hi": "एक बार का प्रवेश शुल्क"}, {"en": "The fund's past return", "hi": "फंड का पिछला रिटर्न"}], "answer": 0},
+      {"id": "D7", "skill": "TAX_BASICS", "q": {"en": "Gains on listed equity held more than 12 months are…", "hi": "12 महीने से अधिक रखे गए लिस्टेड इक्विटी पर लाभ…"}, "options": [{"en": "Tax-free always", "hi": "हमेशा कर-मुक्त"}, {"en": "Long-term, 12.5% above ₹1.25 lakh a year", "hi": "दीर्घकालिक, ₹1.25 लाख/वर्ष से ऊपर 12.5%"}, {"en": "Taxed at 30%", "hi": "30% पर कर"}], "answer": 1},
+      {"id": "D8", "skill": "RISK_RETURN", "q": {"en": "An offer promising a guaranteed 3% a month is…", "hi": "हर महीने 3% की गारंटी देने वाला ऑफ़र…"}, "options": [{"en": "A normal fixed-income product", "hi": "एक सामान्य फिक्स्ड-इनकम उत्पाद"}, {"en": "A red flag for fraud", "hi": "धोखाधड़ी का संकेत"}, {"en": "What index funds deliver", "hi": "इंडेक्स फंड से मिलने वाला रिटर्न"}], "answer": 1},
+      {"id": "D9", "skill": "SIP", "q": {"en": "A SIP is…", "hi": "SIP है…"}, "options": [{"en": "A fixed monthly investment into a fund", "hi": "किसी फंड में हर महीने निश्चित निवेश"}, {"en": "A government bond", "hi": "एक सरकारी बॉन्ड"}, {"en": "A type of insurance", "hi": "एक प्रकार का बीमा"}], "answer": 0},
+      {"id": "D10", "skill": "ALLOCATION", "q": {"en": "Rebalancing a portfolio means…", "hi": "पोर्टफोलियो री-बैलेंस करने का मतलब है…"}, "options": [{"en": "Selling everything in a fall", "hi": "गिरावट में सब बेच देना"}, {"en": "Restoring your chosen asset mix after markets move it", "hi": "बाज़ार के बदलाव के बाद अपना चुना हुआ मिश्रण बहाल करना"}, {"en": "Switching to the best fund of last year", "hi": "पिछले साल के सबसे अच्छे फंड में जाना"}], "answer": 1}
+    ],
+    "routing": {"0-3": 0, "4-6": 1, "7-10": 2}
+  }
+}

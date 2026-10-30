@@ -1,0 +1,56 @@
+{
+  "asOf": "2026-10-23",
+  "preInvestment": [
+    {"group": "Personal readiness", "items": [
+      {"id": "EF", "text": "Emergency fund funded (convention: 3–12 months of essential expenses; default 6).", "sourceUrl": "https://www.nism.ac.in/curriculum-investment-adviser-level-1"},
+      {"id": "COVER", "text": "Term life and health cover reviewed (life penetration is only 2.7%; 91% protection gap is an industry estimate).", "sourceUrl": "https://www.outlookmoney.com/personal-finance/insurance-in-india-vs-the-world-how-far-behind-are-we"},
+      {"id": "DEBT", "text": "High-cost debt (cards, personal loans, loan apps) addressed first.", "sourceUrl": "https://www.nism.ac.in/curriculum-investment-adviser-level-1"},
+      {"id": "GOAL", "text": "Goal, horizon and risk profile recorded (age, income, assets, liabilities, risk appetite, objectives, horizon — the SEBI Reg. 16 inputs).", "sourceUrl": "https://www.sebi.gov.in/sebi_data/attachdocs/1358779330956.pdf"}
+    ]},
+    {"group": "Product checks (fund card = Annexure A1)", "items": [
+      {"id": "CAT", "text": "Category and mandate per the SEBI 2017 definitions match the goal's horizon.", "sourceUrl": "https://taxguru.in/sebi/categorization-rationalization-mutual-fund-schemes.html"},
+      {"id": "RISK", "text": "Risk-o-meter read on the scheme's own label.", "sourceUrl": "https://www.sebi.gov.in/legal/circulars/oct-2020/circular-on-product-labeling-in-mutual-fund-schemes-risk-o-meter_47796.html"},
+      {"id": "TER", "text": "Expense ratio checked; direct plan chosen where you self-serve.", "sourceUrl": "https://ideas.repec.org/a/bla/jfinan/v52y1997i1p57-82.html"},
+      {"id": "EXIT", "text": "Exit load, lock-in and cut-off times understood.", "sourceUrl": "https://www.nism.ac.in/curriculum-mutual-fund-distributors"},
+      {"id": "AUM", "text": "AUM, fund manager and objective read from the factsheet/SID (not available offline in this app).", "sourceUrl": "https://taxguru.in/sebi/regulatory-framework-execution-platforms-facilitating-transactions-direct-plans-schemes-mutual-funds.html"},
+      {"id": "PERF", "text": "Performance judged on rolling returns against the TRI benchmark with source, not 1-year point-to-point returns.", "sourceUrl": "https://www.nism.ac.in/curriculum-mutual-fund-distributors"}
+    ]},
+    {"group": "Tax check", "items": [
+      {"id": "TAX", "text": "Holding-period and regime consequences checked in the Tax tool (per-lot).", "sourceUrl": "https://cleartax.in/s/long-term-capital-gains-ltcg-tax"}
+    ]},
+    {"group": "Counterparty check", "items": [
+      {"id": "REG", "text": "Platform or adviser's SEBI/AMFI registration verified; 'registration does not guarantee performance'.", "sourceUrl": "https://www.smallcase.com/learn/"}
+    ]},
+    {"group": "Fraud check", "items": [
+      {"id": "FRAUD", "text": "No assured returns, no unregistered 'guru' tips, no dabba trading or fake apps (SEBI's enumerated red flags).", "sourceUrl": "https://investor.sebi.gov.in/"}
+    ]},
+    {"group": "Operations", "items": [
+      {"id": "KYC", "text": "KYC status current; nomination filed; folios consolidated; cut-off times noted.", "sourceUrl": "https://www.nism.ac.in/curriculum-investment-adviser-level-1"}
+    ]}
+  ],
+  "scamSignals": [
+    {"id": "GUARANTEED", "pattern": "guaranteed|assured|fixed return|sure shot|risk-free profit|double your money|100% safe", "label": "Guaranteed or assured returns", "why": "No market-linked product can promise returns. RBI even barred P2P platforms from assured-return marketing (Aug 2024)."},
+    {"id": "UNREGISTERED", "pattern": "tips|guru|vip group|telegram|whatsapp group|paid calls|jackpot", "label": "Unregistered adviser / 'guru' tips", "why": "SEBI's Jan 2025 clarification bars unregistered persons from recommending securities or claiming returns; only ~2% of finfluencers are SEBI-registered (CFA Institute, Mar 2025)."},
+    {"id": "URGENCY", "pattern": "today only|last chance|limited slots|hurry|act now|offer ends", "label": "Urgency pressure", "why": "Urgency is a dark pattern enumerated by the CCPA 2023 guidelines; legitimate products do not expire tonight."},
+    {"id": "PUMP", "pattern": "penny stock|multibagger|operator|insider|will rocket|target hit", "label": "Pump-and-dump language", "why": "SEBI lists pump-and-dump and SME-segment advisory among its retail-investor warnings."},
+    {"id": "DABBA", "pattern": "dabba|off-market|no demat needed|trade without broker|zero brokerage app link", "label": "Dabba trading / fake app", "why": "Dabba trading and fake trading apps are on SEBI's warning list; trades outside an exchange have no protection."},
+    {"id": "LOANAPP", "pattern": "instant loan|loan app|7 days|contacts access|processing fee first", "label": "Loan-app scam", "why": "Google Play allows only RBI-listed digital-lending apps; no loan may require full repayment within 60 days or access to contacts/media."},
+    {"id": "CREDENTIALS", "pattern": "share otp|password|login details|screen share|anydesk|teamviewer", "label": "Credential or OTP request", "why": "No regulated entity needs your OTP, password or screen; this app never asks for a password to any service."},
+    {"id": "FEES_UPFRONT", "pattern": "registration fee|unlock profit|pay tax to withdraw|release fund", "label": "Upfront fee to release money", "why": "Classic advance-fee fraud pattern."}
+  ],
+  "registrationLookup": [
+    "SEBI-registered intermediaries (IA, RA, brokers): check the 'Recognised Intermediaries' list on sebi.gov.in and the SEBI SCORES portal for complaints.",
+    "Mutual-fund distributors: AMFI ARN/EUIN search on amfiindia.com.",
+    "Digital-lending apps: RBI's list of DLAs deployed by regulated entities on rbi.org.in.",
+    "Insurance intermediaries: IRDAI registry on irdai.gov.in.",
+    "SEBI toll-free helpline: 1800 266 7575 / 1800 22 7575.",
+    "Registration does not guarantee performance; it only means the entity is accountable to a regulator."
+  ],
+  "reminderSeeds": [
+    {"type": "GOAL_REVIEW", "title": "Quarterly goal review", "ruleDays": 91, "defaultEnabled": true},
+    {"type": "SIP_DATE", "title": "SIP date", "ruleDays": 30, "defaultEnabled": false},
+    {"type": "NOMINEE_KYC", "title": "Nominee and KYC check", "ruleDays": 365, "defaultEnabled": false},
+    {"type": "EMERGENCY_TOPUP", "title": "Emergency-fund top-up", "ruleDays": 30, "defaultEnabled": false},
+    {"type": "UNCLAIMED", "title": "Annual unclaimed-assets check", "ruleDays": 365, "defaultEnabled": false}
+  ]
+}

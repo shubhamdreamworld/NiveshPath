@@ -1,0 +1,512 @@
+{
+  "id": 0,
+  "title": {"en": "Money basics", "hi": "पैसे की बुनियादी बातें"},
+  "description": {
+    "en": "Why inflation makes investing necessary, how compounding and the cost of delay work in rupees, finding your monthly surplus, counting your whole net worth, sizing an emergency fund, handling EMIs and loan-app risks, and putting insurance, nomination, KYC and fraud awareness before any investment. Completing this level unlocks the net-worth tracker and the emergency-fund goal.",
+    "hi": "महँगाई निवेश को ज़रूरी क्यों बनाती है, चक्रवृद्धि और देरी की कीमत रुपये में कैसे काम करती है, अपना मासिक सरप्लस ढूँढना, पूरी नेट वर्थ गिनना, इमरजेंसी फंड का आकार तय करना, EMI और लोन-ऐप के जोखिम सँभालना, और किसी भी निवेश से पहले बीमा, नामांकन, KYC और धोखाधड़ी की समझ। यह स्तर पूरा करने पर नेट-वर्थ ट्रैकर और इमरजेंसी-फंड लक्ष्य खुलते हैं।"
+  },
+  "unlocks": ["NET_WORTH", "EMERGENCY_FUND"],
+  "modules": [
+    {
+      "id": "L0M1",
+      "title": {"en": "Why money needs a plan", "hi": "पैसे को योजना की ज़रूरत क्यों है"},
+      "lessons": [
+        {
+          "id": "L0M1L1",
+          "title": {"en": "Why invest at all: beating inflation", "hi": "निवेश क्यों करें: महँगाई को मात देना"},
+          "minutes": 5,
+          "body": "en/L0M1L1.md",
+          "bodyHi": "hi/L0M1L1.md",
+          "sources": [
+            "https://www.mospi.gov.in/uploads/latestreleasesfiles/1791801549227-Press%20Release%20for%20the%20month%20of%20September,%202026.pdf",
+            "https://www.outlookmoney.com/retirement/pension/small-savings-rates-unchanged-ppf-at-710-per-cent-nsc-at-770-per-cent",
+            "https://www.basunivesh.com/safe-withdrawal-rate-india/",
+            "https://www.rbi.org.in/rbioecdflc2017/Downloads/Conference%20PPTs/08th%20Nov%202017/5.%20Session%201.3%20-%20Uma%20Shankar%20-%20Financial%20literacy%20in%20india%20-%20data%20and%20policy.pdf",
+            "https://www.rbi.org.in/Scripts/PublicationReportDetails.aspx?UrlPage=&ID=1156",
+            "https://ncfe.org.in/nflis/"
+          ],
+          "reviewedOn": "2026-10-23",
+          "triggers": ["FIRST_GOAL_CREATED"],
+          "pairedAction": {"type": "OPEN_GOAL_CREATE", "label": {"en": "Create your first goal with the 6% inflation default", "hi": "6% महँगाई डिफ़ॉल्ट के साथ अपना पहला लक्ष्य बनाएँ"}},
+          "quiz": [
+            {
+              "q": {"en": "What was all-India CPI inflation in September 2026, according to MoSPI?", "hi": "MoSPI के अनुसार सितंबर 2026 में अखिल भारतीय CPI महँगाई कितनी थी?"},
+              "options": [
+                {"en": "4.88%", "hi": "4.88%"},
+                {"en": "5.54%", "hi": "5.54%"},
+                {"en": "7.74%", "hi": "7.74%"}
+              ],
+              "answer": 1,
+              "explanation": {"en": "The headline figure was 5.54%; 4.88% was urban inflation and 7.74% was food inflation.", "hi": "मुख्य आँकड़ा 5.54% था; 4.88% शहरी महँगाई थी और 7.74% खाद्य महँगाई।"}
+            },
+            {
+              "q": {"en": "NiveshPath's 6% long-run inflation default is best described as:", "hi": "NiveshPath का 6% दीर्घकालिक महँगाई डिफ़ॉल्ट सबसे सही रूप में क्या है?"},
+              "options": [
+                {"en": "An official RBI target", "hi": "RBI का आधिकारिक लक्ष्य"},
+                {"en": "A forecast of next year's CPI", "hi": "अगले साल के CPI की भविष्यवाणी"},
+                {"en": "An editable planning convention", "hi": "एक बदली जा सकने वाली योजना-परंपरा"}
+              ],
+              "answer": 2,
+              "explanation": {"en": "It is a convention drawn from Indian planning practice, editable between 4% and 8%, not a target or a forecast.", "hi": "यह भारतीय योजना-व्यवहार से ली गई परंपरा है, 4% से 8% के बीच बदली जा सकती है, न लक्ष्य है न भविष्यवाणी।"}
+            },
+            {
+              "q": {"en": "At 6% a year, roughly what would ₹100 of goods cost after ten years?", "hi": "6% सालाना पर ₹100 का सामान दस साल बाद लगभग कितने का होगा?"},
+              "options": [
+                {"en": "About ₹106", "hi": "लगभग ₹106"},
+                {"en": "About ₹160", "hi": "लगभग ₹160"},
+                {"en": "About ₹179", "hi": "लगभग ₹179"}
+              ],
+              "answer": 2,
+              "explanation": {"en": "Compounding 6% for ten years multiplies prices by about 1.79, so ₹100 becomes about ₹179.", "hi": "6% को दस साल चक्रवृद्धि करने पर कीमतें लगभग 1.79 गुना हो जाती हैं, इसलिए ₹100 लगभग ₹179 हो जाता है।"}
+            },
+            {
+              "q": {"en": "In the national survey presented by RBI, what share of respondents understood compound interest?", "hi": "RBI द्वारा प्रस्तुत राष्ट्रीय सर्वे में कितने प्रतिशत उत्तरदाता चक्रवृद्धि ब्याज समझते थे?"},
+              "options": [
+                {"en": "35%", "hi": "35%"},
+                {"en": "41%", "hi": "41%"},
+                {"en": "73%", "hi": "73%"}
+              ],
+              "answer": 0,
+              "explanation": {"en": "Only 35% understood compound interest; 41% understood time value of money and 73% understood inflation.", "hi": "केवल 35% चक्रवृद्धि ब्याज समझते थे; 41% पैसे का समय-मूल्य और 73% महँगाई समझते थे।"}
+            }
+          ]
+        },
+        {
+          "id": "L0M1L2",
+          "title": {"en": "Simple vs compound interest and the cost of delay", "hi": "साधारण बनाम चक्रवृद्धि ब्याज और देरी की कीमत"},
+          "minutes": 6,
+          "body": "en/L0M1L2.md",
+          "bodyHi": "hi/L0M1L2.md",
+          "sources": [
+            "https://www.outlookmoney.com/retirement/pension/small-savings-rates-unchanged-ppf-at-710-per-cent-nsc-at-770-per-cent",
+            "https://www.rbi.org.in/rbioecdflc2017/Downloads/Conference%20PPTs/08th%20Nov%202017/5.%20Session%201.3%20-%20Uma%20Shankar%20-%20Financial%20literacy%20in%20india%20-%20data%20and%20policy.pdf",
+            "https://groww.in/calculators/step-up-sip-calculator",
+            "https://www.mutualfundssahihai.com/en",
+            "https://corporate.vanguard.com/content/dam/corp/research/pdf/cost_averaging_invest_now_or_temporarily_hold_your_cash.pdf",
+            "https://zerodha.com/varsity/module/personalfinance/"
+          ],
+          "reviewedOn": "2026-10-23",
+          "triggers": [],
+          "pairedAction": {"type": "OPEN_RISK_PROFILE", "label": {"en": "Answer the horizon and income-stability questions", "hi": "समय-अवधि और आय-स्थिरता के सवालों के जवाब दें"}},
+          "quiz": [
+            {
+              "q": {"en": "₹1,00,000 at 7.1% simple interest for 10 years grows to:", "hi": "₹1,00,000, 7.1% साधारण ब्याज पर 10 साल में बढ़कर कितना होगा?"},
+              "options": [
+                {"en": "₹1,71,000", "hi": "₹1,71,000"},
+                {"en": "₹1,98,560", "hi": "₹1,98,560"},
+                {"en": "₹2,42,000", "hi": "₹2,42,000"}
+              ],
+              "answer": 0,
+              "explanation": {"en": "Simple interest pays ₹7,100 every year, so ten years add ₹71,000; ₹1,98,560 is the compound result.", "hi": "साधारण ब्याज हर साल ₹7,100 देता है, इसलिए दस साल में ₹71,000 जुड़ते हैं; ₹1,98,560 चक्रवृद्धि का परिणाम है।"}
+            },
+            {
+              "q": {"en": "Why does compound interest pull ahead of simple interest by a growing gap?", "hi": "चक्रवृद्धि ब्याज साधारण ब्याज से बढ़ते अंतर के साथ आगे क्यों निकलता है?"},
+              "options": [
+                {"en": "Interest is earned on earlier interest, so the base grows each year", "hi": "पहले के ब्याज पर भी ब्याज मिलता है, इसलिए आधार हर साल बढ़ता है"},
+                {"en": "The rate rises every year", "hi": "दर हर साल बढ़ती है"},
+                {"en": "Taxes are lower on compound interest", "hi": "चक्रवृद्धि ब्याज पर कर कम है"}
+              ],
+              "answer": 0,
+              "explanation": {"en": "The rate stays the same; the amount it is applied to grows, which is why later years do most of the work.", "hi": "दर वही रहती है; जिस रकम पर वह लगती है वह बढ़ती है, इसीलिए बाद के साल ज़्यादातर काम करते हैं।"}
+            },
+            {
+              "q": {"en": "How does NiveshPath turn a 12% yearly rate into a monthly rate?", "hi": "NiveshPath 12% सालाना दर को मासिक दर में कैसे बदलता है?"},
+              "options": [
+                {"en": "Divides by 12, giving 1% a month", "hi": "12 से भाग देकर, 1% मासिक"},
+                {"en": "Compounds, giving about 0.95% a month", "hi": "चक्रवृद्धि से, लगभग 0.95% मासिक"},
+                {"en": "Uses 12% every month", "hi": "हर महीने 12% लगाता है"}
+              ],
+              "answer": 1,
+              "explanation": {"en": "The app uses the monthly rate that compounds twelve times back to the yearly rate: (1 + r) to the power one-twelfth, minus 1.", "hi": "ऐप वह मासिक दर लेता है जो बारह बार चक्रवृद्धि होकर सालाना दर दे: (1 + r) की एक-बटा-बारह घात, घटा 1।"}
+            },
+            {
+              "q": {"en": "In the lesson's 7.1% illustration, starting a ₹5,000 monthly SIP five years late (15 years instead of 20) lowers the end value by about:", "hi": "पाठ के 7.1% उदाहरण में ₹5,000 मासिक SIP पाँच साल देर से शुरू करने (20 के बजाय 15 साल) पर अंतिम मूल्य लगभग कितना घटता है?"},
+              "options": [
+                {"en": "₹3 lakh, the same as the skipped contributions", "hi": "₹3 लाख, छोड़े गए योगदान के बराबर"},
+                {"en": "About ₹10 lakh, far more than the skipped contributions", "hi": "लगभग ₹10 लाख, छोड़े गए योगदान से कहीं ज़्यादा"},
+                {"en": "Nothing, because the rate is the same", "hi": "कुछ नहीं, क्योंकि दर वही है"}
+              ],
+              "answer": 1,
+              "explanation": {"en": "About ₹25.8 lakh versus about ₹15.8 lakh: the lost early years cost far more than the ₹3 lakh not contributed.", "hi": "लगभग ₹25.8 लाख बनाम लगभग ₹15.8 लाख: खोए हुए शुरुआती साल ₹3 लाख के न किए गए योगदान से कहीं ज़्यादा महँगे पड़ते हैं।"}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L0M2",
+      "title": {"en": "Know where you stand", "hi": "जानें आप कहाँ खड़े हैं"},
+      "lessons": [
+        {
+          "id": "L0M2L1",
+          "title": {"en": "Budgeting and cash flow: your monthly surplus", "hi": "बजट और कैश फ्लो: आपका मासिक सरप्लस"},
+          "minutes": 5,
+          "body": "en/L0M2L1.md",
+          "bodyHi": "hi/L0M2L1.md",
+          "sources": [
+            "https://www.nism.ac.in/curriculum-investment-adviser-level-1",
+            "https://ideas.repec.org/a/inm/ormnsc/v65y2019i1p346-369.html",
+            "https://www.rbi.org.in/Scripts/BS_ViewBulletin.aspx?Id=24098",
+            "https://zerodha.com/varsity/module/personalfinance/"
+          ],
+          "reviewedOn": "2026-10-23",
+          "triggers": [],
+          "pairedAction": {"type": "OPEN_CASHFLOW", "label": {"en": "Enter take-home, outgoings and EMIs to see your surplus", "hi": "सरप्लस देखने के लिए टेक-होम, खर्च और EMI दर्ज करें"}},
+          "quiz": [
+            {
+              "q": {"en": "How does NiveshPath compute your monthly surplus?", "hi": "NiveshPath आपका मासिक सरप्लस कैसे निकालता है?"},
+              "options": [
+                {"en": "Take-home − fixed outgoings − variable spends − EMIs", "hi": "टेक-होम − निश्चित खर्च − परिवर्तनशील खर्च − EMI"},
+                {"en": "Take-home + EMIs − fixed outgoings", "hi": "टेक-होम + EMI − निश्चित खर्च"},
+                {"en": "Gross salary − income tax", "hi": "सकल वेतन − आयकर"}
+              ],
+              "answer": 0,
+              "explanation": {"en": "Surplus is what remains after fixed, variable and EMI outgoings are taken from take-home pay.", "hi": "सरप्लस वह है जो टेक-होम वेतन से निश्चित, परिवर्तनशील और EMI खर्च घटाने के बाद बचता है।"}
+            },
+            {
+              "q": {"en": "In the lesson's example, a ₹12,000 surplus on ₹60,000 take-home is a savings rate of:", "hi": "पाठ के उदाहरण में ₹60,000 टेक-होम पर ₹12,000 सरप्लस की बचत दर कितनी है?"},
+              "options": [
+                {"en": "12%", "hi": "12%"},
+                {"en": "20%", "hi": "20%"},
+                {"en": "25%", "hi": "25%"}
+              ],
+              "answer": 1,
+              "explanation": {"en": "₹12,000 divided by ₹60,000 is 20%; raising it to 25% would mean ₹3,000 more each month.", "hi": "₹12,000 को ₹60,000 से भाग देने पर 20% मिलता है; इसे 25% करने का मतलब हर महीने ₹3,000 ज़्यादा।"}
+            },
+            {
+              "q": {"en": "Why does the Home screen show monthly surplus first?", "hi": "होम स्क्रीन मासिक सरप्लस सबसे पहले क्यों दिखाती है?"},
+              "options": [
+                {"en": "Because it is always the largest number", "hi": "क्योंकि यह हमेशा सबसे बड़ी संख्या है"},
+                {"en": "Because every other screen depends on it and the goal planner pre-fills from it", "hi": "क्योंकि बाकी हर स्क्रीन उस पर निर्भर है और गोल प्लानर उससे पहले से भरता है"},
+                {"en": "Because SEBI requires it", "hi": "क्योंकि SEBI इसे अनिवार्य करता है"}
+              ],
+              "answer": 1,
+              "explanation": {"en": "The surplus feeds the goal planner's contribution box so no goal assumes money you do not have.", "hi": "सरप्लस गोल प्लानर के योगदान बॉक्स में जाता है ताकि कोई लक्ष्य वह पैसा न मान ले जो आपके पास नहीं है।"}
+            },
+            {
+              "q": {"en": "The Indian field experiment by Carpena and co-authors found behaviour changed when:", "hi": "Carpena और सह-लेखकों के भारतीय फ़ील्ड प्रयोग में व्यवहार तब बदला जब:"},
+              "options": [
+                {"en": "Financial knowledge alone was taught", "hi": "केवल वित्तीय ज्ञान सिखाया गया"},
+                {"en": "Goal-setting and personalised counselling were added to education", "hi": "शिक्षा में लक्ष्य-निर्धारण और व्यक्तिगत परामर्श जोड़े गए"},
+                {"en": "People were paid for test scores", "hi": "लोगों को परीक्षा अंकों के लिए भुगतान किया गया"}
+              ],
+              "answer": 1,
+              "explanation": {"en": "Knowledge alone and test incentives did not move behaviour; goal-setting and counselling did.", "hi": "केवल ज्ञान और परीक्षा प्रोत्साहन से व्यवहार नहीं बदला; लक्ष्य-निर्धारण और परामर्श से बदला।"}
+            }
+          ]
+        },
+        {
+          "id": "L0M2L2",
+          "title": {"en": "Net worth: count everything you own and owe", "hi": "नेट वर्थ: जो आपके पास है और जो बकाया है, सब गिनें"},
+          "minutes": 6,
+          "body": "en/L0M2L2.md",
+          "bodyHi": "hi/L0M2L2.md",
+          "sources": [
+            "https://www.rbi.org.in/scripts/PublicationReportDetails.aspx?ID=877",
+            "https://kotaksecurities.com/articles/5-things-to-know-about-how-indians-save-and-invest",
+            "https://www.outlookmoney.com/retirement/govt-ratifies-825-per-cent-epf-interest-rate-for-2025-26-interest-likely-to-be-credited-from-this-month",
+            "https://www.outlookmoney.com/retirement/pension/small-savings-rates-unchanged-ppf-at-710-per-cent-nsc-at-770-per-cent",
+            "https://npstrust.org.in/about-msf",
+            "https://www.rbi.org.in/Scripts/BS_ViewBulletin.aspx?Id=24098",
+            "https://www.nism.ac.in/curriculum-investment-adviser-level-1"
+          ],
+          "reviewedOn": "2026-10-23",
+          "triggers": [],
+          "pairedAction": {"type": "OPEN_PORTFOLIO", "label": {"en": "Add EPF, PPF, gold, property and loans to your net worth", "hi": "अपनी नेट वर्थ में EPF, PPF, सोना, प्रॉपर्टी और कर्ज़ जोड़ें"}},
+          "quiz": [
+            {
+              "q": {"en": "Net worth is:", "hi": "नेट वर्थ क्या है?"},
+              "options": [
+                {"en": "Income minus spending", "hi": "आय घटा खर्च"},
+                {"en": "Total assets minus total liabilities", "hi": "कुल संपत्तियाँ घटा कुल देनदारियाँ"},
+                {"en": "The value of your mutual funds and shares", "hi": "आपके म्यूचुअल फंड और शेयरों का मूल्य"}
+              ],
+              "answer": 1,
+              "explanation": {"en": "Net worth is a balance-sheet number on a date; cash flow is the income-minus-spending number.", "hi": "नेट वर्थ किसी तारीख़ की बैलेंस-शीट संख्या है; आय-घटा-खर्च कैश फ्लो की संख्या है।"}
+            },
+            {
+              "q": {"en": "According to the RBI Household Finance Committee (2017), what share of the average household's wealth was in real estate?", "hi": "RBI हाउसहोल्ड फाइनेंस कमेटी (2017) के अनुसार औसत परिवार की संपत्ति का कितना हिस्सा रियल एस्टेट में था?"},
+              "options": [
+                {"en": "5%", "hi": "5%"},
+                {"en": "11%", "hi": "11%"},
+                {"en": "77%", "hi": "77%"}
+              ],
+              "answer": 2,
+              "explanation": {"en": "Real estate was 77%, gold 11%, other durables 7% and financial assets only 5%.", "hi": "रियल एस्टेट 77%, सोना 11%, अन्य टिकाऊ वस्तुएँ 7% और वित्तीय संपत्तियाँ केवल 5% थीं।"}
+            },
+            {
+              "q": {"en": "How should a pure term-insurance policy appear in your net worth?", "hi": "शुद्ध टर्म-बीमा पॉलिसी आपकी नेट वर्थ में कैसे दिखनी चाहिए?"},
+              "options": [
+                {"en": "At its sum assured", "hi": "उसकी बीमित राशि पर"},
+                {"en": "At the premiums paid so far", "hi": "अब तक दिए प्रीमियम पर"},
+                {"en": "Not at all; it protects your family but has no asset value", "hi": "बिल्कुल नहीं; यह परिवार की रक्षा करती है लेकिन उसका कोई संपत्ति-मूल्य नहीं"}
+              ],
+              "answer": 2,
+              "explanation": {"en": "Only policies with a surrender or maturity value count as assets; term cover has none.", "hi": "केवल सरेंडर या परिपक्वता मूल्य वाली पॉलिसियाँ संपत्ति हैं; टर्म कवर में कोई नहीं।"}
+            },
+            {
+              "q": {"en": "What EPF interest rate was ratified for FY 2025-26?", "hi": "FY 2025-26 के लिए EPF की कौन-सी ब्याज दर अनुमोदित हुई?"},
+              "options": [
+                {"en": "7.10%", "hi": "7.10%"},
+                {"en": "8.25%", "hi": "8.25%"},
+                {"en": "5.50%", "hi": "5.50%"}
+              ],
+              "answer": 1,
+              "explanation": {"en": "EPF paid 8.25%, ratified in June 2026; 7.10% is the PPF rate and 5.50% the repo rate.", "hi": "EPF ने 8.25% दिया, जून 2026 में अनुमोदित; 7.10% PPF दर है और 5.50% रेपो दर।"}
+            },
+            {
+              "q": {"en": "How does NiveshPath obtain your account balances?", "hi": "NiveshPath आपके खाता बैलेंस कैसे प्राप्त करता है?"},
+              "options": [
+                {"en": "By logging into your accounts with your password", "hi": "आपके पासवर्ड से आपके खातों में लॉगइन करके"},
+                {"en": "You type each balance with its date", "hi": "आप हर बैलेंस उसकी तारीख़ के साथ टाइप करते हैं"},
+                {"en": "Through a live bank feed", "hi": "लाइव बैंक फ़ीड के ज़रिये"}
+              ],
+              "answer": 1,
+              "explanation": {"en": "The app never fetches balances or asks for passwords; every figure is typed by you and shown with its date.", "hi": "ऐप कभी बैलेंस नहीं लाता या पासवर्ड नहीं माँगता; हर आँकड़ा आप टाइप करते हैं और वह अपनी तारीख़ के साथ दिखता है।"}
+            }
+          ]
+        },
+        {
+          "id": "L0M2L3",
+          "title": {"en": "The emergency fund and contingency planning", "hi": "इमरजेंसी फंड और आकस्मिक योजना"},
+          "minutes": 6,
+          "body": "en/L0M2L3.md",
+          "bodyHi": "hi/L0M2L3.md",
+          "sources": [
+            "https://www.outlookmoney.com/retirement/pension/small-savings-rates-unchanged-ppf-at-710-per-cent-nsc-at-770-per-cent",
+            "https://cleartax.in/s/post-office-saving-schemes",
+            "https://www.sebi.gov.in/legal/circulars/oct-2017/categorization-and-rationalization-of-mutual-fund-schemes_36199.html",
+            "https://taxguru.in/sebi/categorization-rationalization-mutual-fund-schemes.html",
+            "https://www.rbi.org.in/",
+            "https://www.sahi.com/blogs/ltcg-tax-mutual-funds-stocks-budget-2026",
+            "https://cleartax.in/s/tds-rate-chart",
+            "https://www.sahi.com/blogs/tds-rate-chart-2025-26",
+            "https://www.nism.ac.in/curriculum-investment-adviser-level-1"
+          ],
+          "reviewedOn": "2026-10-23",
+          "triggers": ["NO_EMERGENCY_FUND"],
+          "pairedAction": {"type": "OPEN_GOAL_CREATE", "label": {"en": "Create an emergency-fund goal", "hi": "इमरजेंसी-फंड लक्ष्य बनाएँ"}},
+          "quiz": [
+            {
+              "q": {"en": "The 3 to 12 months of essential expenses the app suggests is:", "hi": "ऐप द्वारा सुझाए आवश्यक खर्चों के 3 से 12 महीने क्या हैं?"},
+              "options": [
+                {"en": "A SEBI rule", "hi": "SEBI का नियम"},
+                {"en": "An RBI norm", "hi": "RBI का मानक"},
+                {"en": "A labelled convention; no official norm was found in the bundled research", "hi": "एक चिह्नित परंपरा; बंडल किए गए शोध में कोई आधिकारिक मानक नहीं मिला"}
+              ],
+              "answer": 2,
+              "explanation": {"en": "The range comes from planning practice and is editable; the research notes could not source an official Indian norm.", "hi": "यह दायरा योजना-व्यवहार से आता है और बदला जा सकता है; शोध नोट्स को कोई आधिकारिक भारतीय मानक नहीं मिला।"}
+            },
+            {
+              "q": {"en": "Which of these is NOT a suitable home for an emergency fund?", "hi": "इनमें से कौन इमरजेंसी फंड के लिए उपयुक्त ठिकाना नहीं है?"},
+              "options": [
+                {"en": "A savings account", "hi": "बचत खाता"},
+                {"en": "A liquid or overnight debt fund", "hi": "लिक्विड या ओवरनाइट डेट फंड"},
+                {"en": "A small-cap equity fund", "hi": "स्मॉल-कैप इक्विटी फंड"}
+              ],
+              "answer": 2,
+              "explanation": {"en": "The fund must be available quickly without losing value, which rules out equity.", "hi": "फंड मूल्य खोए बिना तुरंत उपलब्ध होना चाहिए, जो इक्विटी को बाहर कर देता है।"}
+            },
+            {
+              "q": {"en": "Banks deduct TDS on interest under Section 194A once a non-senior's yearly interest crosses:", "hi": "धारा 194A के तहत बैंक ब्याज पर TDS तब काटते हैं जब गैर-वरिष्ठ का सालाना ब्याज कितना पार कर जाए?"},
+              "options": [
+                {"en": "₹10,000", "hi": "₹10,000"},
+                {"en": "₹50,000", "hi": "₹50,000"},
+                {"en": "₹1,00,000", "hi": "₹1,00,000"}
+              ],
+              "answer": 1,
+              "explanation": {"en": "The threshold is ₹50,000, or ₹1,00,000 for senior citizens, at 10%, since 1 April 2025.", "hi": "सीमा ₹50,000 है, या वरिष्ठ नागरिकों के लिए ₹1,00,000, 10% पर, 1 अप्रैल 2025 से।"}
+            },
+            {
+              "q": {"en": "Gains on debt-fund units bought on or after 1 April 2023 are taxed:", "hi": "1 अप्रैल 2023 या उसके बाद खरीदी डेट-फंड यूनिटों पर लाभ कैसे कर योग्य है?"},
+              "options": [
+                {"en": "At your slab rate, whatever the holding period", "hi": "आपकी स्लैब दर पर, होल्डिंग अवधि चाहे कुछ हो"},
+                {"en": "At 12.5% after 24 months", "hi": "24 महीने बाद 12.5% पर"},
+                {"en": "Tax-free after 3 years", "hi": "3 साल बाद कर-मुक्त"}
+              ],
+              "answer": 0,
+              "explanation": {"en": "Since 1 April 2023 new debt-fund units are taxed at slab regardless of how long they are held.", "hi": "1 अप्रैल 2023 से नई डेट-फंड यूनिटें स्लैब पर कर योग्य हैं, चाहे कितनी भी देर रखी जाएँ।"}
+            },
+            {
+              "q": {"en": "What was the RBI policy repo rate after the 7 October 2026 decision?", "hi": "7 अक्टूबर 2026 के निर्णय के बाद RBI की पॉलिसी रेपो दर क्या थी?"},
+              "options": [
+                {"en": "4.00%", "hi": "4.00%"},
+                {"en": "5.50%", "hi": "5.50%"},
+                {"en": "7.10%", "hi": "7.10%"}
+              ],
+              "answer": 1,
+              "explanation": {"en": "The repo rate was 5.50%; 4.00% is the Post Office savings rate and 7.10% the PPF rate.", "hi": "रेपो दर 5.50% थी; 4.00% डाकघर बचत दर है और 7.10% PPF दर।"}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L0M3",
+      "title": {"en": "Protect before you invest", "hi": "निवेश से पहले सुरक्षा"},
+      "lessons": [
+        {
+          "id": "L0M3L1",
+          "title": {"en": "Debt: EMIs, tenure, prepay or invest, and loan-app scams", "hi": "कर्ज़: EMI, अवधि, प्रीपे या निवेश, और लोन-ऐप घोटाले"},
+          "minutes": 6,
+          "body": "en/L0M3L1.md",
+          "bodyHi": "hi/L0M3L1.md",
+          "sources": [
+            "https://www.nism.ac.in/curriculum-investment-adviser-level-1",
+            "https://www.rbi.org.in/",
+            "https://www.outlookmoney.com/retirement/pension/small-savings-rates-unchanged-ppf-at-710-per-cent-nsc-at-770-per-cent",
+            "https://www.outlookmoney.com/retirement/govt-ratifies-825-per-cent-epf-interest-rate-for-2025-26-interest-likely-to-be-credited-from-this-month",
+            "https://cleartax.in/s/home-loan-tax-benefit",
+            "https://support.google.com/googleplay/android-developer/answer/9876821",
+            "https://support.google.com/googleplay/android-developer/answer/16604194",
+            "https://inc42.com/buzz/google-picks-fight-with-shady-lending-apps-heres-how-it-plans-to-win/",
+            "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12721"
+          ],
+          "reviewedOn": "2026-10-23",
+          "triggers": ["HIGH_EMI"],
+          "pairedAction": {"type": "OPEN_CASHFLOW", "label": {"en": "Add each loan with its rate and tenure", "hi": "हर कर्ज़ उसकी दर और अवधि के साथ जोड़ें"}},
+          "quiz": [
+            {
+              "q": {"en": "In the early months of a loan, most of each EMI goes toward:", "hi": "कर्ज़ के शुरुआती महीनों में हर EMI का ज़्यादातर हिस्सा किसमें जाता है?"},
+              "options": [
+                {"en": "Principal", "hi": "मूलधन"},
+                {"en": "Interest", "hi": "ब्याज"},
+                {"en": "Processing fees", "hi": "प्रोसेसिंग शुल्क"}
+              ],
+              "answer": 1,
+              "explanation": {"en": "Interest is charged on the outstanding balance, which is largest at the start, so early EMIs are mostly interest.", "hi": "ब्याज बकाया रकम पर लगता है, जो शुरुआत में सबसे ज़्यादा होती है, इसलिए शुरुआती EMI में ज़्यादातर ब्याज होता है।"}
+            },
+            {
+              "q": {"en": "Choosing a longer tenure for the same loan means:", "hi": "उसी कर्ज़ के लिए लंबी अवधि चुनने का मतलब है:"},
+              "options": [
+                {"en": "Lower EMI but more total interest", "hi": "कम EMI लेकिन ज़्यादा कुल ब्याज"},
+                {"en": "Lower EMI and less total interest", "hi": "कम EMI और कम कुल ब्याज"},
+                {"en": "Higher EMI and less total interest", "hi": "ज़्यादा EMI और कम कुल ब्याज"}
+              ],
+              "answer": 0,
+              "explanation": {"en": "Spreading repayment over more months lowers each instalment but keeps the balance outstanding longer, so total interest rises.", "hi": "अदायगी ज़्यादा महीनों में फैलाने से हर किस्त घटती है लेकिन बकाया ज़्यादा समय रहता है, इसलिए कुल ब्याज बढ़ता है।"}
+            },
+            {
+              "q": {"en": "Prepaying a loan is best described as:", "hi": "कर्ज़ प्रीपे करना सबसे सही रूप में क्या है?"},
+              "options": [
+                {"en": "An uncertain investment", "hi": "एक अनिश्चित निवेश"},
+                {"en": "A certain saving at the loan's interest rate", "hi": "कर्ज़ की ब्याज दर पर एक निश्चित बचत"},
+                {"en": "Always worse than investing", "hi": "निवेश से हमेशा बुरा"}
+              ],
+              "answer": 1,
+              "explanation": {"en": "Prepayment guarantees you avoid interest at the loan's rate; investing offers only an expected return.", "hi": "प्रीपेमेंट कर्ज़ की दर पर ब्याज बचाने की गारंटी देता है; निवेश केवल अपेक्षित रिटर्न देता है।"}
+            },
+            {
+              "q": {"en": "Under Google Play's policy for personal-loan apps in India, which is true?", "hi": "भारत में पर्सनल-लोन ऐप के लिए Google Play की नीति में क्या सही है?"},
+              "options": [
+                {"en": "Apps may not require full repayment within 60 days or access your contacts or photos", "hi": "ऐप 60 दिनों में पूरी अदायगी नहीं माँग सकते या आपके संपर्क या फ़ोटो तक पहुँच नहीं ले सकते"},
+                {"en": "Any developer may publish a loan app", "hi": "कोई भी डेवलपर लोन ऐप प्रकाशित कर सकता है"},
+                {"en": "Apps must read your contacts for verification", "hi": "ऐप को सत्यापन के लिए आपके संपर्क पढ़ने होते हैं"}
+              ],
+              "answer": 0,
+              "explanation": {"en": "Only developers on RBI's digital-lending-app list may publish, and short-tenure demands or contacts and media access are banned.", "hi": "केवल RBI की डिजिटल-लेंडिंग-ऐप सूची के डेवलपर प्रकाशित कर सकते हैं, और छोटी अवधि की माँग या संपर्क और मीडिया तक पहुँच प्रतिबंधित है।"}
+            },
+            {
+              "q": {"en": "RBI's August 2024 directions on peer-to-peer lending say:", "hi": "पीयर-टू-पीयर उधार पर RBI के अगस्त 2024 के निर्देश क्या कहते हैं?"},
+              "options": [
+                {"en": "Platforms may guarantee returns", "hi": "प्लेटफ़ॉर्म रिटर्न की गारंटी दे सकते हैं"},
+                {"en": "Platforms may not guarantee returns; lenders bear the whole loss", "hi": "प्लेटफ़ॉर्म रिटर्न की गारंटी नहीं दे सकते; पूरा नुकसान उधारदाता उठाते हैं"},
+                {"en": "RBI registration is an endorsement of the platform", "hi": "RBI पंजीकरण प्लेटफ़ॉर्म का समर्थन है"}
+              ],
+              "answer": 1,
+              "explanation": {"en": "P2P is lending, not investment: no assured returns, a ₹50 lakh cap across platforms, and a mandatory statement that registration is not an endorsement.", "hi": "P2P उधार है, निवेश नहीं: कोई सुनिश्चित रिटर्न नहीं, प्लेटफ़ॉर्मों पर ₹50 लाख की सीमा, और अनिवार्य कथन कि पंजीकरण समर्थन नहीं है।"}
+            }
+          ]
+        },
+        {
+          "id": "L0M3L2",
+          "title": {"en": "Insurance first, nomination, KYC and spotting fraud", "hi": "पहले बीमा, नामांकन, KYC और धोखाधड़ी की पहचान"},
+          "minutes": 7,
+          "body": "en/L0M3L2.md",
+          "bodyHi": "hi/L0M3L2.md",
+          "sources": [
+            "https://www.outlookmoney.com/personal-finance/insurance-in-india-vs-the-world-how-far-behind-are-we",
+            "https://cleartax.in/s/medical-insurance",
+            "https://www.hks.harvard.edu/centers/cid/publications/understanding-advice-commissions-motivated-agents-evidence-indian-life",
+            "https://www.povertyactionlab.org/node/1761",
+            "https://cafemutual.com/news/insurance/38105-rbi-flags-mis-selling-of-life-insurance-policies-again",
+            "https://www.rbi.org.in/Scripts/FAQView.aspx?Id=145",
+            "https://investor.sebi.gov.in/",
+            "https://www.nism.ac.in/curriculum-investment-adviser-level-1",
+            "https://www.rbi.org.in/FinancialEducation/Home.aspx",
+            "https://www.angelone.in/news/market-updates/sebi-issues-further-clarifications-on-finfluencer-regulations",
+            "https://www.juscorpus.com/educators-or-unlicensed-advisers/",
+            "https://webiis08.mondaq.com/india/securities/1726258/sebis-crackdown-on-finfluencers-regulations-and-enforcement"
+          ],
+          "reviewedOn": "2026-10-23",
+          "triggers": ["NO_TERM_COVER"],
+          "pairedAction": {"type": "OPEN_SCAM_CHECK", "label": {"en": "Run the last tip or offer you received through the scam check", "hi": "आपको मिली आख़िरी टिप या पेशकश को स्कैम चेक में जाँचें"}},
+          "quiz": [
+            {
+              "q": {"en": "India's life-insurance penetration in 2024-25, per IRDAI's annual report, was:", "hi": "IRDAI की वार्षिक रिपोर्ट के अनुसार 2024-25 में भारत की जीवन-बीमा पैठ कितनी थी?"},
+              "options": [
+                {"en": "2.7% of GDP", "hi": "GDP का 2.7%"},
+                {"en": "9.5% of GDP", "hi": "GDP का 9.5%"},
+                {"en": "27.18% of GDP", "hi": "GDP का 27.18%"}
+              ],
+              "answer": 0,
+              "explanation": {"en": "Penetration was 2.7%; 9.5% is the securities-participation rate and 27.18% the financial-literacy figure.", "hi": "पैठ 2.7% थी; 9.5% प्रतिभूति-भागीदारी दर है और 27.18% वित्तीय-साक्षरता आँकड़ा।"}
+            },
+            {
+              "q": {"en": "The audit study by Anagol, Cole and Sarkar found that life-insurance agents mostly recommended:", "hi": "Anagol, Cole और Sarkar के ऑडिट अध्ययन में पाया गया कि जीवन-बीमा एजेंट ज़्यादातर क्या सुझाते थे?"},
+              "options": [
+                {"en": "Suitable low-cost term cover", "hi": "उपयुक्त कम-लागत टर्म कवर"},
+                {"en": "Unsuitable, high-commission whole-life products", "hi": "अनुपयुक्त, ऊँचे-कमीशन वाले होल-लाइफ़ उत्पाद"},
+                {"en": "Index funds", "hi": "इंडेक्स फंड"}
+              ],
+              "answer": 1,
+              "explanation": {"en": "Agents recommended the wrong product more than 80% of the time for some client types, following commissions rather than needs.", "hi": "एजेंटों ने कुछ ग्राहक प्रकारों को 80% से अधिक बार गलत उत्पाद सुझाया, ज़रूरत के बजाय कमीशन के पीछे।"}
+            },
+            {
+              "q": {"en": "Which platform makes nomination compulsory, allowing up to two nominees?", "hi": "कौन-सा प्लेटफ़ॉर्म नामांकन अनिवार्य करता है, दो नॉमिनी तक की अनुमति के साथ?"},
+              "options": [
+                {"en": "RBI Retail Direct", "hi": "RBI Retail Direct"},
+                {"en": "No Indian platform requires nomination", "hi": "कोई भारतीय प्लेटफ़ॉर्म नामांकन अनिवार्य नहीं करता"},
+                {"en": "Only cooperative banks", "hi": "केवल सहकारी बैंक"}
+              ],
+              "answer": 0,
+              "explanation": {"en": "RBI Retail Direct's FAQ makes nomination compulsory with up to two nominees; SEBI's investor site also lists nomination as a core safety step.", "hi": "RBI Retail Direct का FAQ दो नॉमिनी तक के साथ नामांकन अनिवार्य करता है; SEBI की निवेशक साइट भी नामांकन को मूल सुरक्षा कदम बताती है।"}
+            },
+            {
+              "q": {"en": "Under SEBI's January 2025 clarification, an investor educator may NOT:", "hi": "SEBI के जनवरी 2025 के स्पष्टीकरण के तहत निवेशक शिक्षक क्या नहीं कर सकता?"},
+              "options": [
+                {"en": "Explain what a fund category is", "hi": "समझाना कि फंड श्रेणी क्या है"},
+                {"en": "Recommend specific securities or claim returns", "hi": "विशेष प्रतिभूतियों की सिफ़ारिश करना या रिटर्न का दावा करना"},
+                {"en": "Show the latest CPI figure", "hi": "नवीनतम CPI आँकड़ा दिखाना"}
+              ],
+              "answer": 1,
+              "explanation": {"en": "Educators may teach and show facts but may not recommend securities, predict trends from recent data or claim returns.", "hi": "शिक्षक सिखा सकते हैं और तथ्य दिखा सकते हैं लेकिन प्रतिभूतियों की सिफ़ारिश, हाल के डेटा से रुझान की भविष्यवाणी या रिटर्न का दावा नहीं कर सकते।"}
+            },
+            {
+              "q": {"en": "Dabba trading is:", "hi": "डब्बा ट्रेडिंग क्या है?"},
+              "options": [
+                {"en": "A regular exchange trade settled on T+1", "hi": "T+1 पर सेटल होने वाला सामान्य एक्सचेंज ट्रेड"},
+                {"en": "Illegal off-exchange trading with no settlement guarantee or investor protection", "hi": "एक्सचेंज के बाहर अवैध ट्रेडिंग जिसमें न सेटलमेंट की गारंटी है न निवेशक सुरक्षा"},
+                {"en": "A SEBI-approved savings product", "hi": "SEBI-अनुमोदित बचत उत्पाद"}
+              ],
+              "answer": 1,
+              "explanation": {"en": "SEBI's investor site lists dabba trading alongside fake apps, guru scams and pump-and-dump as frauds to avoid.", "hi": "SEBI की निवेशक साइट डब्बा ट्रेडिंग को फ़र्ज़ी ऐप, गुरु घोटालों और पंप-एंड-डंप के साथ बचने योग्य धोखाधड़ी बताती है।"}
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {"term": {"en": "Inflation", "hi": "महँगाई (इन्फ्लेशन)"}, "definition": {"en": "The yearly rise in the general level of prices; all-India CPI rose 5.54% in September 2026, and the planner uses 6% as an editable long-run convention.", "hi": "कीमतों के सामान्य स्तर में सालाना बढ़त; सितंबर 2026 में अखिल भारतीय CPI 5.54% बढ़ा, और प्लानर 6% को बदली जा सकने वाली दीर्घकालिक परंपरा के रूप में उपयोग करता है।"}, "lessonId": "L0M1L1"},
+    {"term": {"en": "CPI", "hi": "CPI"}, "definition": {"en": "Consumer Price Index, the official Indian inflation measure published monthly by MoSPI, with separate rural, urban and category figures.", "hi": "उपभोक्ता मूल्य सूचकांक, MoSPI द्वारा हर महीने प्रकाशित भारत का आधिकारिक महँगाई माप, जिसमें ग्रामीण, शहरी और श्रेणीवार अलग आँकड़े होते हैं।"}, "lessonId": "L0M1L1"},
+    {"term": {"en": "Compound interest", "hi": "चक्रवृद्धि ब्याज"}, "definition": {"en": "Interest earned on the original amount and on interest already earned, so the gap over simple interest widens with time.", "hi": "मूल रकम और पहले कमाए ब्याज, दोनों पर मिलने वाला ब्याज, जिससे साधारण ब्याज के मुक़ाबले अंतर समय के साथ बढ़ता है।"}, "lessonId": "L0M1L2"},
+    {"term": {"en": "Cost of delay", "hi": "देरी की कीमत"}, "definition": {"en": "The end value lost by starting to invest later; it is larger than the contributions skipped because the earliest rupees compound longest.", "hi": "देर से निवेश शुरू करने पर अंतिम मूल्य में हुआ नुकसान; यह छोड़े गए योगदान से बड़ा होता है क्योंकि सबसे शुरुआती रुपये सबसे लंबे समय तक चक्रवृद्धि होते हैं।"}, "lessonId": "L0M1L2"},
+    {"term": {"en": "Monthly surplus", "hi": "मासिक सरप्लस"}, "definition": {"en": "Take-home pay minus fixed outgoings, variable spends and EMIs; the first number on the Home screen and the pre-filled contribution for every goal.", "hi": "टेक-होम वेतन में से निश्चित खर्च, परिवर्तनशील खर्च और EMI घटाने पर बची रकम; होम स्क्रीन की पहली संख्या और हर लक्ष्य का पहले से भरा योगदान।"}, "lessonId": "L0M2L1"},
+    {"term": {"en": "Savings rate", "hi": "बचत दर"}, "definition": {"en": "Monthly surplus as a share of take-home pay; the most powerful lever in a plan.", "hi": "टेक-होम वेतन के हिस्से के रूप में मासिक सरप्लस; योजना का सबसे ताक़तवर लीवर।"}, "lessonId": "L0M2L1"},
+    {"term": {"en": "Net worth", "hi": "नेट वर्थ"}, "definition": {"en": "Total assets, including EPF, PPF, NPS, gold and property, minus total liabilities, on a given date.", "hi": "किसी तारीख़ पर EPF, PPF, NPS, सोना और प्रॉपर्टी सहित कुल संपत्तियाँ, घटा कुल देनदारियाँ।"}, "lessonId": "L0M2L2"},
+    {"term": {"en": "Emergency fund", "hi": "इमरजेंसी फंड"}, "definition": {"en": "Cash kept for income shocks and urgent costs, sized by convention at 3 to 12 months of essential expenses and held in savings accounts, liquid funds or short deposits.", "hi": "आय के झटकों और तात्कालिक खर्चों के लिए रखी नकदी, परंपरा से आवश्यक खर्चों के 3 से 12 महीने के आकार की, बचत खातों, लिक्विड फंडों या छोटी जमाओं में रखी।"}, "lessonId": "L0M2L3"},
+    {"term": {"en": "EMI", "hi": "EMI"}, "definition": {"en": "Equated monthly instalment: a fixed loan payment covering that month's interest and a slice of principal; early EMIs are mostly interest.", "hi": "समान मासिक किस्त: कर्ज़ की तय अदायगी जो उस महीने का ब्याज और मूलधन का एक हिस्सा चुकाती है; शुरुआती EMI में ज़्यादातर ब्याज होता है।"}, "lessonId": "L0M3L1"},
+    {"term": {"en": "Term insurance", "hi": "टर्म बीमा"}, "definition": {"en": "Pure life cover for a fixed term with no savings component; the cheapest way to replace income for dependants, bought before any investment.", "hi": "तय अवधि के लिए शुद्ध जीवन कवर, बिना बचत घटक के; आश्रितों के लिए आय की भरपाई का सबसे सस्ता तरीका, किसी भी निवेश से पहले खरीदा जाता है।"}, "lessonId": "L0M3L2"}
+  ]
+}

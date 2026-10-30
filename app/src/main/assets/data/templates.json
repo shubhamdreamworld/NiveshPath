@@ -1,0 +1,62 @@
+{
+  "asOf": "2026-10-23",
+  "label": "Educational illustration — asset-class level only, never mapped to named schemes. These are conventions derived from the sourced bucket guidance and the roadmap's assumption anchors, not regulation and not advice.",
+  "sources": [
+    "https://www.basunivesh.com/safe-withdrawal-rate-india/",
+    "https://corporate.vanguard.com/content/dam/corp/research/pdf/cost_averaging_invest_now_or_temporarily_hold_your_cash.pdf"
+  ],
+  "horizons": [
+    {"id": "H_0_3", "label": "Under 3 years", "minYears": 0, "maxYears": 3,
+     "note": "Sourced bucket guidance: money needed within ~7–10 years sits in cash and short debt. For under 3 years the illustration keeps equity at zero across all risk bands.",
+     "bands": {
+       "1": {"equity": [0, 0], "debt": [60, 80], "cash": [20, 40], "gold": [0, 0]},
+       "2": {"equity": [0, 0], "debt": [60, 80], "cash": [20, 40], "gold": [0, 0]},
+       "3": {"equity": [0, 10], "debt": [60, 80], "cash": [20, 30], "gold": [0, 0]},
+       "4": {"equity": [0, 10], "debt": [60, 80], "cash": [20, 30], "gold": [0, 0]},
+       "5": {"equity": [0, 15], "debt": [55, 80], "cash": [15, 30], "gold": [0, 5]}
+     }},
+    {"id": "H_3_7", "label": "3–7 years", "minYears": 3, "maxYears": 7,
+     "note": "Between the 'cash and short debt' bucket and the 25–40% equity bucket in the sourced three-bucket template.",
+     "bands": {
+       "1": {"equity": [0, 15], "debt": [70, 90], "cash": [10, 20], "gold": [0, 5]},
+       "2": {"equity": [10, 25], "debt": [60, 80], "cash": [5, 15], "gold": [0, 5]},
+       "3": {"equity": [20, 35], "debt": [55, 70], "cash": [5, 10], "gold": [0, 10]},
+       "4": {"equity": [25, 40], "debt": [50, 65], "cash": [5, 10], "gold": [0, 10]},
+       "5": {"equity": [30, 45], "debt": [45, 60], "cash": [0, 10], "gold": [0, 10]}
+     }},
+    {"id": "H_7_15", "label": "7–15 years", "minYears": 7, "maxYears": 15,
+     "note": "Sourced bucket 2 (10–15 years): 25–40% equity; growth-oriented bands extend toward the long-term bucket's 40–50%.",
+     "bands": {
+       "1": {"equity": [15, 30], "debt": [60, 80], "cash": [0, 10], "gold": [0, 10]},
+       "2": {"equity": [25, 40], "debt": [50, 70], "cash": [0, 10], "gold": [0, 10]},
+       "3": {"equity": [35, 50], "debt": [40, 55], "cash": [0, 5], "gold": [0, 10]},
+       "4": {"equity": [45, 60], "debt": [30, 45], "cash": [0, 5], "gold": [0, 10]},
+       "5": {"equity": [55, 70], "debt": [20, 35], "cash": [0, 5], "gold": [0, 10]}
+     }},
+    {"id": "H_15_PLUS", "label": "15+ years", "minYears": 15, "maxYears": 99,
+     "note": "Sourced long-term bucket: 40–50% equity for a retiree; younger accumulators with high capacity commonly go higher — shown as a range, not a prescription.",
+     "bands": {
+       "1": {"equity": [25, 40], "debt": [50, 70], "cash": [0, 5], "gold": [0, 10]},
+       "2": {"equity": [35, 50], "debt": [40, 60], "cash": [0, 5], "gold": [0, 10]},
+       "3": {"equity": [45, 60], "debt": [30, 50], "cash": [0, 5], "gold": [0, 10]},
+       "4": {"equity": [55, 75], "debt": [20, 40], "cash": [0, 5], "gold": [0, 10]},
+       "5": {"equity": [65, 85], "debt": [10, 30], "cash": [0, 5], "gold": [0, 10]}
+     }}
+  ],
+  "retirementBuckets": [
+    {"bucket": 1, "years": "0–7/10", "allocation": "Cash and short-duration debt", "source": "BasuNivesh"},
+    {"bucket": 2, "years": "10–15", "allocation": "25–40% equity, rest debt", "source": "BasuNivesh"},
+    {"bucket": 3, "years": "Long term", "allocation": "40–50% equity", "source": "BasuNivesh"}
+  ],
+  "staggerVsLumpSum": {
+    "title": "Stagger or invest at once?",
+    "points": [
+      "Vanguard (2023, MSCI World 1976–2022, one-year horizon): investing a lump sum at once beat 3-month cost averaging about 68% of the time; 65% when cash earned interest.",
+      "Cost averaging still beat holding cash 69% of the time: waiting is the costly choice.",
+      "The median one-year wealth edge of lump sum was 2.2% for a 100% equity mix and 1.2% for 40/60.",
+      "The case for staggering is behavioural — less regret and smaller early drawdowns — not a return advantage.",
+      "A SIP is the right tool for salary-based investing because that is when the money arrives; for a windfall, evidence favours investing promptly, with an STP only as a regret-management device."
+    ],
+    "sourceUrl": "https://corporate.vanguard.com/content/dam/corp/research/pdf/cost_averaging_invest_now_or_temporarily_hold_your_cash.pdf"
+  }
+}

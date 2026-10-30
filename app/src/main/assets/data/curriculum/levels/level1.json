@@ -1,0 +1,563 @@
+{
+  "id": 1,
+  "title": {"en": "How the market works", "hi": "बाज़ार कैसे काम करता है"},
+  "description": {
+    "en": "Which regulator protects what, who the intermediaries are and what each may do, how primary and secondary markets, orders and settlement work, what an index and an index fund are, which corporate actions and events move prices, the SEBI 2017 fund categories and risk-o-meter, and how to read the Explore tab as context rather than a signal. Completing this level unlocks the Explore tab.",
+    "hi": "कौन-सा नियामक क्या सुरक्षित करता है, मध्यस्थ कौन हैं और हर एक क्या कर सकता है, प्राइमरी और सेकेंडरी बाज़ार, ऑर्डर और सेटलमेंट कैसे काम करते हैं, सूचकांक और इंडेक्स फंड क्या हैं, कौन-से कॉरपोरेट एक्शन और घटनाएँ कीमतें हिलाती हैं, SEBI 2017 की फंड श्रेणियाँ और रिस्क-ओ-मीटर, और एक्सप्लोर टैब को संकेत नहीं बल्कि संदर्भ के रूप में कैसे पढ़ें। यह स्तर पूरा करने पर एक्सप्लोर टैब खुलता है।"
+  },
+  "unlocks": ["EXPLORE"],
+  "modules": [
+    {
+      "id": "L1M1",
+      "title": {"en": "Who runs the market", "hi": "बाज़ार कौन चलाता है"},
+      "lessons": [
+        {
+          "id": "L1M1L1",
+          "title": {"en": "Regulators and what each protects", "hi": "नियामक और हर एक क्या सुरक्षित करता है"},
+          "minutes": 6,
+          "body": "en/L1M1L1.md",
+          "bodyHi": "hi/L1M1L1.md",
+          "sources": [
+            "https://www.sebi.gov.in/sebi_data/attachdocs/1358779330956.pdf",
+            "https://www.sebi.gov.in/legal/circulars/oct-2017/categorization-and-rationalization-of-mutual-fund-schemes_36199.html",
+            "https://www.nism.ac.in/curriculum-investment-adviser-level-1",
+            "https://investor.sebi.gov.in/",
+            "https://www.rbi.org.in/",
+            "https://www.rbi.org.in/Scripts/FAQView.aspx?Id=145",
+            "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63065",
+            "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12721",
+            "https://www.outlookmoney.com/personal-finance/insurance-in-india-vs-the-world-how-far-behind-are-we",
+            "https://npstrust.org.in/about-msf",
+            "https://www.amfiindia.com/distributor-corner/become-mutual-fund-distributor",
+            "https://www.amfiindia.com/net-asset-value/nav-history",
+            "https://www.ncfe.org.in/"
+          ],
+          "reviewedOn": "2026-10-23",
+          "triggers": [],
+          "pairedAction": {"type": "OPEN_GLOSSARY", "label": {"en": "Read the SEBI, RBI, IRDAI, PFRDA, AMFI and SCORES entries", "hi": "SEBI, RBI, IRDAI, PFRDA, AMFI और SCORES की प्रविष्टियाँ पढ़ें"}},
+          "quiz": [
+            {
+              "q": {"en": "Which regulator oversees mutual funds and investment advisers?", "hi": "म्यूचुअल फंड और निवेश सलाहकारों की निगरानी कौन-सा नियामक करता है?"},
+              "options": [
+                {"en": "RBI", "hi": "RBI"},
+                {"en": "SEBI", "hi": "SEBI"},
+                {"en": "IRDAI", "hi": "IRDAI"}
+              ],
+              "answer": 1,
+              "explanation": {"en": "SEBI regulates the securities market, including fund houses, advisers, brokers and exchanges.", "hi": "SEBI प्रतिभूति बाज़ार को नियंत्रित करता है, जिसमें फंड हाउस, सलाहकार, ब्रोकर और एक्सचेंज शामिल हैं।"}
+            },
+            {
+              "q": {"en": "What was the repo rate after RBI's 5–7 October 2026 policy meeting?", "hi": "RBI की 5–7 अक्टूबर 2026 की नीति बैठक के बाद रेपो दर क्या थी?"},
+              "options": [
+                {"en": "5.50%", "hi": "5.50%"},
+                {"en": "6.50%", "hi": "6.50%"},
+                {"en": "8.05%", "hi": "8.05%"}
+              ],
+              "answer": 0,
+              "explanation": {"en": "The repo rate stood at 5.50%; 8.05% is the Floating Rate Savings Bond coupon for Jul–Dec 2026.", "hi": "रेपो दर 5.50% थी; 8.05% जुलाई–दिसंबर 2026 के लिए फ्लोटिंग रेट सेविंग्स बॉन्ड का कूपन है।"}
+            },
+            {
+              "q": {"en": "AMFI is best described as:", "hi": "AMFI सबसे सही रूप में क्या है?"},
+              "options": [
+                {"en": "The regulator of mutual funds", "hi": "म्यूचुअल फंडों का नियामक"},
+                {"en": "The industry body that registers distributors and publishes NAVs", "hi": "वह उद्योग संगठन जो वितरकों को पंजीकृत करता और NAV प्रकाशित करता है"},
+                {"en": "A government ministry", "hi": "एक सरकारी मंत्रालय"}
+              ],
+              "answer": 1,
+              "explanation": {"en": "AMFI issues ARN and EUIN numbers, maintains a code of conduct and publishes NAVs, but SEBI makes the rules.", "hi": "AMFI ARN और EUIN नंबर जारी करता है, आचार संहिता रखता है और NAV प्रकाशित करता है, लेकिन नियम SEBI बनाता है।"}
+            },
+            {
+              "q": {"en": "If a securities-market intermediary does not resolve your complaint, where do you escalate it?", "hi": "अगर कोई प्रतिभूति-बाज़ार मध्यस्थ आपकी शिकायत का समाधान न करे, तो आप उसे कहाँ ले जाते हैं?"},
+              "options": [
+                {"en": "SEBI's SCORES system", "hi": "SEBI की SCORES प्रणाली"},
+                {"en": "The RBI Ombudsman", "hi": "RBI लोकपाल"},
+                {"en": "IRDAI", "hi": "IRDAI"}
+              ],
+              "answer": 0,
+              "explanation": {"en": "SCORES is SEBI's online grievance system; appeals from SEBI orders go to the Securities Appellate Tribunal.", "hi": "SCORES SEBI की ऑनलाइन शिकायत प्रणाली है; SEBI के आदेशों की अपील प्रतिभूति अपीलीय न्यायाधिकरण में जाती है।"}
+            },
+            {
+              "q": {"en": "The National Pension System is regulated by:", "hi": "राष्ट्रीय पेंशन प्रणाली को कौन नियंत्रित करता है?"},
+              "options": [
+                {"en": "PFRDA", "hi": "PFRDA"},
+                {"en": "SEBI", "hi": "SEBI"},
+                {"en": "AMFI", "hi": "AMFI"}
+              ],
+              "answer": 0,
+              "explanation": {"en": "PFRDA regulates NPS, including the Multiple Scheme Framework effective 1 October 2025.", "hi": "PFRDA NPS को नियंत्रित करता है, जिसमें 1 अक्टूबर 2025 से प्रभावी मल्टीपल स्कीम फ्रेमवर्क शामिल है।"}
+            }
+          ]
+        },
+        {
+          "id": "L1M1L2",
+          "title": {"en": "Intermediaries: broker, depository, RTA, AMC, distributor vs adviser", "hi": "मध्यस्थ: ब्रोकर, डिपॉज़िटरी, RTA, AMC, वितरक बनाम सलाहकार"},
+          "minutes": 7,
+          "body": "en/L1M1L2.md",
+          "bodyHi": "hi/L1M1L2.md",
+          "sources": [
+            "https://www.cdslindia.com/Downloads/Publications/Periodic%20Stats/September-2026.pdf",
+            "https://www.nsdl.com/about-us/statistics",
+            "https://www.mfcentral.com/",
+            "https://www.amfiindia.com/distributor-corner/become-mutual-fund-distributor",
+            "https://www.sebi.gov.in/sebi_data/attachdocs/1358779330956.pdf",
+            "https://www.azbpartners.com/bank/overhaul-of-the-regulatory-framework-for-investment-advisers-and-research-analysts/",
+            "https://www.moneylife.in/article/sebi-introduces-major-reforms-for-investment-advisers-and-research-analysts/75888.html",
+            "https://taxguru.in/sebi/regulatory-framework-execution-platforms-facilitating-transactions-direct-plans-schemes-mutual-funds.html",
+            "https://www.angelone.in/news/market-updates/sebi-issues-further-clarifications-on-finfluencer-regulations",
+            "https://www.smallcase.com/learn/",
+            "https://www.nism.ac.in/curriculum-mutual-fund-distributors"
+          ],
+          "reviewedOn": "2026-10-23",
+          "triggers": ["FIRST_HOLDING_ADDED"],
+          "pairedAction": {"type": "OPEN_CHECKLIST", "label": {"en": "Record the registration of each platform or adviser you use", "hi": "आप जो भी प्लेटफ़ॉर्म या सलाहकार इस्तेमाल करते हैं उसका पंजीकरण दर्ज करें"}},
+          "quiz": [
+            {
+              "q": {"en": "Who actually holds your shares in electronic form?", "hi": "आपके शेयर इलेक्ट्रॉनिक रूप में वास्तव में कौन रखता है?"},
+              "options": [
+                {"en": "Your broker", "hi": "आपका ब्रोकर"},
+                {"en": "A depository, CDSL or NSDL, through your depository participant", "hi": "एक डिपॉज़िटरी, CDSL या NSDL, आपके डिपॉज़िटरी पार्टिसिपेंट के ज़रिये"},
+                {"en": "The stock exchange", "hi": "स्टॉक एक्सचेंज"}
+              ],
+              "answer": 1,
+              "explanation": {"en": "The broker places orders; the depository holds the securities in your demat account operated via a DP.", "hi": "ब्रोकर ऑर्डर लगाता है; डिपॉज़िटरी आपके DP के ज़रिये संचालित डीमैट खाते में प्रतिभूतियाँ रखती है।"}
+            },
+            {
+              "q": {"en": "A mutual-fund distributor is paid mainly through:", "hi": "म्यूचुअल-फंड वितरक को मुख्य रूप से भुगतान कैसे मिलता है?"},
+              "options": [
+                {"en": "A fee paid only by the client", "hi": "केवल ग्राहक द्वारा दिया शुल्क"},
+                {"en": "Commission built into the regular plan's expense ratio", "hi": "रेगुलर प्लान के एक्सपेंस रेशियो में शामिल कमीशन"},
+                {"en": "A salary from SEBI", "hi": "SEBI से वेतन"}
+              ],
+              "answer": 1,
+              "explanation": {"en": "Fund houses pay distributors out of the regular plan's higher expense ratio, which is why their interest and yours can differ.", "hi": "फंड हाउस वितरकों को रेगुलर प्लान के ऊँचे एक्सपेंस रेशियो से भुगतान करते हैं, इसीलिए उनका और आपका हित अलग हो सकता है।"}
+            },
+            {
+              "q": {"en": "A SEBI-registered investment adviser may receive payment from:", "hi": "SEBI-पंजीकृत निवेश सलाहकार को भुगतान किससे मिल सकता है?"},
+              "options": [
+                {"en": "Fund houses whose schemes they recommend", "hi": "उन फंड हाउसों से जिनकी स्कीमें वे सुझाते हैं"},
+                {"en": "Only the client being advised", "hi": "केवल उस ग्राहक से जिसे सलाह दी जा रही है"},
+                {"en": "Both fund houses and clients", "hi": "फंड हाउस और ग्राहक दोनों से"}
+              ],
+              "answer": 1,
+              "explanation": {"en": "Regulation 15(2) bars an RIA from remuneration by anyone other than the client for the products advised.", "hi": "विनियम 15(2) RIA को सुझाए गए उत्पादों के लिए ग्राहक के अलावा किसी से पारिश्रमिक लेने से रोकता है।"}
+            },
+            {
+              "q": {"en": "How many beneficial-owner accounts did CDSL report at the end of September 2026?", "hi": "सितंबर 2026 के अंत में CDSL ने कितने बेनिफ़िशियल-ओनर खाते बताए?"},
+              "options": [
+                {"en": "4.72 crore", "hi": "4.72 करोड़"},
+                {"en": "19.34 crore", "hi": "19.34 करोड़"},
+                {"en": "10.06 crore", "hi": "10.06 करोड़"}
+              ],
+              "answer": 1,
+              "explanation": {"en": "CDSL had 19.34 crore accounts and NSDL 4.72 crore; 10.06 crore is the number of contributing SIP accounts.", "hi": "CDSL के पास 19.34 करोड़ खाते थे और NSDL के पास 4.72 करोड़; 10.06 करोड़ योगदान देने वाले SIP खातों की संख्या है।"}
+            },
+            {
+              "q": {"en": "\"Registration does not guarantee performance\" means:", "hi": "\"पंजीकरण प्रदर्शन की गारंटी नहीं देता\" का मतलब है:"},
+              "options": [
+                {"en": "Registered advisers always outperform", "hi": "पंजीकृत सलाहकार हमेशा बेहतर करते हैं"},
+                {"en": "A registration is a licence to operate, not a promise of results", "hi": "पंजीकरण काम करने का लाइसेंस है, परिणाम का वादा नहीं"},
+                {"en": "Unregistered advisers are safer", "hi": "अपंजीकृत सलाहकार ज़्यादा सुरक्षित हैं"}
+              ],
+              "answer": 1,
+              "explanation": {"en": "Check the registration, then still check the product; the licence protects process, not outcomes.", "hi": "पंजीकरण जाँचें, फिर भी उत्पाद जाँचें; लाइसेंस प्रक्रिया की रक्षा करता है, परिणामों की नहीं।"}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L1M2",
+      "title": {"en": "How trades and prices happen", "hi": "ट्रेड और कीमतें कैसे बनती हैं"},
+      "lessons": [
+        {
+          "id": "L1M2L1",
+          "title": {"en": "Primary and secondary markets, orders and settlement", "hi": "प्राइमरी और सेकेंडरी बाज़ार, ऑर्डर और सेटलमेंट"},
+          "minutes": 6,
+          "body": "en/L1M2L1.md",
+          "bodyHi": "hi/L1M2L1.md",
+          "sources": [
+            "https://zerodha.com/varsity/module/introduction-to-stock-markets/",
+            "https://investor.sebi.gov.in/",
+            "https://www.outlookmoney.com/invest/amfi-data-september-2026-equity-mf-inflows-38307-crore-rupees",
+            "https://www.nism.ac.in/curriculum-investment-adviser-level-1",
+            "https://decentro.tech/blog/mutual-fund-investment-apps/",
+            "https://www.business-standard.com/markets/mutual-fund/market-regulator-sebi-nudges-mutual-funds-to-push-bite-sized-sips-125070301189_1.html",
+            "https://www.nism.ac.in/curriculum-mutual-fund-distributors",
+            "https://www.rbi.org.in/Scripts/FAQView.aspx?Id=145",
+            "https://www.tatamutualfund.com/blogs/post-budget-2026-new-tax-map-equity-investors"
+          ],
+          "reviewedOn": "2026-10-23",
+          "triggers": ["FIRST_SIP_LOGGED"],
+          "pairedAction": {"type": "OPEN_PORTFOLIO", "label": {"en": "Log a holding or SIP instalment with its purchase date", "hi": "एक होल्डिंग या SIP किस्त उसकी खरीद तारीख़ के साथ दर्ज करें"}},
+          "quiz": [
+            {
+              "q": {"en": "In an ASBA application for an IPO, your money:", "hi": "IPO के ASBA आवेदन में आपका पैसा:"},
+              "options": [
+                {"en": "Is debited to the company immediately", "hi": "तुरंत कंपनी को डेबिट हो जाता है"},
+                {"en": "Stays blocked in your own bank account until allotment", "hi": "आबंटन तक आपके ही बैंक खाते में ब्लॉक रहता है"},
+                {"en": "Is paid to your broker in advance", "hi": "आपके ब्रोकर को पहले से दे दिया जाता है"}
+              ],
+              "answer": 1,
+              "explanation": {"en": "ASBA stands for Application Supported by Blocked Amount; the block is released if you are not allotted shares.", "hi": "ASBA का अर्थ है Application Supported by Blocked Amount; शेयर आबंटित न होने पर ब्लॉक हट जाता है।"}
+            },
+            {
+              "q": {"en": "A limit order:", "hi": "लिमिट ऑर्डर:"},
+              "options": [
+                {"en": "Executes immediately at any available price", "hi": "किसी भी उपलब्ध कीमत पर तुरंत पूरा होता है"},
+                {"en": "Executes only at your stated price or better, and may not execute at all", "hi": "केवल आपकी बताई कीमत या उससे बेहतर पर पूरा होता है, और पूरा न भी हो"},
+                {"en": "Automatically sells when the price falls", "hi": "कीमत गिरने पर स्वतः बेच देता है"}
+              ],
+              "answer": 1,
+              "explanation": {"en": "A market order takes the best available price; a stop-loss activates on a fall; a limit order gives you price control at the cost of certainty.", "hi": "मार्केट ऑर्डर उपलब्ध सबसे अच्छी कीमत लेता है; स्टॉप-लॉस गिरावट पर सक्रिय होता है; लिमिट ऑर्डर निश्चितता की कीमत पर कीमत का नियंत्रण देता है।"}
+            },
+            {
+              "q": {"en": "Which day's NAV does a mutual-fund purchase receive?", "hi": "म्यूचुअल-फंड खरीद को किस दिन का NAV मिलता है?"},
+              "options": [
+                {"en": "The NAV shown when you tapped 'invest'", "hi": "वह NAV जो 'invest' दबाते समय दिखा"},
+                {"en": "The NAV of the day on which both your request and money reach the fund before the cut-off time", "hi": "उस दिन का NAV जिस दिन आपका अनुरोध और पैसा दोनों कट-ऑफ़ समय से पहले फंड तक पहुँचें"},
+                {"en": "Always the previous day's NAV", "hi": "हमेशा पिछले दिन का NAV"}
+              ],
+              "answer": 1,
+              "explanation": {"en": "If either the request or the payment arrives after cut-off, you receive the next business day's NAV.", "hi": "अगर अनुरोध या भुगतान में से कोई भी कट-ऑफ़ के बाद पहुँचे, तो आपको अगले कारोबारी दिन का NAV मिलता है।"}
+            },
+            {
+              "q": {"en": "Government securities bought through RBI Retail Direct settle on:", "hi": "RBI Retail Direct से खरीदी सरकारी प्रतिभूतियाँ कब सेटल होती हैं?"},
+              "options": [
+                {"en": "T+1, the next business day", "hi": "T+1, अगले कारोबारी दिन"},
+                {"en": "T+5", "hi": "T+5"},
+                {"en": "The same minute", "hi": "उसी मिनट"}
+              ],
+              "answer": 0,
+              "explanation": {"en": "RBI's Retail Direct FAQ states T+1 settlement; for exchange equity, confirm the current cycle on SEBI's or the exchange's site.", "hi": "RBI का Retail Direct FAQ T+1 सेटलमेंट बताता है; एक्सचेंज इक्विटी के लिए SEBI या एक्सचेंज की साइट पर वर्तमान चक्र की पुष्टि करें।"}
+            },
+            {
+              "q": {"en": "The difference between primary and secondary markets is:", "hi": "प्राइमरी और सेकेंडरी बाज़ार में अंतर क्या है?"},
+              "options": [
+                {"en": "Primary issues new securities (IPO, NFO); secondary trades existing ones on an exchange", "hi": "प्राइमरी नई प्रतिभूतियाँ जारी करता है (IPO, NFO); सेकेंडरी मौजूदा का एक्सचेंज पर कारोबार करता है"},
+                {"en": "Primary is for shares, secondary for mutual funds", "hi": "प्राइमरी शेयरों के लिए, सेकेंडरी म्यूचुअल फंडों के लिए"},
+                {"en": "They are the same market under two names", "hi": "वे दो नामों वाला एक ही बाज़ार हैं"}
+              ],
+              "answer": 0,
+              "explanation": {"en": "A security is created once in the primary market and then changes hands many times in the secondary market.", "hi": "प्रतिभूति प्राइमरी बाज़ार में एक बार बनती है और फिर सेकेंडरी बाज़ार में कई बार हाथ बदलती है।"}
+            }
+          ]
+        },
+        {
+          "id": "L1M2L2",
+          "title": {"en": "Indices, index funds and TRI vs PRI", "hi": "सूचकांक, इंडेक्स फंड और TRI बनाम PRI"},
+          "minutes": 6,
+          "body": "en/L1M2L2.md",
+          "bodyHi": "hi/L1M2L2.md",
+          "sources": [
+            "https://zerodha.com/varsity/module/introduction-to-stock-markets/",
+            "https://zerodha.com/varsity/chapter/smart-beta-funds/",
+            "https://www.sebi.gov.in/legal/circulars/oct-2017/categorization-and-rationalization-of-mutual-fund-schemes_36199.html",
+            "https://taxguru.in/sebi/categorization-rationalization-mutual-fund-schemes.html",
+            "https://www.nism.ac.in/curriculum-mutual-fund-distributors",
+            "https://zerodha.com/varsity/module/personalfinance/",
+            "https://www.basunivesh.com/safe-withdrawal-rate-india/",
+            "https://arthgyaan.com/blog/does-the-4-percent-rule-work-in-india.html"
+          ],
+          "reviewedOn": "2026-10-23",
+          "triggers": [],
+          "pairedAction": {"type": "OPEN_INSTRUMENTS", "label": {"en": "Find the index funds and ETFs row in the Instruments table", "hi": "इंस्ट्रूमेंट्स तालिका में इंडेक्स फंड और ETF की पंक्ति ढूँढें"}},
+          "quiz": [
+            {
+              "q": {"en": "The Nifty 50 is maintained by:", "hi": "निफ़्टी 50 को कौन रखता है?"},
+              "options": [
+                {"en": "BSE", "hi": "BSE"},
+                {"en": "NSE", "hi": "NSE"},
+                {"en": "SEBI", "hi": "SEBI"}
+              ],
+              "answer": 1,
+              "explanation": {"en": "NSE maintains the Nifty 50 and BSE maintains the Sensex; SEBI regulates but does not run indices.", "hi": "NSE निफ़्टी 50 रखता है और BSE सेंसेक्स; SEBI नियंत्रित करता है लेकिन सूचकांक नहीं चलाता।"}
+            },
+            {
+              "q": {"en": "SEBI requires an index fund or ETF to hold at least what share of its assets in its index's securities?", "hi": "SEBI इंडेक्स फंड या ETF से अपनी संपत्ति का कम से कम कितना हिस्सा अपने सूचकांक की प्रतिभूतियों में रखने की अपेक्षा करता है?"},
+              "options": [
+                {"en": "65%", "hi": "65%"},
+                {"en": "80%", "hi": "80%"},
+                {"en": "95%", "hi": "95%"}
+              ],
+              "answer": 2,
+              "explanation": {"en": "The 2017 categorisation circular sets a 95% floor for index funds, ETFs and fund-of-funds.", "hi": "2017 का वर्गीकरण परिपत्र इंडेक्स फंड, ETF और फंड-ऑफ़-फंड्स के लिए 95% की न्यूनतम सीमा तय करता है।"}
+            },
+            {
+              "q": {"en": "The fair benchmark for a fund's NAV is:", "hi": "फंड के NAV के लिए उचित बेंचमार्क क्या है?"},
+              "options": [
+                {"en": "A price return index (PRI)", "hi": "प्राइस रिटर्न इंडेक्स (PRI)"},
+                {"en": "A total return index (TRI)", "hi": "टोटल रिटर्न इंडेक्स (TRI)"},
+                {"en": "Another fund's NAV", "hi": "किसी दूसरे फंड का NAV"}
+              ],
+              "answer": 1,
+              "explanation": {"en": "A fund's NAV includes dividends received, so it should be compared with an index that also includes reinvested dividends.", "hi": "फंड का NAV मिले डिविडेंड शामिल करता है, इसलिए उसकी तुलना ऐसे सूचकांक से होनी चाहिए जो पुनर्निवेशित डिविडेंड भी शामिल करे।"}
+            },
+            {
+              "q": {"en": "Under SEBI's size bands, a mid-cap company is ranked:", "hi": "SEBI के आकार-बैंड के अनुसार मिड-कैप कंपनी किस क्रम में है?"},
+              "options": [
+                {"en": "1st to 100th by market value", "hi": "बाज़ार मूल्य से 1 से 100वीं"},
+                {"en": "101st to 250th by market value", "hi": "बाज़ार मूल्य से 101 से 250वीं"},
+                {"en": "251st onward by market value", "hi": "बाज़ार मूल्य से 251वीं से आगे"}
+              ],
+              "answer": 1,
+              "explanation": {"en": "Large cap is 1st to 100th, mid cap 101st to 250th, small cap 251st onward; AMFI updates the list every six months.", "hi": "लार्ज कैप 1 से 100वीं, मिड कैप 101 से 250वीं, स्मॉल कैप 251वीं से आगे; AMFI हर छह महीने सूची अपडेट करता है।"}
+            },
+            {
+              "q": {"en": "What is the practical difference between an ETF and an index fund?", "hi": "ETF और इंडेक्स फंड में व्यावहारिक अंतर क्या है?"},
+              "options": [
+                {"en": "An ETF trades on the exchange and needs a demat account; an index fund is bought from the fund house at the day's NAV", "hi": "ETF एक्सचेंज पर कारोबार होता है और डीमैट खाता चाहता है; इंडेक्स फंड फंड हाउस से दिन के NAV पर खरीदा जाता है"},
+                {"en": "An ETF does not follow an index", "hi": "ETF किसी सूचकांक का अनुसरण नहीं करता"},
+                {"en": "An index fund needs a demat account; an ETF does not", "hi": "इंडेक्स फंड को डीमैट खाता चाहिए; ETF को नहीं"}
+              ],
+              "answer": 0,
+              "explanation": {"en": "Both copy an index; they differ in how you buy them, and both are judged on expense ratio and tracking error.", "hi": "दोनों सूचकांक की नक़ल करते हैं; अंतर खरीदने के तरीके में है, और दोनों को एक्सपेंस रेशियो और ट्रैकिंग एरर पर आँका जाता है।"}
+            }
+          ]
+        },
+        {
+          "id": "L1M2L3",
+          "title": {"en": "Corporate actions and key events: what moves prices", "hi": "कॉरपोरेट एक्शन और मुख्य घटनाएँ: कीमतें किससे हिलती हैं"},
+          "minutes": 6,
+          "body": "en/L1M2L3.md",
+          "bodyHi": "hi/L1M2L3.md",
+          "sources": [
+            "https://zerodha.com/varsity/module/introduction-to-stock-markets/",
+            "https://cleartax.in/s/tds-rate-chart",
+            "https://www.sahi.com/blogs/ltcg-tax-mutual-funds-stocks-budget-2026",
+            "https://www.tatamutualfund.com/blogs/post-budget-2026-new-tax-map-equity-investors",
+            "https://razorpay.com/learn/union-budget-2026-27-new-tax-rules-highlights-and-more/",
+            "https://www.rbi.org.in/",
+            "https://www.mospi.gov.in/uploads/latestreleasesfiles/1791801549227-Press%20Release%20for%20the%20month%20of%20September,%202026.pdf",
+            "https://www.finnovate.in/learn/blog/india-cpi-inflation-september-2026",
+            "https://www.outlookmoney.com/retirement/pension/small-savings-rates-unchanged-ppf-at-710-per-cent-nsc-at-770-per-cent",
+            "https://www.angelone.in/news/market-updates/sebi-issues-further-clarifications-on-finfluencer-regulations"
+          ],
+          "reviewedOn": "2026-10-23",
+          "triggers": ["FIRST_HOLDING_ADDED"],
+          "pairedAction": {"type": "OPEN_MARKET_CONTEXT", "label": {"en": "Read the repo-rate and CPI tiles and their as-of dates", "hi": "रेपो-दर और CPI टाइलें और उनकी as-of तारीख़ें पढ़ें"}},
+          "quiz": [
+            {
+              "q": {"en": "After a bonus issue, the total value of your holding:", "hi": "बोनस इश्यू के बाद आपकी होल्डिंग का कुल मूल्य:"},
+              "options": [
+                {"en": "Doubles", "hi": "दोगुना हो जाता है"},
+                {"en": "Stays the same; you hold more shares at an adjusted price", "hi": "वही रहता है; आपके पास समायोजित कीमत पर ज़्यादा शेयर होते हैं"},
+                {"en": "Falls to zero", "hi": "शून्य हो जाता है"}
+              ],
+              "answer": 1,
+              "explanation": {"en": "A bonus changes the number of shares, not the company's value, so the price adjusts and your slice is unchanged.", "hi": "बोनस शेयरों की संख्या बदलता है, कंपनी का मूल्य नहीं, इसलिए कीमत समायोजित होती है और आपका हिस्सा वही रहता है।"}
+            },
+            {
+              "q": {"en": "From 1 April 2026, money received in a share buyback is taxed as:", "hi": "1 अप्रैल 2026 से शेयर बायबैक में मिला पैसा किस रूप में कर योग्य है?"},
+              "options": [
+                {"en": "Dividend income", "hi": "डिविडेंड आय"},
+                {"en": "Capital gains", "hi": "पूँजीगत लाभ"},
+                {"en": "It is exempt", "hi": "यह कर-मुक्त है"}
+              ],
+              "answer": 1,
+              "explanation": {"en": "Budget 2026 moved buyback proceeds from dividend treatment to capital-gains treatment for shareholders.", "hi": "बजट 2026 ने शेयरधारकों के लिए बायबैक आय को डिविडेंड से पूँजीगत-लाभ कराधान में बदल दिया।"}
+            },
+            {
+              "q": {"en": "At its 5–7 October 2026 meeting, RBI's Monetary Policy Committee:", "hi": "5–7 अक्टूबर 2026 की बैठक में RBI की मौद्रिक नीति समिति ने:"},
+              "options": [
+                {"en": "Kept the repo rate at 5.50%", "hi": "रेपो दर 5.50% पर रखी"},
+                {"en": "Cut the repo rate to 5.00%", "hi": "रेपो दर घटाकर 5.00% की"},
+                {"en": "Raised the repo rate to 6.00%", "hi": "रेपो दर बढ़ाकर 6.00% की"}
+              ],
+              "answer": 0,
+              "explanation": {"en": "The repo rate stood at 5.50% after the October 2026 decision, per RBI's homepage.", "hi": "RBI के होमपेज के अनुसार अक्टूबर 2026 के निर्णय के बाद रेपो दर 5.50% रही।"}
+            },
+            {
+              "q": {"en": "SEBI's January 2025 clarification says investor educators may:", "hi": "SEBI का जनवरी 2025 का स्पष्टीकरण कहता है कि निवेशक शिक्षक:"},
+              "options": [
+                {"en": "Predict price trends from recent market data", "hi": "हाल के बाज़ार डेटा से कीमत रुझानों की भविष्यवाणी कर सकते हैं"},
+                {"en": "Not use recent market data to predict trends or claim returns", "hi": "रुझानों की भविष्यवाणी या रिटर्न के दावे के लिए हाल के बाज़ार डेटा का उपयोग नहीं कर सकते"},
+                {"en": "Recommend specific stocks if they disclose it", "hi": "प्रकटन करने पर विशेष शेयर सुझा सकते हैं"}
+              ],
+              "answer": 1,
+              "explanation": {"en": "That is why Explore shows dated facts about what has happened and never suggests what will.", "hi": "इसीलिए एक्सप्लोर दिनांकित तथ्य दिखाता है कि क्या हुआ और कभी नहीं सुझाता कि क्या होगा।"}
+            },
+            {
+              "q": {"en": "TDS on dividends from a company applies at:", "hi": "किसी कंपनी से मिले डिविडेंड पर TDS कब लगता है?"},
+              "options": [
+                {"en": "10% once dividends exceed ₹10,000 in a year", "hi": "एक साल में ₹10,000 से अधिक डिविडेंड पर 10%"},
+                {"en": "20% above ₹1.25 lakh", "hi": "₹1.25 लाख से ऊपर 20%"},
+                {"en": "No TDS applies to dividends", "hi": "डिविडेंड पर कोई TDS नहीं"}
+              ],
+              "answer": 0,
+              "explanation": {"en": "Section 194 applies 10% TDS above ₹10,000 a year; dividends themselves are taxed at your slab rate.", "hi": "धारा 194 साल में ₹10,000 से ऊपर 10% TDS लगाती है; डिविडेंड स्वयं आपकी स्लैब दर पर कर योग्य हैं।"}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L1M3",
+      "title": {"en": "Reading funds and the Explore tab", "hi": "फंड और एक्सप्लोर टैब को पढ़ना"},
+      "lessons": [
+        {
+          "id": "L1M3L1",
+          "title": {"en": "SEBI fund categories at a glance, the risk-o-meter, direct vs regular", "hi": "एक नज़र में SEBI फंड श्रेणियाँ, रिस्क-ओ-मीटर, डायरेक्ट बनाम रेगुलर"},
+          "minutes": 7,
+          "body": "en/L1M3L1.md",
+          "bodyHi": "hi/L1M3L1.md",
+          "sources": [
+            "https://www.sebi.gov.in/legal/circulars/oct-2017/categorization-and-rationalization-of-mutual-fund-schemes_36199.html",
+            "https://taxguru.in/sebi/categorization-rationalization-mutual-fund-schemes.html",
+            "https://cleartax.in/s/elss",
+            "https://www.sebi.gov.in/legal/circulars/oct-2020/circular-on-product-labeling-in-mutual-fund-schemes-risk-o-meter_47796.html",
+            "https://groww.in/p/riskometer",
+            "https://zerodha.com/varsity/module/personalfinance/",
+            "https://www.nism.ac.in/curriculum-mutual-fund-distributors",
+            "https://taxguru.in/sebi/regulatory-framework-execution-platforms-facilitating-transactions-direct-plans-schemes-mutual-funds.html",
+            "https://www.tatamutualfund.com/blogs/post-budget-2026-new-tax-map-equity-investors",
+            "https://www.sahi.com/blogs/ltcg-tax-mutual-funds-stocks-budget-2026"
+          ],
+          "reviewedOn": "2026-10-23",
+          "triggers": [],
+          "pairedAction": {"type": "OPEN_SCREENER", "label": {"en": "Browse the screener by category with no filters applied", "hi": "बिना फ़िल्टर के स्क्रीनर को श्रेणी के अनुसार देखें"}},
+          "quiz": [
+            {
+              "q": {"en": "A Large Cap scheme must hold at least what share in the top 100 companies?", "hi": "लार्ज कैप स्कीम को शीर्ष 100 कंपनियों में कम से कम कितना हिस्सा रखना होता है?"},
+              "options": [
+                {"en": "65%", "hi": "65%"},
+                {"en": "80%", "hi": "80%"},
+                {"en": "95%", "hi": "95%"}
+              ],
+              "answer": 1,
+              "explanation": {"en": "Large Cap requires 80%; Mid Cap and Small Cap require 65% in their bands; index funds require 95%.", "hi": "लार्ज कैप के लिए 80% ज़रूरी है; मिड कैप और स्मॉल कैप के लिए अपने बैंड में 65%; इंडेक्स फंड के लिए 95%।"}
+            },
+            {
+              "q": {"en": "A Liquid scheme holds instruments maturing within:", "hi": "लिक्विड स्कीम कितनी अवधि में परिपक्व होने वाले साधन रखती है?"},
+              "options": [
+                {"en": "91 days", "hi": "91 दिन"},
+                {"en": "1 to 3 years", "hi": "1 से 3 साल"},
+                {"en": "More than 7 years", "hi": "7 साल से अधिक"}
+              ],
+              "answer": 0,
+              "explanation": {"en": "Liquid is up to 91 days; Short Duration is 1–3 years and Long Duration over 7 years by Macaulay duration.", "hi": "लिक्विड 91 दिन तक है; मैकॉले ड्यूरेशन से शॉर्ट ड्यूरेशन 1–3 साल और लॉन्ग ड्यूरेशन 7 साल से अधिक।"}
+            },
+            {
+              "q": {"en": "The only difference between the direct and regular plans of a scheme is:", "hi": "किसी स्कीम के डायरेक्ट और रेगुलर प्लान में एकमात्र अंतर क्या है?"},
+              "options": [
+                {"en": "The portfolio", "hi": "पोर्टफ़ोलियो"},
+                {"en": "The fund manager", "hi": "फंड मैनेजर"},
+                {"en": "The distributor commission included in the regular plan's expense ratio", "hi": "रेगुलर प्लान के एक्सपेंस रेशियो में शामिल वितरक कमीशन"}
+              ],
+              "answer": 2,
+              "explanation": {"en": "Both plans hold the same portfolio under the same manager; the direct plan's NAV grows faster by the commission saved.", "hi": "दोनों प्लान एक ही मैनेजर के तहत एक ही पोर्टफ़ोलियो रखते हैं; डायरेक्ट प्लान का NAV बचे कमीशन के बराबर तेज़ बढ़ता है।"}
+            },
+            {
+              "q": {"en": "What does the bundled data say about the six-level risk-o-meter?", "hi": "छह-स्तरीय रिस्क-ओ-मीटर के बारे में बंडल किया गया डेटा क्या कहता है?"},
+              "options": [
+                {"en": "It is confirmed from the circular's text", "hi": "यह परिपत्र के पाठ से पुष्ट है"},
+                {"en": "The October 2020 circular exists but its six-level detail is unverified", "hi": "अक्टूबर 2020 का परिपत्र मौजूद है लेकिन उसका छह-स्तरीय विवरण असत्यापित है"},
+                {"en": "The risk-o-meter was abolished", "hi": "रिस्क-ओ-मीटर समाप्त कर दिया गया"}
+              ],
+              "answer": 1,
+              "explanation": {"en": "Only the circular's existence was verified; confirm the six levels from SEBI's PDF.", "hi": "केवल परिपत्र के अस्तित्व की पुष्टि हुई; छह स्तरों की पुष्टि SEBI की PDF से करें।"}
+            },
+            {
+              "q": {"en": "Each ELSS instalment is locked in for:", "hi": "हर ELSS किस्त कितने समय के लिए लॉक रहती है?"},
+              "options": [
+                {"en": "1 year", "hi": "1 साल"},
+                {"en": "3 years from that instalment's date", "hi": "उस किस्त की तारीख़ से 3 साल"},
+                {"en": "5 years", "hi": "5 साल"}
+              ],
+              "answer": 1,
+              "explanation": {"en": "ELSS has a three-year lock-in per instalment; solution-oriented schemes have a five-year lock-in.", "hi": "ELSS में प्रति किस्त तीन साल का लॉक-इन है; सॉल्यूशन-ओरिएंटेड स्कीमों में पाँच साल का।"}
+            }
+          ]
+        },
+        {
+          "id": "L1M3L2",
+          "title": {"en": "What the numbers on Explore mean: context, not a signal", "hi": "एक्सप्लोर की संख्याओं का मतलब: संदर्भ, संकेत नहीं"},
+          "minutes": 7,
+          "body": "en/L1M3L2.md",
+          "bodyHi": "hi/L1M3L2.md",
+          "sources": [
+            "https://www.kotakneo.com/news/mutual-funds/sip-inflows-hit-record-32490-crore-september/",
+            "https://www.outlookmoney.com/invest/amfi-data-september-2026-equity-mf-inflows-38307-crore-rupees",
+            "https://www.amfiindia.com/mutual-fund",
+            "https://telanganatoday.com/sip-stoppage-ratio-falls-to-78-5pc-in-september-as-inflows-hit-record-high",
+            "https://www.outlookmoney.com/invest/mutual-funds/sip-stoppage-ratio-surges-to-all-time-high-in-april-2025",
+            "https://businessworld.in/article/sitharaman-says-numbers-speak-for-themselves-as-indians-increasingly-opting-new-tax-regime-530374",
+            "https://cafemutual.com/news/industry/27430-difference-between-investor-returns-and-equity-fund-returns-is-5",
+            "https://www.cdslindia.com/Downloads/Publications/Periodic%20Stats/September-2026.pdf",
+            "https://www.nsdl.com/about-us/statistics",
+            "https://www.sebi.gov.in/sebi_data/commondocs/jan-2026/Investor%20Survey%202025%20Main%20Report.pdf",
+            "https://moneylife.in/article/just-1-in-10-indian-households-invests-in-stocks-finfluencers-driving-retail-trends-sebi-survey/78471.html",
+            "https://www.outlookmoney.com/invest/equity/sebi-investor-survey-63-per-cent-households-aware-of-market-products-participation-lags-at-950-per-cent",
+            "https://www.sebi.gov.in/sebi_data/attachdocs/1358779330956.pdf"
+          ],
+          "reviewedOn": "2026-10-23",
+          "triggers": ["FIRST_EXPLORE_VISIT"],
+          "pairedAction": {"type": "OPEN_MARKET_CONTEXT", "label": {"en": "Find the SIP-inflow and stoppage-ratio tiles and their as-of dates", "hi": "SIP-प्रवाह और स्टॉपेज-अनुपात टाइलें और उनकी as-of तारीख़ें ढूँढें"}},
+          "quiz": [
+            {
+              "q": {"en": "Monthly SIP inflows in September 2026 were a record:", "hi": "सितंबर 2026 में मासिक SIP प्रवाह रिकॉर्ड कितना था?"},
+              "options": [
+                {"en": "₹29,361 crore", "hi": "₹29,361 करोड़"},
+                {"en": "₹32,490 crore", "hi": "₹32,490 करोड़"},
+                {"en": "₹38,307 crore", "hi": "₹38,307 करोड़"}
+              ],
+              "answer": 1,
+              "explanation": {"en": "SIP inflows were ₹32,490 crore; ₹29,361 crore was September 2025 and ₹38,307 crore was net equity inflow.", "hi": "SIP प्रवाह ₹32,490 करोड़ था; ₹29,361 करोड़ सितंबर 2025 का था और ₹38,307 करोड़ शुद्ध इक्विटी प्रवाह।"}
+            },
+            {
+              "q": {"en": "Why does the SIP stoppage ratio overstate true exits?", "hi": "SIP स्टॉपेज अनुपात वास्तविक निकास को बढ़ाकर क्यों दिखाता है?"},
+              "options": [
+                {"en": "It counts SIPs that matured or were switched between schemes as stopped", "hi": "यह परिपक्व हुई या स्कीमों के बीच बदली गई SIP को भी रुकी हुई गिनता है"},
+                {"en": "It counts new SIPs twice", "hi": "यह नई SIP को दो बार गिनता है"},
+                {"en": "It excludes stopped SIPs", "hi": "यह रुकी SIP को बाहर रखता है"}
+              ],
+              "answer": 0,
+              "explanation": {"en": "The numerator includes completed and switched SIPs, which is why it spiked to 297.73% in April 2025.", "hi": "अंश में पूरी हुई और बदली गई SIP शामिल हैं, इसीलिए अप्रैल 2025 में यह 297.73% तक उछला।"}
+            },
+            {
+              "q": {"en": "SEBI's Investor Survey 2025 found what share of households participate in securities markets?", "hi": "SEBI के निवेशक सर्वे 2025 में कितने प्रतिशत परिवार प्रतिभूति बाज़ारों में भाग लेते पाए गए?"},
+              "options": [
+                {"en": "63%", "hi": "63%"},
+                {"en": "About 9.5%", "hi": "लगभग 9.5%"},
+                {"en": "27.18%", "hi": "27.18%"}
+              ],
+              "answer": 1,
+              "explanation": {"en": "63% were aware of at least one product but only about 9.5% participated; 27.18% is the 2019 financial-literacy figure.", "hi": "63% कम से कम एक उत्पाद से अवगत थे लेकिन केवल लगभग 9.5% भाग लेते थे; 27.18% 2019 का वित्तीय-साक्षरता आँकड़ा है।"}
+            },
+            {
+              "q": {"en": "The phrase \"context, not a signal\" on Explore rests on:", "hi": "एक्सप्लोर पर \"संदर्भ, संकेत नहीं\" वाक्य किस पर आधारित है?"},
+              "options": [
+                {"en": "SEBI's Reg. 4(a) exemption for general market comments that name no specific security", "hi": "किसी विशेष प्रतिभूति का नाम न लेने वाली सामान्य बाज़ार टिप्पणियों के लिए SEBI की विनियम 4(a) छूट"},
+                {"en": "An RBI rule on the repo rate", "hi": "रेपो दर पर RBI का नियम"},
+                {"en": "AMFI's distributor code of conduct", "hi": "AMFI की वितरक आचार संहिता"}
+              ],
+              "answer": 0,
+              "explanation": {"en": "The app shows aggregate, dated public data and never names, ranks or recommends a security or scheme.", "hi": "ऐप समग्र, दिनांकित सार्वजनिक डेटा दिखाता है और कभी किसी प्रतिभूति या स्कीम का नाम, रैंकिंग या सिफ़ारिश नहीं करता।"}
+            },
+            {
+              "q": {"en": "A large net inflow into one fund category last month tells you:", "hi": "पिछले महीने किसी एक फंड श्रेणी में बड़ा शुद्ध प्रवाह आपको क्या बताता है?"},
+              "options": [
+                {"en": "What that category will do next month", "hi": "वह श्रेणी अगले महीने क्या करेगी"},
+                {"en": "What other investors did last month", "hi": "अन्य निवेशकों ने पिछले महीने क्या किया"},
+                {"en": "Which scheme to buy", "hi": "कौन-सी स्कीम खरीदें"}
+              ],
+              "answer": 1,
+              "explanation": {"en": "Flow data is a mirror, not a map; a fund-house study found investors who chased flows trailed their funds by about five percentage points a year.", "hi": "प्रवाह डेटा आईना है, नक़्शा नहीं; एक फंड-हाउस अध्ययन में प्रवाह का पीछा करने वाले निवेशक अपने फंडों से सालाना लगभग पाँच प्रतिशत अंक पीछे रहे।"}
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {"term": {"en": "SEBI", "hi": "SEBI"}, "definition": {"en": "Securities and Exchange Board of India, the regulator of exchanges, brokers, depositories, mutual funds, investment advisers and research analysts.", "hi": "भारतीय प्रतिभूति और विनिमय बोर्ड, एक्सचेंजों, ब्रोकरों, डिपॉज़िटरियों, म्यूचुअल फंडों, निवेश सलाहकारों और रिसर्च एनालिस्टों का नियामक।"}, "lessonId": "L1M1L1"},
+    {"term": {"en": "Repo rate", "hi": "रेपो दर"}, "definition": {"en": "The rate at which RBI lends to banks, set by the Monetary Policy Committee; 5.50% after the 7 October 2026 decision and the anchor for short-term yields.", "hi": "वह दर जिस पर RBI बैंकों को उधार देता है, मौद्रिक नीति समिति द्वारा तय; 7 अक्टूबर 2026 के निर्णय के बाद 5.50% और अल्पावधि यील्ड का आधार।"}, "lessonId": "L1M1L1"},
+    {"term": {"en": "SCORES", "hi": "SCORES"}, "definition": {"en": "SEBI's online complaint system for grievances against securities-market intermediaries and listed companies.", "hi": "प्रतिभूति-बाज़ार मध्यस्थों और सूचीबद्ध कंपनियों के विरुद्ध शिकायतों के लिए SEBI की ऑनलाइन शिकायत प्रणाली।"}, "lessonId": "L1M1L1"},
+    {"term": {"en": "Depository participant (DP)", "hi": "डिपॉज़िटरी पार्टिसिपेंट (DP)"}, "definition": {"en": "The bank or broker through which you open and operate a demat account with CDSL or NSDL, where your securities are held electronically.", "hi": "वह बैंक या ब्रोकर जिसके ज़रिये आप CDSL या NSDL में डीमैट खाता खोलते और चलाते हैं, जहाँ आपकी प्रतिभूतियाँ इलेक्ट्रॉनिक रूप में रहती हैं।"}, "lessonId": "L1M1L2"},
+    {"term": {"en": "Registered investment adviser (RIA)", "hi": "पंजीकृत निवेश सलाहकार (RIA)"}, "definition": {"en": "A SEBI-registered adviser paid only by the client, bound to risk-profile and suitability rules, with a fixed-fee cap of ₹1.51 lakh a year per client since December 2024.", "hi": "SEBI-पंजीकृत सलाहकार जिसे केवल ग्राहक भुगतान करता है, रिस्क-प्रोफ़ाइल और उपयुक्तता नियमों से बँधा, दिसंबर 2024 से प्रति ग्राहक सालाना ₹1.51 लाख की निश्चित-शुल्क सीमा के साथ।"}, "lessonId": "L1M1L2"},
+    {"term": {"en": "ASBA", "hi": "ASBA"}, "definition": {"en": "Application Supported by Blocked Amount: the IPO application method in which money stays blocked in your own bank account until shares are allotted.", "hi": "Application Supported by Blocked Amount: IPO आवेदन की वह विधि जिसमें शेयर आबंटित होने तक पैसा आपके ही बैंक खाते में ब्लॉक रहता है।"}, "lessonId": "L1M2L1"},
+    {"term": {"en": "Index fund", "hi": "इंडेक्स फंड"}, "definition": {"en": "A scheme that copies an index, holding at least 95% of its assets in the index's securities under SEBI's 2017 circular; judged on expense ratio and tracking error.", "hi": "ऐसी स्कीम जो सूचकांक की नक़ल करती है, SEBI के 2017 परिपत्र के तहत अपनी संपत्ति का कम से कम 95% सूचकांक की प्रतिभूतियों में रखती है; एक्सपेंस रेशियो और ट्रैकिंग एरर पर आँकी जाती है।"}, "lessonId": "L1M2L2"},
+    {"term": {"en": "Total return index (TRI)", "hi": "टोटल रिटर्न इंडेक्स (TRI)"}, "definition": {"en": "An index that includes reinvested dividends as well as price changes, and therefore the fair benchmark for a fund's NAV; a price return index (PRI) counts only prices.", "hi": "ऐसा सूचकांक जो कीमत के बदलाव के साथ पुनर्निवेशित डिविडेंड भी शामिल करता है, इसलिए फंड के NAV के लिए उचित बेंचमार्क; प्राइस रिटर्न इंडेक्स (PRI) केवल कीमतें गिनता है।"}, "lessonId": "L1M2L2"},
+    {"term": {"en": "Risk-o-meter", "hi": "रिस्क-ओ-मीटर"}, "definition": {"en": "SEBI's mandatory risk label on every scheme under the 5 October 2020 circular; the six-level detail is unverified in the bundled data.", "hi": "5 अक्टूबर 2020 के परिपत्र के तहत हर स्कीम पर SEBI का अनिवार्य जोखिम लेबल; छह-स्तरीय विवरण बंडल किए गए डेटा में असत्यापित है।"}, "lessonId": "L1M3L1"},
+    {"term": {"en": "SIP stoppage ratio", "hi": "SIP स्टॉपेज अनुपात"}, "definition": {"en": "SIPs discontinued or completed in a month divided by SIPs newly registered; 78.5% in September 2026, and it overstates exits because matured and switched SIPs are counted.", "hi": "एक महीने में बंद या पूरी हुई SIP को नई पंजीकृत SIP से भाग देने पर; सितंबर 2026 में 78.5%, और यह निकास को बढ़ाकर दिखाता है क्योंकि परिपक्व और बदली गई SIP गिनी जाती हैं।"}, "lessonId": "L1M3L2"}
+  ]
+}

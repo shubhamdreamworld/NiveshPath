@@ -1,0 +1,288 @@
+{
+ "fiscalYear": "2026-27",
+ "numberingScheme": "ITA2025",
+ "effectiveFrom": "2026-04-01",
+ "effectiveTo": "2027-03-31",
+ "rulesLastReviewed": "2026-10-23",
+ "confidence": "concordant-secondary",
+ "sources": [
+  "https://cleartax.in/s/income-tax-slabs",
+  "https://razorpay.com/learn/union-budget-2026-27-new-tax-rules-highlights-and-more/",
+  "https://cleartax.in/s/long-term-capital-gains-ltcg-tax",
+  "https://www.sahi.com/blogs/ltcg-tax-mutual-funds-stocks-budget-2026",
+  "https://www.tatamutualfund.com/blogs/post-budget-2026-new-tax-map-equity-investors",
+  "https://cleartax.in/s/tds-rate-chart",
+  "https://cleartax.in/s/80c-80-deductions",
+  "https://cleartax.in/s/medical-insurance",
+  "https://cleartax.in/s/hra-house-rent-allowance",
+  "https://cleartax.in/s/home-loan-tax-benefit"
+ ],
+ "regimes": {
+  "new": {
+   "slabs": [
+    {
+     "from": 0,
+     "to": 400000,
+     "ratePct": 0
+    },
+    {
+     "from": 400000,
+     "to": 800000,
+     "ratePct": 5
+    },
+    {
+     "from": 800000,
+     "to": 1200000,
+     "ratePct": 10
+    },
+    {
+     "from": 1200000,
+     "to": 1600000,
+     "ratePct": 15
+    },
+    {
+     "from": 1600000,
+     "to": 2000000,
+     "ratePct": 20
+    },
+    {
+     "from": 2000000,
+     "to": 2400000,
+     "ratePct": 25
+    },
+    {
+     "from": 2400000,
+     "to": null,
+     "ratePct": 30
+    }
+   ],
+   "standardDeduction": 75000,
+   "rebate87A": {
+    "maxIncome": 1200000,
+    "maxRebate": 60000,
+    "marginalRelief": true,
+    "excludesSpecialRate": true
+   },
+   "allowedDeductions": [
+    "STD",
+    "24B_LETOUT",
+    "80CCD2",
+    "80CCH",
+    "FAMILY_PENSION"
+   ],
+   "deductionCaps": {},
+   "employerNpsCapPct": 14
+  },
+  "old": {
+   "slabs": [
+    {
+     "from": 0,
+     "to": 250000,
+     "ratePct": 0
+    },
+    {
+     "from": 250000,
+     "to": 500000,
+     "ratePct": 5
+    },
+    {
+     "from": 500000,
+     "to": 1000000,
+     "ratePct": 20
+    },
+    {
+     "from": 1000000,
+     "to": null,
+     "ratePct": 30
+    }
+   ],
+   "seniorExempt": 300000,
+   "superSeniorExempt": 500000,
+   "standardDeduction": 50000,
+   "rebate87A": {
+    "maxIncome": 500000,
+    "maxRebate": 12500,
+    "marginalRelief": false,
+    "excludesSpecialRate": true
+   },
+   "allowedDeductions": [
+    "STD",
+    "HRA",
+    "80C",
+    "80CCD1B",
+    "80D",
+    "24B_SELF",
+    "24B_LETOUT",
+    "80CCD2",
+    "80TTA",
+    "OTHER_OLD",
+    "80GG"
+   ],
+   "deductionCaps": {
+    "80C": 150000,
+    "80CCD1B": 50000,
+    "80D_SELF": 25000,
+    "80D_SELF_SENIOR": 50000,
+    "80D_PARENTS": 25000,
+    "80D_PARENTS_SENIOR": 50000,
+    "24B_SELF": 200000,
+    "80GG": 60000
+   },
+   "employerNpsCapPct": 10
+  }
+ },
+ "surcharge": [
+  {
+   "from": 5000000,
+   "to": 10000000,
+   "ratePctNew": 10,
+   "ratePctOld": 10
+  },
+  {
+   "from": 10000000,
+   "to": 20000000,
+   "ratePctNew": 15,
+   "ratePctOld": 15
+  },
+  {
+   "from": 20000000,
+   "to": 50000000,
+   "ratePctNew": 25,
+   "ratePctOld": 25
+  },
+  {
+   "from": 50000000,
+   "to": null,
+   "ratePctNew": 25,
+   "ratePctOld": 37
+  }
+ ],
+ "surchargeCapOnLtcgPct": 15,
+ "cessPct": 4,
+ "capitalGains": [
+  {
+   "asset": "LISTED_EQUITY",
+   "label": "Listed equity, equity-oriented MF, REIT/InvIT units",
+   "ltMonths": 12,
+   "ltcgPct": 12.5,
+   "ltcgExemption": 125000,
+   "stcgPct": 20,
+   "grandfatheringDate": "2018-01-31",
+   "section1961": "112A / 111A",
+   "section2025": "198",
+   "note": "STT 0.001% on equity-fund redemption; each SIP instalment has its own holding period; 87A rebate not available on these gains."
+  },
+  {
+   "asset": "UNLISTED_SHARES",
+   "label": "Unlisted shares",
+   "ltMonths": 24,
+   "ltcgPct": 12.5,
+   "ltcgExemption": 0,
+   "stcgAtSlab": true,
+   "section1961": "112",
+   "section2025": "197"
+  },
+  {
+   "asset": "LAND_BUILDING",
+   "label": "Land / building",
+   "ltMonths": 24,
+   "ltcgPct": 12.5,
+   "ltcgExemption": 0,
+   "stcgAtSlab": true,
+   "indexationOptionIfAcquiredOnOrBefore": "2024-07-22",
+   "indexedRatePct": 20,
+   "section1961": "112; 54 / 54EC / 54F",
+   "section2025": "197; 82 / 85 / 86",
+   "note": "Resident individuals/HUF may choose 20% with indexation if acquired on or before 22 Jul 2024 (CII table not bundled: enter indexed cost). Section 54 cap ₹10 crore; 54EC ₹50 lakh."
+  },
+  {
+   "asset": "GOLD",
+   "label": "Gold, gold ETF, debt MF bought before 1 Apr 2023",
+   "ltMonths": 24,
+   "ltcgPct": 12.5,
+   "ltcgExemption": 0,
+   "stcgAtSlab": true,
+   "section1961": "112",
+   "section2025": "197",
+   "note": "12.5% without indexation after 24 months; at slab if sold earlier. SGB secondary-market holding period conflicts across sources (12 vs 24 months) — unverified."
+  },
+  {
+   "asset": "DEBT_MF_POST_20230401",
+   "label": "Debt MF bought on/after 1 Apr 2023",
+   "ltMonths": null,
+   "taxAtSlab": true,
+   "section1961": "50AA",
+   "section2025": "—",
+   "note": "Always taxed at slab regardless of holding period."
+  }
+ ],
+ "tds": [
+  {
+   "section": "192A",
+   "label": "EPF premature withdrawal",
+   "threshold": 50000,
+   "ratePct": 10
+  },
+  {
+   "section": "193",
+   "label": "Interest on securities (bonds/NCDs)",
+   "threshold": 10000,
+   "ratePct": 10
+  },
+  {
+   "section": "194",
+   "label": "Dividends",
+   "threshold": 10000,
+   "ratePct": 10,
+   "conflictNote": "One source (Sahi) lists ₹5,000; ClearTax and Value Research list ₹10,000 — the latter is used."
+  },
+  {
+   "section": "194A",
+   "label": "Bank / post-office interest",
+   "threshold": 50000,
+   "thresholdSenior": 100000,
+   "ratePct": 10
+  },
+  {
+   "section": "194K",
+   "label": "Mutual fund income distribution",
+   "threshold": 10000,
+   "ratePct": 10,
+   "conflictNote": "Sahi lists ₹5,000 as unchanged; ClearTax and Value Research give ₹10,000 (raised Apr 2025)."
+  },
+  {
+   "section": "194DA",
+   "label": "Taxable life-insurance payout",
+   "threshold": 100000,
+   "ratePct": 2
+  },
+  {
+   "section": "194-IA",
+   "label": "Property purchase",
+   "threshold": 5000000,
+   "ratePct": 1
+  },
+  {
+   "section": "194S",
+   "label": "Virtual digital assets",
+   "threshold": 10000,
+   "ratePct": 1
+  }
+ ],
+ "sectionMap": {
+  "80C": "123",
+  "112A": "198",
+  "112": "197",
+  "54": "82",
+  "54EC": "85",
+  "54F": "86",
+  "15G/15H": "Form 121"
+ },
+ "notes": [
+  "Budget 2026 (1 Feb 2026) left slabs, the ₹12 lakh 87A rebate, the ₹75,000 standard deduction and capital-gains rates unchanged; the Income-tax Act 2025 renumbers sections from 1 Apr 2026.",
+  "87A eligibility is tested on total income including special-rate gains; the rebate offsets only normal-rate tax. Marginal relief applies just above ₹12 lakh in the new regime only (Finance Act 2023 proviso to s.87A); the old regime's ₹12,500 rebate has no marginal relief. Official Finance Act text was not retrieved — verify with a professional.",
+  "HRA metro list uses the four statutory metros (Delhi, Mumbai, Chennai, Kolkata); a ClearTax page listing eight cities is treated as suspect.",
+  "80TTA/80TTB, 80E, 80G and LTA limits were not sourced; enter them under 'other deductions' if you know them.",
+  "Surcharge marginal relief is approximated; consult a professional for incomes above ₹50 lakh."
+ ]
+}

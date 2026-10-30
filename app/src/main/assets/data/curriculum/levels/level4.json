@@ -1,0 +1,368 @@
+{
+  "id": 4,
+  "title": {"en": "Protect, retire, pass on", "hi": "सुरक्षा, सेवानिवृत्ति और विरासत"},
+  "description": {
+    "en": "Insurance needs analysis, the Indian retirement stack (EPF, PPF, NPS, SCSS), corpus sizing with a 3 to 3.5% safe withdrawal rate, estate planning, behavioural finance and a full case study.",
+    "hi": "बीमा की ज़रूरत का आकलन, भारतीय सेवानिवृत्ति ढांचा (EPF, PPF, NPS, SCSS), 3 से 3.5% सुरक्षित निकासी दर से कोष का अनुमान, उत्तराधिकार नियोजन, व्यवहारिक वित्त और एक पूर्ण केस स्टडी।"
+  },
+  "unlocks": ["RETIREMENT_MC"],
+  "modules": [
+    {
+      "id": "L4M1",
+      "title": {"en": "Protect before you invest", "hi": "निवेश से पहले सुरक्षा"},
+      "lessons": [
+        {
+          "id": "L4M1L1",
+          "title": {"en": "Term and health cover: how much, and why first", "hi": "टर्म और स्वास्थ्य बीमा: कितना, और सबसे पहले क्यों"},
+          "minutes": 6,
+          "body": "en/L4M1L1.md",
+          "bodyHi": null,
+          "sources": [
+            "https://www.nism.ac.in/curriculum-investment-adviser-level-2",
+            "https://www.outlookmoney.com/personal-finance/insurance-in-india-vs-the-world-how-far-behind-are-we",
+            "https://www.soa.org/publications/e-newsletters/articles/2025/enews-2025-06-indian-ins-sector/",
+            "https://cleartax.in/s/medical-insurance",
+            "https://www.hks.harvard.edu/centers/cid/publications/understanding-advice-commissions-motivated-agents-evidence-indian-life",
+            "https://www.povertyactionlab.org/node/1761",
+            "https://cafemutual.com/news/insurance/38105-rbi-flags-mis-selling-of-life-insurance-policies-again",
+            "https://cleartax.in/s/tds-rate-chart"
+          ],
+          "reviewedOn": "2026-10-23",
+          "triggers": ["NO_TERM_COVER"],
+          "pairedAction": {"type": "OPEN_CHECKLIST", "label": {"en": "Open the insurance-adequacy card"}},
+          "quiz": [
+            {
+              "q": {"en": "What was India's life-insurance penetration in IRDAI's 2024-25 annual report?"},
+              "options": [{"en": "2.7% of GDP"}, {"en": "9.5% of GDP"}, {"en": "27% of GDP"}],
+              "answer": 0,
+              "explanation": {"en": "Penetration, premiums as a share of GDP, was 2.7%, down from 2.8% the year before."}
+            },
+            {
+              "q": {"en": "How does NiveshPath label the income multiple used to size term cover?"},
+              "options": [{"en": "An IRDAI rule"}, {"en": "A convention, not regulation"}, {"en": "A SEBI requirement"}],
+              "answer": 1,
+              "explanation": {"en": "The bundled research could not trace any multiple to an official body, so it is labelled a convention and left editable."}
+            },
+            {
+              "q": {"en": "Under the old regime, what is the maximum combined 80D deduction when you and your parents are all senior citizens?"},
+              "options": [{"en": "₹25,000"}, {"en": "₹75,000"}, {"en": "₹1,00,000"}, {"en": "₹1,50,000"}],
+              "answer": 2,
+              "explanation": {"en": "₹50,000 for a senior self plus ₹50,000 for senior parents gives ₹1,00,000."}
+            },
+            {
+              "q": {"en": "What did the Chennai audit study by Anagol, Cole and Sarkar find about life-insurance agents?"},
+              "options": [{"en": "They usually recommended cheap term cover"}, {"en": "They recommended unsuitable, high-commission products most of the time"}, {"en": "They refused to sell to uninformed buyers"}],
+              "answer": 1,
+              "explanation": {"en": "Mystery shoppers were steered to high-commission whole-life products, the wrong product more than 80% of the time for some client types."}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L4M2",
+      "title": {"en": "Build the retirement stack", "hi": "सेवानिवृत्ति ढांचा बनाइए"},
+      "lessons": [
+        {
+          "id": "L4M2L1",
+          "title": {"en": "EPF, VPF and PPF: the locked core", "hi": "EPF, VPF और PPF: लॉक-इन आधार"},
+          "minutes": 5,
+          "body": "en/L4M2L1.md",
+          "bodyHi": null,
+          "sources": [
+            "https://www.rbi.org.in/Scripts/BS_ViewBulletin.aspx?Id=24098",
+            "https://cleartax.in/s/vpf-voluntary-provident-fund",
+            "https://www.outlookmoney.com/retirement/govt-ratifies-825-per-cent-epf-interest-rate-for-2025-26-interest-likely-to-be-credited-from-this-month",
+            "https://www.outlookmoney.com/retirement/pension/epf-rates-unchanged-at-825-per-cent-for-2025-26-announces-epfo",
+            "https://cleartax.in/s/tds-rate-chart",
+            "https://www.outlookmoney.com/retirement/pension/small-savings-rates-unchanged-ppf-at-710-per-cent-nsc-at-770-per-cent",
+            "https://calcguru.in/small-savings-rates-october-december-2026/",
+            "https://cleartax.in/s/post-office-saving-schemes",
+            "https://cleartax.in/s/sukanya-samriddhi-yojana",
+            "https://www.rbi.org.in/",
+            "https://businessworld.in/article/sitharaman-says-numbers-speak-for-themselves-as-indians-increasingly-opting-new-tax-regime-530374"
+          ],
+          "reviewedOn": "2026-10-23",
+          "triggers": [],
+          "pairedAction": {"type": "OPEN_INSTRUMENTS", "label": {"en": "Add your EPF and PPF balances"}},
+          "quiz": [
+            {
+              "q": {"en": "What is the EPF interest rate for FY 2025-26?"},
+              "options": [{"en": "7.1%"}, {"en": "8.25%"}, {"en": "8.8%"}],
+              "answer": 1,
+              "explanation": {"en": "The EPFO board fixed 8.25% in March 2026 and the Finance Ministry ratified it in June 2026."}
+            },
+            {
+              "q": {"en": "Interest on an employee's own EPF and VPF contributions becomes taxable above what annual amount?"},
+              "options": [{"en": "₹1.5 lakh"}, {"en": "₹2.5 lakh"}, {"en": "₹5 lakh"}],
+              "answer": 1,
+              "explanation": {"en": "Since FY 2021-22, interest on employee contributions above ₹2.5 lakh a year is taxable."}
+            },
+            {
+              "q": {"en": "How long has the PPF rate been 7.1%?"},
+              "options": [{"en": "Since April 2020"}, {"en": "Since January 2024"}, {"en": "Since October 2026"}],
+              "answer": 0,
+              "explanation": {"en": "PPF has paid 7.1% since April 2020; October to December 2026 was the tenth straight unchanged quarter."}
+            },
+            {
+              "q": {"en": "Which statement about the 80C deduction on PPF is correct?"},
+              "options": [{"en": "It is available in both tax regimes"}, {"en": "It is available only under the old regime"}, {"en": "It was abolished in 2026"}],
+              "answer": 1,
+              "explanation": {"en": "80C, renumbered section 123 under the 2025 Act, applies only to old-regime filers."}
+            }
+          ]
+        },
+        {
+          "id": "L4M2L2",
+          "title": {"en": "NPS after the Multiple Scheme Framework, plus SCSS and SSY", "hi": "मल्टीपल स्कीम फ्रेमवर्क के बाद NPS, साथ में SCSS और SSY"},
+          "minutes": 6,
+          "body": "en/L4M2L2.md",
+          "bodyHi": null,
+          "sources": [
+            "https://npstrust.org.in/about-msf",
+            "https://www.business-standard.com/finance/personal-finance/nps-you-can-choose-100-equity-exposure-based-on-risk-appetite-timeline-125100200837_1.html",
+            "https://freefincal.com/nps-multiple-scheme-framework-what-you-need-to-know/",
+            "https://www.outlookmoney.com/retirement/pfrda-issues-standardised-classification-framework-for-nps-schemes-to-help-subscribers-make-informed-choices",
+            "https://cleartax.in/s/nps-national-pension-scheme",
+            "https://cleartax.in/s/80c-80-deductions",
+            "https://cleartax.in/s/income-tax-slabs",
+            "https://calcguru.in/small-savings-rates-october-december-2026/",
+            "https://cleartax.in/s/post-office-saving-schemes",
+            "https://cleartax.in/s/sukanya-samriddhi-yojana"
+          ],
+          "reviewedOn": "2026-10-23",
+          "triggers": [],
+          "pairedAction": {"type": "OPEN_TAX", "label": {"en": "Enter your employer NPS contribution"}},
+          "quiz": [
+            {
+              "q": {"en": "Under the Multiple Scheme Framework, what is the maximum equity allocation a high-risk NPS variant may hold?"},
+              "options": [{"en": "50%"}, {"en": "75%"}, {"en": "100%"}],
+              "answer": 2,
+              "explanation": {"en": "MSF schemes may offer high-risk variants with up to 100% equity; the earlier cap was 75%."}
+            },
+            {
+              "q": {"en": "Which NPS deduction is available under the new tax regime?"},
+              "options": [{"en": "80CCD(1B) ₹50,000"}, {"en": "80CCD(2) employer contribution, up to 14% of salary"}, {"en": "80CCD(1) within ₹1.5 lakh"}],
+              "answer": 1,
+              "explanation": {"en": "Only the employer-contribution deduction survives in the new regime, at 14% against 10% in the old regime."}
+            },
+            {
+              "q": {"en": "Why does the app flag the NPS exit rule as a conflict?"},
+              "options": [{"en": "One source says 60% lump sum / 40% annuity; another says 80/20; PFRDA's text could not be reached"}, {"en": "NPS has no exit rule"}, {"en": "The annuity share is set by each pension fund"}],
+              "answer": 0,
+              "explanation": {"en": "freefincal and ClearTax disagree, so the app models 60/40 as the baseline and tells you to check PFRDA."}
+            },
+            {
+              "q": {"en": "What is the SCSS deposit cap?"},
+              "options": [{"en": "₹1.5 lakh"}, {"en": "₹15 lakh"}, {"en": "₹30 lakh"}],
+              "answer": 2,
+              "explanation": {"en": "SCSS pays 8.2% quarterly for five years with a ₹30 lakh cap, for people aged 60 and above."}
+            }
+          ]
+        },
+        {
+          "id": "L4M2L3",
+          "title": {"en": "How big a corpus? The safe withdrawal rate in India", "hi": "कितना बड़ा कोष? भारत में सुरक्षित निकासी दर"},
+          "minutes": 7,
+          "body": "en/L4M2L3.md",
+          "bodyHi": null,
+          "sources": [
+            "https://www.basunivesh.com/safe-withdrawal-rate-india/",
+            "https://arthgyaan.com/blog/does-the-4-percent-rule-work-in-india.html",
+            "https://www.business-standard.com/amp/multimedia/video-gallery/general/balancing-acts-what-is-the-safe-withdrawal-rate-from-a-retirement-corpus-175313.htm",
+            "https://www.mospi.gov.in/uploads/latestreleasesfiles/1791801549227-Press%20Release%20for%20the%20month%20of%20September,%202026.pdf",
+            "https://retirementincomejournal.com/?p=6055",
+            "https://ryanoconnellfinance.com/calculators/retirement-monte-carlo-calculator/",
+            "https://calcguru.in/small-savings-rates-october-december-2026/",
+            "https://www.rbi.org.in/",
+            "https://www.outlookmoney.com/retirement/pension/small-savings-rates-unchanged-ppf-at-710-per-cent-nsc-at-770-per-cent"
+          ],
+          "reviewedOn": "2026-10-23",
+          "triggers": ["RETIREMENT_GOAL_CREATED"],
+          "pairedAction": {"type": "OPEN_RETIREMENT", "label": {"en": "Run the retirement Monte Carlo"}},
+          "quiz": [
+            {
+              "q": {"en": "In the Indian Monte Carlo cited, what was the 30-year survival probability at a 4.0% withdrawal rate?"},
+              "options": [{"en": "96.5%"}, {"en": "89.9%"}, {"en": "77.7%"}],
+              "answer": 2,
+              "explanation": {"en": "Survival was 96.5% at 3.0%, 89.9% at 3.5% and 77.7% at 4.0%, which is why Indian practitioners prefer 3 to 3.5%."}
+            },
+            {
+              "q": {"en": "A 3 to 3.5% withdrawal rate implies a corpus of roughly how many times first-year expenses?"},
+              "options": [{"en": "15 to 20 times"}, {"en": "25 times"}, {"en": "28 to 33 times"}],
+              "answer": 2,
+              "explanation": {"en": "1 divided by 0.035 is about 28.6 and 1 divided by 0.03 is about 33.3."}
+            },
+            {
+              "q": {"en": "What is sequence-of-returns risk?"},
+              "options": [{"en": "The risk that returns average below expectation"}, {"en": "The damage done by poor returns early in the withdrawal phase"}, {"en": "The risk of changing fund managers"}],
+              "answer": 1,
+              "explanation": {"en": "Selling into an early fall locks in losses that later gains cannot repair, even if the average return is unchanged."}
+            },
+            {
+              "q": {"en": "In the three-bucket template, what does Bucket 1 hold?"},
+              "options": [{"en": "40 to 50% equity"}, {"en": "Cash and short-duration debt for the first 7 to 10 years"}, {"en": "Gold"}],
+              "answer": 1,
+              "explanation": {"en": "Bucket 1 is spending money and is never sold into a fall; Buckets 2 and 3 hold progressively more equity."}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L4M3",
+      "title": {"en": "Pass on, and stay the course", "hi": "विरासत सौंपिए, और रास्ते पर बने रहिए"},
+      "lessons": [
+        {
+          "id": "L4M3L1",
+          "title": {"en": "Estate planning: wills, nominations and what probate means", "hi": "उत्तराधिकार नियोजन: वसीयत, नामांकन और प्रोबेट का अर्थ"},
+          "minutes": 6,
+          "body": "en/L4M3L1.md",
+          "bodyHi": null,
+          "sources": [
+            "https://www.nism.ac.in/curriculum-investment-adviser-level-2",
+            "https://www.nism.ac.in/curriculum-investment-adviser-level-1",
+            "https://investor.sebi.gov.in/",
+            "https://www.rbi.org.in/Scripts/FAQView.aspx?Id=145",
+            "https://www.mutualfundssahihai.com/en",
+            "https://cleartax.in/s/tds-rate-chart"
+          ],
+          "reviewedOn": "2026-10-23",
+          "triggers": [],
+          "pairedAction": {"type": "OPEN_REMINDERS", "label": {"en": "Switch on the nominee and unclaimed-assets reminders"}},
+          "quiz": [
+            {
+              "q": {"en": "In most Indian financial products, what does a nominee receive?"},
+              "options": [{"en": "Outright ownership that overrides the will"}, {"en": "The asset on behalf of the legal heirs"}, {"en": "Nothing until probate is complete"}],
+              "answer": 1,
+              "explanation": {"en": "A nomination speeds up transfer; the will, or succession law, decides who ultimately keeps the asset. Check the product's own rules."}
+            },
+            {
+              "q": {"en": "How many nominees can be registered on an RBI Retail Direct account, where nomination is compulsory?"},
+              "options": [{"en": "One"}, {"en": "Up to two"}, {"en": "Up to four"}],
+              "answer": 1,
+              "explanation": {"en": "The RBI Retail Direct FAQ states nomination is compulsory with up to two nominees."}
+            },
+            {
+              "q": {"en": "What is probate?"},
+              "options": [{"en": "A court's confirmation that a will is valid"}, {"en": "A nomination form for mutual funds"}, {"en": "A tax on inherited assets"}],
+              "answer": 0,
+              "explanation": {"en": "Probate certifies the will; whether it is needed depends on where the will was made and where the property sits."}
+            }
+          ]
+        },
+        {
+          "id": "L4M3L2",
+          "title": {"en": "Behavioural finance: the biases that cost investors money", "hi": "व्यवहारिक वित्त: वे पूर्वाग्रह जो निवेशकों को महंगे पड़ते हैं"},
+          "minutes": 6,
+          "body": "en/L4M3L2.md",
+          "bodyHi": null,
+          "sources": [
+            "https://cafemutual.com/news/industry/27430-difference-between-investor-returns-and-equity-fund-returns-is-5",
+            "https://corporate.vanguard.com/content/dam/corp/research/pdf/cost_averaging_invest_now_or_temporarily_hold_your_cash.pdf",
+            "https://iimb.ac.in/sites/default/files/inline-files/attention-induced-trading.pdf",
+            "https://moneylife.in/article/just-1-in-10-indian-households-invests-in-stocks-finfluencers-driving-retail-trends-sebi-survey/78471.html",
+            "https://Rady.ucsd.edu/_files/faculty-research/uri-gneezy/evaluation-periods.pdf",
+            "https://t-fdm.ub.lmu.de/uploads/media/171.pdf",
+            "https://www.valueresearchonline.com/stories/34555/the-nudge-and-the-anti-nudge/",
+            "https://www.angelone.in/news/mutual-funds/sip-stoppage-ratio-hits-record-high-in-march-2025-over-51-lakh-sips-discontinued",
+            "https://www.outlookmoney.com/invest/mutual-funds/sip-stoppage-ratio-surges-to-all-time-high-in-april-2025",
+            "https://telanganatoday.com/sip-stoppage-ratio-falls-to-78-5pc-in-september-as-inflows-hit-record-high",
+            "https://www.nism.ac.in/curriculum-investment-adviser-level-2",
+            "https://www.fca.org.uk/publications/fca-research/research-note-digital-engagement-practices-trading-apps-experiment",
+            "https://ideas.repec.org/a/eee/beexfi/v46y2025ics2214635025000309.html"
+          ],
+          "reviewedOn": "2026-10-23",
+          "triggers": ["DRAWDOWN_10"],
+          "pairedAction": {"type": "OPEN_PORTFOLIO", "label": {"en": "Check whether daily P&L is switched on"}},
+          "quiz": [
+            {
+              "q": {"en": "In the Axis MF study over 2003 to 2022, equity funds returned 19.1% a year. What did lump-sum investors in those funds earn?"},
+              "options": [{"en": "19.1%"}, {"en": "15.2%"}, {"en": "13.8%"}],
+              "answer": 2,
+              "explanation": {"en": "Lump-sum investors earned 13.8% and SIP investors 15.2%; the gap is attributed to churn and chasing flows. These are historical figures, not forecasts."}
+            },
+            {
+              "q": {"en": "What did Gneezy and Potters (1997) find about feedback frequency?"},
+              "options": [{"en": "More frequent feedback increased risk-taking"}, {"en": "People shown results every round invested less in a positive-expectation risky bet than those shown results every three rounds"}, {"en": "Feedback frequency had no effect"}],
+              "answer": 1,
+              "explanation": {"en": "Frequent feedback plus loss aversion reduces willingness to hold risk, which is why the app de-emphasises daily P&L."}
+            },
+            {
+              "q": {"en": "What was the record SIP stoppage ratio in April 2025?"},
+              "options": [{"en": "78.5%"}, {"en": "127.5%"}, {"en": "297.73%"}],
+              "answer": 2,
+              "explanation": {"en": "136.99 lakh SIPs stopped or matured against 46.01 lakh new ones; the ratio overstates true exits but the spike coincided with a market fall."}
+            },
+            {
+              "q": {"en": "Why does the app offer 'pause' before 'stop' for a SIP?"},
+              "options": [{"en": "Pausing is reversible and avoids a fresh restart decision at the worst moment"}, {"en": "Pausing earns a higher return"}, {"en": "SEBI requires it"}],
+              "answer": 0,
+              "explanation": {"en": "The default to continue is the strongest documented lever; a pause preserves it, a stop removes it."}
+            }
+          ]
+        },
+        {
+          "id": "L4M3L3",
+          "title": {"en": "Case study: one household, start to finish", "hi": "केस स्टडी: एक परिवार, शुरू से अंत तक"},
+          "minutes": 7,
+          "body": "en/L4M3L3.md",
+          "bodyHi": null,
+          "sources": [
+            "https://www.business-standard.com/amp/finance/personal-finance/new-vs-old-tax-regime-how-a-taxpayer-earning-rs-14-lakh-can-save-33-125020300496_1.html",
+            "https://cleartax.in/s/medical-insurance",
+            "https://www.mospi.gov.in/uploads/latestreleasesfiles/1791801549227-Press%20Release%20for%20the%20month%20of%20September,%202026.pdf",
+            "https://www.basunivesh.com/safe-withdrawal-rate-india/",
+            "https://arthgyaan.com/blog/does-the-4-percent-rule-work-in-india.html",
+            "https://razorpay.com/learn/union-budget-2026-27-new-tax-rules-highlights-and-more/",
+            "https://cleartax.in/s/income-tax-slabs",
+            "https://cleartax.in/s/80c-80-deductions",
+            "https://cleartax.in/s/home-loan-tax-benefit",
+            "https://www.nism.ac.in/curriculum-investment-adviser-level-2"
+          ],
+          "reviewedOn": "2026-10-23",
+          "triggers": ["HIGH_EMI"],
+          "pairedAction": {"type": "OPEN_CASHFLOW", "label": {"en": "Enter your own cash flow"}},
+          "quiz": [
+            {
+              "q": {"en": "In what order does the case study, and the app, work through a plan?"},
+              "options": [{"en": "Tax regime, then goals, then cover"}, {"en": "Cash flow, emergency fund, cover, goals, allocation, tax regime"}, {"en": "Allocation first, everything else later"}],
+              "answer": 1,
+              "explanation": {"en": "The regime choice depends on the deductions the earlier steps produce, so it comes last."}
+            },
+            {
+              "q": {"en": "In the published ₹14 lakh example after Budget 2025, tax under the new regime was ₹73,008. What was it under the old regime with limited deductions?"},
+              "options": [{"en": "₹73,008"}, {"en": "₹1,09,408"}, {"en": "₹1,50,000"}],
+              "answer": 1,
+              "explanation": {"en": "₹1,09,408 old versus ₹73,008 new; large 80C, 80D and 24(b) deductions are what can tip the answer back to the old regime."}
+            },
+            {
+              "q": {"en": "Why is the education goal given a higher inflation assumption than the 6% default?"},
+              "options": [{"en": "Because CPI divisions disperse widely around the headline figure"}, {"en": "Because SEBI mandates it"}, {"en": "Because education costs never rise"}],
+              "answer": 0,
+              "explanation": {"en": "In September 2026 headline CPI was 5.54% while divisions ranged from 1.40% for health to 13.75% for personal care."}
+            },
+            {
+              "q": {"en": "How does the app treat the emergency-fund size of 3 to 6 or 6 to 12 months?"},
+              "options": [{"en": "As an RBI rule"}, {"en": "As an editable convention, because no official Indian norm was sourced"}, {"en": "It does not allow an emergency fund"}],
+              "answer": 1,
+              "explanation": {"en": "The research could not find an official norm, so the figures ship as labelled conventions."}
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {"term": {"en": "Human life value (HLV)", "hi": "मानव जीवन मूल्य"}, "definition": {"en": "An estimate of the income and obligations a family would need replaced if the earner died; used to size term cover."}, "lessonId": "L4M1L1"},
+    {"term": {"en": "Protection gap", "hi": "सुरक्षा अंतर"}, "definition": {"en": "The shortfall between insurance cover needed and cover held; an industry estimate puts India's at about 91%."}, "lessonId": "L4M1L1"},
+    {"term": {"en": "EEE", "hi": "EEE"}, "definition": {"en": "Exempt-exempt-exempt: no tax at contribution, on accrual, or on withdrawal. PPF and SSY are EEE; EPF is EEE after five years of service."}, "lessonId": "L4M2L1"},
+    {"term": {"en": "Multiple Scheme Framework (MSF)", "hi": "मल्टीपल स्कीम फ्रेमवर्क"}, "definition": {"en": "PFRDA's NPS structure from 1 October 2025 that lets one PRAN hold several schemes, each with moderate and high-risk variants, the latter up to 100% equity."}, "lessonId": "L4M2L2"},
+    {"term": {"en": "Annuity", "hi": "वार्षिकी"}, "definition": {"en": "A product that converts a lump sum into regular income for life or a fixed term; NPS annuity income is taxed at slab."}, "lessonId": "L4M2L2"},
+    {"term": {"en": "Safe withdrawal rate (SWR)", "hi": "सुरक्षित निकासी दर"}, "definition": {"en": "The first-year withdrawal, as a share of the corpus, that a portfolio is expected to sustain with inflation indexing over a given horizon; Indian practitioners use 3 to 3.5%."}, "lessonId": "L4M2L3"},
+    {"term": {"en": "Sequence-of-returns risk", "hi": "रिटर्न-क्रम जोखिम"}, "definition": {"en": "The damage done to a retirement corpus by poor returns in the early withdrawal years, even when the long-run average is unchanged."}, "lessonId": "L4M2L3"},
+    {"term": {"en": "Nominee", "hi": "नामांकित व्यक्ति"}, "definition": {"en": "The person an institution pays out to on the holder's death; in most products the nominee holds the asset for the legal heirs."}, "lessonId": "L4M3L1"},
+    {"term": {"en": "Probate", "hi": "प्रोबेट"}, "definition": {"en": "A court's certification that a will is valid; required in some situations before immovable property can be transferred."}, "lessonId": "L4M3L1"},
+    {"term": {"en": "Loss aversion", "hi": "हानि से विमुखता"}, "definition": {"en": "The tendency to feel losses more strongly than equivalent gains; combined with frequent feedback it reduces willingness to hold risk."}, "lessonId": "L4M3L2"}
+  ]
+}

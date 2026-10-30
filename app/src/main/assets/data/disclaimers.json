@@ -1,0 +1,15 @@
+{
+  "asOf": "2026-10-23",
+  "items": [
+    {"id": "NOT_ADVICE", "text": "Educational content, not investment advice. NiveshPath is not a SEBI-registered investment adviser; consult one for personalised advice.", "screens": ["EXPLORE", "SCREENER", "TEMPLATES", "INSTRUMENTS", "MARKET_CONTEXT", "CHECKLIST", "SCAM_CHECK", "GOAL_DETAIL", "RETIREMENT", "TAX", "EXPORT"]},
+    {"id": "ILLUSTRATIVE", "text": "Illustrative only. Projections use editable assumptions and are not forecasts.", "screens": ["GOAL_DETAIL", "RETIREMENT", "EXPORT", "PORTFOLIO"]},
+    {"id": "MARKET_RISK", "text": "Mutual Fund investments are subject to market risks; read all scheme-related documents carefully.", "screens": ["SCREENER", "TEMPLATES"]},
+    {"id": "PAST_PERF", "text": "Past performance is not indicative of future returns.", "screens": ["MARKET_CONTEXT", "SCREENER", "TEMPLATES"]},
+    {"id": "FILTERS_NOT_RECO", "text": "Categories matching your filters, not recommendations. No ranking is applied.", "screens": ["SCREENER"]},
+    {"id": "CONTEXT_NOT_SIGNAL", "text": "Context, not a signal. This describes where a figure sits in its own history, never what to do about it.", "screens": ["MARKET_CONTEXT"]},
+    {"id": "DATA_STAMP", "text": "Data as of {date} · bundled with app v{version} · refresh via app update.", "screens": ["ALL_BUNDLED"]},
+    {"id": "RULES_REVIEWED", "text": "Tax rules last reviewed {date}; rule pack FY{fy} ({scheme}).", "screens": ["TAX"]},
+    {"id": "LOCAL_ONLY", "text": "Your data stays on this device. This app has no internet permission.", "screens": ["HOME", "SETTINGS", "ONBOARDING"]},
+    {"id": "CONVENTION", "text": "Convention, not regulation — editable.", "screens": ["EMERGENCY_FUND", "TERM_COVER", "TEMPLATES"]}
+  ]
+}

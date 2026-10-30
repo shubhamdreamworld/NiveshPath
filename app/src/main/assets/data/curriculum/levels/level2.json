@@ -1,0 +1,490 @@
+{
+  "id": 2,
+  "title": {"en": "Evaluate and select mutual funds", "hi": "म्यूचुअल फंड का मूल्यांकन और चयन"},
+  "description": {
+    "en": "How a fund is priced and what it costs, SEBI categories and the risk-o-meter, measuring returns honestly, reading a factsheet with a within-category checklist, operating SIPs, and the tax on each lot. Completing this level unlocks the category screener and the asset-allocation templates.",
+    "hi": "फंड की कीमत और लागत, SEBI श्रेणियाँ और रिस्क-ओ-मीटर, रिटर्न को सही ढंग से मापना, फैक्टशीट पढ़ना और श्रेणी के भीतर चयन की चेकलिस्ट, SIP का संचालन, और हर लॉट पर टैक्स। यह स्तर पूरा करने पर स्क्रीनर और एसेट-एलोकेशन टेम्पलेट खुलते हैं।"
+  },
+  "unlocks": ["SCREENER", "TEMPLATES"],
+  "modules": [
+    {
+      "id": "L2M1",
+      "title": {"en": "What a fund is and what it costs", "hi": "फंड क्या है और उसकी लागत क्या है"},
+      "lessons": [
+        {
+          "id": "L2M1L1",
+          "title": {"en": "NAV, units and how a fund is priced", "hi": "NAV, यूनिट और फंड की कीमत कैसे तय होती है"},
+          "minutes": 5,
+          "body": "en/L2M1L1.md",
+          "bodyHi": null,
+          "sources": [
+            "https://zerodha.com/varsity/module/personalfinance/",
+            "https://www.nism.ac.in/curriculum-mutual-fund-distributors",
+            "https://www.amfiindia.com/net-asset-value/nav-history"
+          ],
+          "reviewedOn": "2026-10-23",
+          "triggers": ["FIRST_HOLDING_ADDED"],
+          "pairedAction": {"type": "OPEN_PORTFOLIO", "label": {"en": "Add a holding with its NAV and date", "hi": "NAV और तारीख के साथ एक होल्डिंग जोड़ें"}},
+          "quiz": [
+            {
+              "q": {"en": "A scheme's NAV is best described as:"},
+              "options": [
+                {"en": "The total money the scheme manages"},
+                {"en": "The price of one unit, after the day's expenses are deducted"},
+                {"en": "The return the scheme earned last year"}
+              ],
+              "answer": 1,
+              "explanation": {"en": "NAV is net assets divided by units outstanding, computed daily after expenses; it is a price per unit, not a size or a return."}
+            },
+            {
+              "q": {"en": "Two schemes hold identical portfolios. One has a NAV of ₹12, the other ₹400. Which is cheaper to own?"},
+              "options": [
+                {"en": "The ₹12 scheme, because you get more units"},
+                {"en": "The ₹400 scheme, because it has grown more"},
+                {"en": "Neither; NAV level says nothing about future growth"}
+              ],
+              "answer": 2,
+              "explanation": {"en": "Your money buys the same underlying portfolio either way; only the percentage change in NAV matters, not its starting level."}
+            },
+            {
+              "q": {"en": "In the IDCW option, what happens to the NAV when a payout is made?"},
+              "options": [
+                {"en": "It rises by the payout amount"},
+                {"en": "It falls by the payout amount"},
+                {"en": "It is unaffected"}
+              ],
+              "answer": 1,
+              "explanation": {"en": "An IDCW payout is part of your own value returned to you, so the NAV drops by the same amount."}
+            },
+            {
+              "q": {"en": "Where does NiveshPath get the NAVs it shows for your holdings?"},
+              "options": [
+                {"en": "From AMFI's live feed"},
+                {"en": "From your broker's API"},
+                {"en": "From the NAV and date you type in yourself"}
+              ],
+              "answer": 2,
+              "explanation": {"en": "The app has no internet access; you enter each NAV with its date and the app computes value, XIRR and holding periods from that."}
+            }
+          ]
+        },
+        {
+          "id": "L2M1L2",
+          "title": {"en": "Expense ratio, direct vs regular, and why costs predict returns", "hi": "एक्सपेंस रेशियो, डायरेक्ट बनाम रेगुलर, और लागत रिटर्न का संकेत क्यों है"},
+          "minutes": 6,
+          "body": "en/L2M1L2.md",
+          "bodyHi": null,
+          "sources": [
+            "https://ideas.repec.org/a/bla/jfinan/v52y1997i1p57-82.html",
+            "https://ideas.repec.org/a/cup/jfinqa/v35y2000i03p451-483_00.html",
+            "https://taxguru.in/sebi/regulatory-framework-execution-platforms-facilitating-transactions-direct-plans-schemes-mutual-funds.html",
+            "https://zerodha.com/varsity/module/personalfinance/",
+            "https://www.nism.ac.in/curriculum-mutual-fund-distributors"
+          ],
+          "reviewedOn": "2026-10-23",
+          "triggers": ["FIRST_SCREENER_USE"],
+          "pairedAction": {"type": "OPEN_SCREENER", "label": {"en": "Filter one category to direct plans and compare TER bands", "hi": "एक श्रेणी में डायरेक्ट प्लान फ़िल्टर करें और TER बैंड तुलना करें"}},
+          "quiz": [
+            {
+              "q": {"en": "How is the Total Expense Ratio charged to you?"},
+              "options": [
+                {"en": "As a yearly bill sent to your bank"},
+                {"en": "Deducted a little each day before the NAV is published"},
+                {"en": "Only when you redeem"}
+              ],
+              "answer": 1,
+              "explanation": {"en": "The TER is accrued daily inside the NAV, so the published NAV is already net of costs."}
+            },
+            {
+              "q": {"en": "What is the only difference between the direct and regular plans of the same scheme?"},
+              "options": [
+                {"en": "The fund manager"},
+                {"en": "The portfolio of securities"},
+                {"en": "The distributor commission included in the regular plan's TER"}
+              ],
+              "answer": 2,
+              "explanation": {"en": "Both plans hold the same portfolio under the same manager; the regular plan's TER is higher because it includes the distributor's commission."}
+            },
+            {
+              "q": {"en": "According to Carhart (1997), what mostly explains why some funds keep performing well?"},
+              "options": [
+                {"en": "Skilled fund managers"},
+                {"en": "Common factors in stock returns and investment expenses"},
+                {"en": "Star ratings"}
+              ],
+              "answer": 1,
+              "explanation": {"en": "Carhart found that factors and expenses almost completely explain persistence, and that the results do not support the existence of skilled managers."}
+            },
+            {
+              "q": {"en": "Based on Blake and Morey (2000), how should star ratings be used?"},
+              "options": [
+                {"en": "As a negative screen to avoid low-rated funds"},
+                {"en": "To pick the top-rated fund in each category"},
+                {"en": "As a forecast of next year's return"}
+              ],
+              "answer": 0,
+              "explanation": {"en": "Low ratings predicted weak future performance, but top ratings did not reliably predict outperformance."}
+            },
+            {
+              "q": {"en": "What does NiveshPath say about India-specific SPIVA figures?"},
+              "options": [
+                {"en": "It quotes the latest percentage of active funds that trail their index"},
+                {"en": "They could not be retrieved for the bundled data and are marked unverified"},
+                {"en": "They show active funds always win"}
+              ],
+              "answer": 1,
+              "explanation": {"en": "The SPIVA India reports were not retrievable when the bundled data was compiled, so the app does not quote a number and asks you to check the source directly."}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L2M2",
+      "title": {"en": "Labels, measures and the selection checklist", "hi": "लेबल, मापदंड और चयन की चेकलिस्ट"},
+      "lessons": [
+        {
+          "id": "L2M2L1",
+          "title": {"en": "SEBI scheme categories and the risk-o-meter", "hi": "SEBI स्कीम श्रेणियाँ और रिस्क-ओ-मीटर"},
+          "minutes": 7,
+          "body": "en/L2M2L1.md",
+          "bodyHi": null,
+          "sources": [
+            "https://www.sebi.gov.in/legal/circulars/oct-2017/categorization-and-rationalization-of-mutual-fund-schemes_36199.html",
+            "https://taxguru.in/sebi/categorization-rationalization-mutual-fund-schemes.html",
+            "https://www.sebi.gov.in/legal/circulars/oct-2020/circular-on-product-labeling-in-mutual-fund-schemes-risk-o-meter_47796.html",
+            "https://groww.in/p/riskometer",
+            "https://cleartax.in/s/elss"
+          ],
+          "reviewedOn": "2026-10-23",
+          "triggers": ["FIRST_SCREENER_USE"],
+          "pairedAction": {"type": "OPEN_SCREENER", "label": {"en": "Browse the screener by category only", "hi": "स्क्रीनर को केवल श्रेणी के अनुसार देखें"}},
+          "quiz": [
+            {
+              "q": {"en": "Under SEBI's 2017 circular, a mid-cap company is one ranked:"},
+              "options": [
+                {"en": "1st to 100th by full market cap"},
+                {"en": "101st to 250th by full market cap"},
+                {"en": "251st onwards by full market cap"}
+              ],
+              "answer": 1,
+              "explanation": {"en": "Large cap is 1st to 100th, mid cap 101st to 250th and small cap 251st onwards; AMFI updates the list every six months."}
+            },
+            {
+              "q": {"en": "What is the minimum equity a Large Cap scheme must hold in large-cap stocks?"},
+              "options": [
+                {"en": "65%"},
+                {"en": "80%"},
+                {"en": "95%"}
+              ],
+              "answer": 1,
+              "explanation": {"en": "Large Cap schemes must hold at least 80% in large caps; most other equity categories have a 65% floor, and index funds 95%."}
+            },
+            {
+              "q": {"en": "How are most debt-fund categories defined?"},
+              "options": [
+                {"en": "By the Macaulay duration of the portfolio"},
+                {"en": "By the fund's past return"},
+                {"en": "By the size of the fund house"}
+              ],
+              "answer": 0,
+              "explanation": {"en": "Categories such as Liquid, Short Duration and Long Duration are bands of Macaulay duration; a few are defined by credit quality or issuer instead."}
+            },
+            {
+              "q": {"en": "How long is each ELSS SIP instalment locked in?"},
+              "options": [
+                {"en": "1 year"},
+                {"en": "3 years from that instalment's date"},
+                {"en": "5 years"}
+              ],
+              "answer": 1,
+              "explanation": {"en": "ELSS has a 3-year lock-in that applies to each instalment separately; solution-oriented funds have a 5-year lock-in."}
+            },
+            {
+              "q": {"en": "What does the bundled data say about the six-level risk-o-meter scale?"},
+              "options": [
+                {"en": "It is confirmed from the 2020 circular's text"},
+                {"en": "The 2020 circular exists, but the six-level detail is unverified because its body could not be retrieved"},
+                {"en": "The risk-o-meter was abolished in 2020"}
+              ],
+              "answer": 1,
+              "explanation": {"en": "Only the header of SEBI's 5 October 2020 circular was verified; the six-level detail should be confirmed from SEBI's PDF."}
+            }
+          ]
+        },
+        {
+          "id": "L2M2L2",
+          "title": {"en": "Measuring returns and risk", "hi": "रिटर्न और जोखिम को मापना"},
+          "minutes": 6,
+          "body": "en/L2M2L2.md",
+          "bodyHi": null,
+          "sources": [
+            "https://zerodha.com/varsity/module/personalfinance/",
+            "https://www.nism.ac.in/curriculum-mutual-fund-distributors",
+            "https://zerodha.com/varsity/chapter/smart-beta-funds/"
+          ],
+          "reviewedOn": "2026-10-23",
+          "triggers": ["DRAWDOWN_10"],
+          "pairedAction": {"type": "OPEN_PORTFOLIO", "label": {"en": "Enter three dated NAVs for one holding", "hi": "एक होल्डिंग के लिए तीन तारीख़ वाले NAV दर्ज करें"}},
+          "quiz": [
+            {
+              "q": {"en": "Why are rolling returns more informative than a single 3-year CAGR?"},
+              "options": [
+                {"en": "They are always higher"},
+                {"en": "They show the range of outcomes across every 3-year window, not just one pair of dates"},
+                {"en": "They include dividends"}
+              ],
+              "answer": 1,
+              "explanation": {"en": "A point-to-point figure depends on two dates; rolling returns reveal consistency, worst case and best case across all windows."}
+            },
+            {
+              "q": {"en": "Which benchmark is the fairer comparison for a fund's NAV?"},
+              "options": [
+                {"en": "Price Return Index (PRI)"},
+                {"en": "Total Return Index (TRI)"},
+                {"en": "Either; they are the same"}
+              ],
+              "answer": 1,
+              "explanation": {"en": "A fund's NAV includes dividends received, so it should be compared with a TRI, which also includes reinvested dividends."}
+            },
+            {
+              "q": {"en": "The Sortino ratio differs from the Sharpe ratio because it:"},
+              "options": [
+                {"en": "Penalises only downside volatility"},
+                {"en": "Ignores the risk-free rate"},
+                {"en": "Uses beta instead of standard deviation"}
+              ],
+              "answer": 0,
+              "explanation": {"en": "Sharpe penalises all volatility; Sortino counts only the downside, since upside swings do not hurt you."}
+            },
+            {
+              "q": {"en": "For an index fund, which two things can it fairly be judged on?"},
+              "options": [
+                {"en": "Beating the index and star rating"},
+                {"en": "Fund manager fame and AUM"},
+                {"en": "Low TER and low tracking error"}
+              ],
+              "answer": 2,
+              "explanation": {"en": "An index fund's job is to follow its index closely at low cost; tracking error and TER measure exactly that."}
+            }
+          ]
+        },
+        {
+          "id": "L2M2L3",
+          "title": {"en": "Reading a factsheet and the within-category checklist", "hi": "फैक्टशीट पढ़ना और श्रेणी के भीतर चयन की चेकलिस्ट"},
+          "minutes": 6,
+          "body": "en/L2M2L3.md",
+          "bodyHi": null,
+          "sources": [
+            "https://taxguru.in/sebi/regulatory-framework-execution-platforms-facilitating-transactions-direct-plans-schemes-mutual-funds.html",
+            "https://www.nism.ac.in/curriculum-mutual-fund-distributors",
+            "https://ideas.repec.org/a/bla/jfinan/v52y1997i1p57-82.html",
+            "https://ideas.repec.org/a/cup/jfinqa/v35y2000i03p451-483_00.html",
+            "https://taxguru.in/sebi/categorization-rationalization-mutual-fund-schemes.html",
+            "https://zerodha.com/varsity/module/personalfinance/"
+          ],
+          "reviewedOn": "2026-10-23",
+          "triggers": ["FIRST_SCREENER_USE", "FIRST_IMPORT"],
+          "pairedAction": {"type": "OPEN_CHECKLIST", "label": {"en": "Fill the six-point checklist for two schemes", "hi": "दो स्कीमों के लिए छह-बिंदु चेकलिस्ट भरें"}},
+          "quiz": [
+            {
+              "q": {"en": "Which of these is NOT one of the eight Annexure A1 fund-card fields?"},
+              "options": [
+                {"en": "Exit load"},
+                {"en": "Star rating"},
+                {"en": "Risk-o-meter"},
+                {"en": "Expense ratio"}
+              ],
+              "answer": 1,
+              "explanation": {"en": "Annexure A1 lists fund manager, objective, performance with source, AUM, NAV, exit load, expense ratio and risk-o-meter; ratings are not included."}
+            },
+            {
+              "q": {"en": "The within-category checklist is meant to be used:"},
+              "options": [
+                {"en": "To rank all funds across every category"},
+                {"en": "To compare schemes inside one SEBI category you have already chosen for a goal"},
+                {"en": "To predict which scheme will return the most"}
+              ],
+              "answer": 1,
+              "explanation": {"en": "The checklist compares like with like within a category; it is not a ranking and the app does not rank."}
+            },
+            {
+              "q": {"en": "What does SEBI's EOP rule say a screening tool must not do?"},
+              "options": [
+                {"en": "Show the expense ratio"},
+                {"en": "Automatically display recommendations or rankings"},
+                {"en": "Let users filter by category"}
+              ],
+              "answer": 1,
+              "explanation": {"en": "The circular requires that screeners not auto-display recommendations or rankings; NiveshPath's default view is unranked and alphabetical."}
+            },
+            {
+              "q": {"en": "If two schemes in the same category tie on every other checklist item, which does the lesson say wins by default?"},
+              "options": [
+                {"en": "The one with the larger AUM"},
+                {"en": "The one with the higher 1-year return"},
+                {"en": "The one with the lower cost"}
+              ],
+              "answer": 2,
+              "explanation": {"en": "Cost is known in advance and is the most reliable predictor in the research, so it is the tie-breaker."}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L2M3",
+      "title": {"en": "Operating a fund and paying tax", "hi": "फंड का संचालन और टैक्स"},
+      "lessons": [
+        {
+          "id": "L2M3L1",
+          "title": {"en": "SIP vs lump sum, STP, SWP, exit loads and cut-off times", "hi": "SIP बनाम एकमुश्त, STP, SWP, एक्ज़िट लोड और कट-ऑफ समय"},
+          "minutes": 6,
+          "body": "en/L2M3L1.md",
+          "bodyHi": null,
+          "sources": [
+            "https://corporate.vanguard.com/content/dam/corp/research/pdf/cost_averaging_invest_now_or_temporarily_hold_your_cash.pdf",
+            "https://www.kotakneo.com/news/mutual-funds/sip-inflows-hit-record-32490-crore-september/",
+            "https://www.outlookmoney.com/invest/amfi-data-september-2026-equity-mf-inflows-38307-crore-rupees",
+            "https://telanganatoday.com/sip-stoppage-ratio-falls-to-78-5pc-in-september-as-inflows-hit-record-high",
+            "https://www.valueresearchonline.com/stories/34555/the-nudge-and-the-anti-nudge/",
+            "https://www.business-standard.com/markets/mutual-fund/market-regulator-sebi-nudges-mutual-funds-to-push-bite-sized-sips-125070301189_1.html",
+            "https://cafemutual.com/news/industry/35491-all-you-need-to-know-about-the-newly-launched-choti-sip",
+            "https://www.nism.ac.in/curriculum-mutual-fund-distributors",
+            "https://taxguru.in/sebi/regulatory-framework-execution-platforms-facilitating-transactions-direct-plans-schemes-mutual-funds.html"
+          ],
+          "reviewedOn": "2026-10-23",
+          "triggers": ["FIRST_SIP_LOGGED"],
+          "pairedAction": {"type": "OPEN_PORTFOLIO", "label": {"en": "Log a SIP and link it to a goal", "hi": "एक SIP दर्ज करें और उसे लक्ष्य से जोड़ें"}},
+          "quiz": [
+            {
+              "q": {"en": "In Vanguard's 2023 study, how often did a lump sum beat spreading the same money over three months (one-year horizon)?"},
+              "options": [
+                {"en": "About 32% of the time"},
+                {"en": "About 50% of the time"},
+                {"en": "About 68% of the time"}
+              ],
+              "answer": 2,
+              "explanation": {"en": "Lump sum won roughly 68% of one-year periods on MSCI World data from 1976 to 2022, and 65% even when the waiting cash earned interest."}
+            },
+            {
+              "q": {"en": "What does the lesson say is the real merit of cost averaging (SIP or STP) for a lump sum?"},
+              "options": [
+                {"en": "It reliably produces higher returns"},
+                {"en": "It is behavioural: it reduces regret and the chance you quit after an early fall"},
+                {"en": "It avoids all tax"}
+              ],
+              "answer": 1,
+              "explanation": {"en": "Vanguard found cost averaging's case rests on loss aversion and regret, not on returns; it also beat holding cash 69% of the time."}
+            },
+            {
+              "q": {"en": "An STP from a liquid fund into an equity fund is, for tax and exit-load purposes:"},
+              "options": [
+                {"en": "A single transaction with no tax event"},
+                {"en": "A redemption from the first scheme and a purchase in the second, each time"},
+                {"en": "Treated exactly like a SIP from your bank account"}
+              ],
+              "answer": 1,
+              "explanation": {"en": "Each transfer redeems units of the source scheme, which can trigger tax and exit load, and buys units of the target scheme."}
+            },
+            {
+              "q": {"en": "What decides which day's NAV your purchase receives?"},
+              "options": [
+                {"en": "The time you tap 'invest' on your phone"},
+                {"en": "Whether both your request and your money reach the fund before the cut-off time"},
+                {"en": "The NAV shown on the screen when you ordered"}
+              ],
+              "answer": 1,
+              "explanation": {"en": "If either the request or the payment arrives after the cut-off, you receive the next business day's NAV."}
+            }
+          ]
+        },
+        {
+          "id": "L2M3L2",
+          "title": {"en": "How mutual funds are taxed", "hi": "म्यूचुअल फंड पर टैक्स कैसे लगता है"},
+          "minutes": 7,
+          "body": "en/L2M3L2.md",
+          "bodyHi": null,
+          "sources": [
+            "https://www.tatamutualfund.com/blogs/post-budget-2026-new-tax-map-equity-investors",
+            "https://www.sahi.com/blogs/ltcg-tax-mutual-funds-stocks-budget-2026",
+            "https://cleartax.in/s/long-term-capital-gains-ltcg-tax",
+            "https://cleartax.in/s/income-tax-slabs",
+            "https://cleartax.in/s/elss",
+            "https://cleartax.in/s/tds-rate-chart",
+            "https://valueresearchonline.com/stories/223828/new-income-tax-slabs-tds-thresholds-2025/",
+            "https://www.sahi.com/blogs/tds-rate-chart-2025-26",
+            "https://razorpay.com/learn/union-budget-2026-27-new-tax-rules-highlights-and-more/"
+          ],
+          "reviewedOn": "2026-10-23",
+          "triggers": ["TAX_SEASON"],
+          "pairedAction": {"type": "OPEN_CAPITAL_GAINS", "label": {"en": "Read the per-lot tax table for a SIP holding", "hi": "एक SIP होल्डिंग की लॉट-वार टैक्स तालिका देखें"}},
+          "quiz": [
+            {
+              "q": {"en": "Equity-fund units held for 12 months or less are taxed at:"},
+              "options": [
+                {"en": "12.5%"},
+                {"en": "20%"},
+                {"en": "Your slab rate"}
+              ],
+              "answer": 1,
+              "explanation": {"en": "Short-term gains on equity-oriented funds are taxed at 20% under Section 111A; long-term gains above ₹1.25 lakh are taxed at 12.5%."}
+            },
+            {
+              "q": {"en": "How are debt-fund units bought on or after 1 April 2023 taxed?"},
+              "options": [
+                {"en": "At 12.5% after 24 months"},
+                {"en": "At your slab rate, regardless of holding period"},
+                {"en": "Tax-free after 3 years"}
+              ],
+              "answer": 1,
+              "explanation": {"en": "Since 1 April 2023 all gains on new debt-fund units are short-term and taxed at slab; the 24-month 12.5% rule applies only to units bought earlier."}
+            },
+            {
+              "q": {"en": "Why does each SIP instalment matter separately for tax?"},
+              "options": [
+                {"en": "Each instalment has its own purchase date and so its own holding period"},
+                {"en": "Each instalment is taxed at a different rate"},
+                {"en": "It does not; the whole SIP is taxed from its first date"}
+              ],
+              "answer": 0,
+              "explanation": {"en": "Units are matched first-in-first-out and each lot is tested against the 12-month line on its own date."}
+            },
+            {
+              "q": {"en": "Fund payouts (IDCW) attract TDS under Section 194K at what rate and threshold?"},
+              "options": [
+                {"en": "10% above ₹10,000 a year"},
+                {"en": "20% above ₹1.25 lakh"},
+                {"en": "No TDS applies"}
+              ],
+              "answer": 0,
+              "explanation": {"en": "TDS of 10% applies once payouts exceed ₹10,000 in a year, a threshold raised from ₹5,000 in April 2025; one chart still shows the old figure."}
+            },
+            {
+              "q": {"en": "A salaried person with income under ₹12 lakh in the new regime also has ₹2 lakh of long-term equity gains. What applies?"},
+              "options": [
+                {"en": "The 87A rebate covers the gains too, so no tax"},
+                {"en": "Tax is due on the gains above ₹1.25 lakh, because the 87A rebate does not apply to special-rate gains"},
+                {"en": "The gains are taxed at the slab rate"}
+              ],
+              "answer": 1,
+              "explanation": {"en": "The Section 87A rebate is not available against 112A gains, so the ₹75,000 above the exemption is taxed at 12.5% even when slab tax is zero."}
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {"term": {"en": "NAV", "hi": "NAV (नेट एसेट वैल्यू)"}, "definition": {"en": "Net Asset Value: the price of one unit, computed daily as net assets divided by units outstanding, after the day's expenses."}, "lessonId": "L2M1L1"},
+    {"term": {"en": "IDCW", "hi": "IDCW"}, "definition": {"en": "Income Distribution cum Capital Withdrawal: the payout option in which each distribution reduces the NAV by the same amount."}, "lessonId": "L2M1L1"},
+    {"term": {"en": "Expense ratio (TER)", "hi": "एक्सपेंस रेशियो (TER)"}, "definition": {"en": "Total yearly cost of running a scheme as a percentage of its assets, deducted a little each day from the NAV."}, "lessonId": "L2M1L2"},
+    {"term": {"en": "Direct plan", "hi": "डायरेक्ट प्लान"}, "definition": {"en": "A plan of a scheme with no distributor commission, so a lower TER than the regular plan holding the same portfolio."}, "lessonId": "L2M1L2"},
+    {"term": {"en": "Macaulay duration", "hi": "मैकॉले ड्यूरेशन"}, "definition": {"en": "Weighted average time to receive a bond portfolio's cash flows; SEBI uses it to define most debt-fund categories and it indicates rate sensitivity."}, "lessonId": "L2M2L1"},
+    {"term": {"en": "Risk-o-meter", "hi": "रिस्क-ओ-मीटर"}, "definition": {"en": "SEBI-mandated risk label shown on every scheme; the current framework dates from the October 2020 circular."}, "lessonId": "L2M2L1"},
+    {"term": {"en": "Rolling return", "hi": "रोलिंग रिटर्न"}, "definition": {"en": "CAGR computed over every possible window of a fixed length in a fund's history, used to judge consistency rather than one pair of dates."}, "lessonId": "L2M2L2"},
+    {"term": {"en": "Total Return Index (TRI)", "hi": "टोटल रिटर्न इंडेक्स (TRI)"}, "definition": {"en": "A benchmark index that includes reinvested dividends, and so the fair comparison for a fund's NAV."}, "lessonId": "L2M2L2"},
+    {"term": {"en": "Exit load", "hi": "एक्ज़िट लोड"}, "definition": {"en": "A percentage deducted from the redemption value if units are sold within a period set by the scheme."}, "lessonId": "L2M3L1"},
+    {"term": {"en": "Section 112A", "hi": "धारा 112A"}, "definition": {"en": "The provision taxing long-term gains on listed equity, equity funds and business-trust units at 12.5% above ₹1.25 lakh a year; renumbered Section 198 in the Income-tax Act 2025."}, "lessonId": "L2M3L2"}
+  ]
+}

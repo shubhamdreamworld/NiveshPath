@@ -1,0 +1,323 @@
+{
+  "id": 5,
+  "title": {"en": "Advanced and optional branches", "hi": "उन्नत और वैकल्पिक शाखाएँ"},
+  "description": {
+    "en": "Factor investing with drawdowns beside returns, bonds and duration in depth, retirement withdrawal mechanics, tax-loss harvesting with per-lot accounting, derivatives for hedging only, and the unverified corners of international and algo trading.",
+    "hi": "रिटर्न के साथ ड्रॉडाउन दिखाते हुए फैक्टर निवेश, बॉन्ड और ड्यूरेशन की गहराई, सेवानिवृत्ति में निकासी की प्रक्रिया, लॉट-स्तर पर टैक्स-लॉस हार्वेस्टिंग, केवल हेजिंग के लिए डेरिवेटिव, और अंतरराष्ट्रीय व एल्गो ट्रेडिंग के असत्यापित पहलू।"
+  },
+  "unlocks": ["FACTOR_EXPLORER"],
+  "modules": [
+    {
+      "id": "L5M1",
+      "title": {"en": "Factors and fixed income in depth", "hi": "फैक्टर और फिक्स्ड इनकम की गहराई"},
+      "lessons": [
+        {
+          "id": "L5M1L1",
+          "title": {"en": "Factor and smart-beta investing in India", "hi": "भारत में फैक्टर और स्मार्ट-बीटा निवेश"},
+          "minutes": 6,
+          "body": "en/L5M1L1.md",
+          "bodyHi": null,
+          "sources": [
+            "https://zerodha.com/varsity/chapter/smart-beta-funds/",
+            "https://ideas.repec.org/a/bla/jfinan/v52y1997i1p57-82.html",
+            "https://www.nism.ac.in/curriculum-investment-adviser-level-1"
+          ],
+          "reviewedOn": "2026-10-23",
+          "triggers": ["FIRST_EXPLORE_VISIT"],
+          "pairedAction": {"type": "OPEN_MARKET_CONTEXT", "label": {"en": "Open the factor-index cards"}},
+          "quiz": [
+            {
+              "q": {"en": "According to Zerodha Varsity, which factor index showed strong cumulative returns but 'comes with sharp drawdowns'?"},
+              "options": [{"en": "Low volatility"}, {"en": "Momentum (Nifty Alpha proxy)"}, {"en": "Nifty 50"}],
+              "answer": 1,
+              "explanation": {"en": "Momentum was impressive but with sharp drawdowns; low volatility had shallow drawdowns."}
+            },
+            {
+              "q": {"en": "Why does this app show no CAGR or drawdown figures for NSE factor indices?"},
+              "options": [{"en": "The figures were not retrievable for the bundled data, so they are marked 'pending licence'"}, {"en": "SEBI bans showing index returns"}, {"en": "The indices do not publish data"}],
+              "answer": 0,
+              "explanation": {"en": "NSE Indices factsheets could not be fetched; the app shows only the qualitative Varsity statements until figures are verified and licensed."}
+            },
+            {
+              "q": {"en": "What is NiveshPath's display rule for factor returns?"},
+              "options": [{"en": "Show the highest CAGR first"}, {"en": "Show maximum drawdown beside any return, or show neither"}, {"en": "Show only one-year returns"}],
+              "answer": 1,
+              "explanation": {"en": "CAGR averages away the path; the drawdown is the price of a factor premium and must be visible."}
+            },
+            {
+              "q": {"en": "Why do live factor funds tend to lag their indices?"},
+              "options": [{"en": "Transaction costs, tracking error and slippage when many funds rebalance together"}, {"en": "Because the index is wrong"}, {"en": "Because factors do not exist"}],
+              "answer": 0,
+              "explanation": {"en": "Indices rebalance on paper at zero cost; funds pay real costs, widest for high-turnover momentum."}
+            }
+          ]
+        },
+        {
+          "id": "L5M1L2",
+          "title": {"en": "Bonds and duration in depth", "hi": "बॉन्ड और ड्यूरेशन की गहराई"},
+          "minutes": 7,
+          "body": "en/L5M1L2.md",
+          "bodyHi": null,
+          "sources": [
+            "https://www.nism.ac.in/curriculum-investment-adviser-level-1",
+            "https://zerodha.com/varsity/chapter/investing-in-bonds/",
+            "https://taxguru.in/sebi/categorization-rationalization-mutual-fund-schemes.html",
+            "https://cleartax.in/s/post-office-saving-schemes",
+            "https://www.outlookmoney.com/retirement/pension/small-savings-rates-unchanged-ppf-at-710-per-cent-nsc-at-770-per-cent",
+            "https://www.rbi.org.in/Scripts/FAQView.aspx?Id=145",
+            "https://cleartax.in/s/tds-rate-chart",
+            "https://www.rbi.org.in/",
+            "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63065",
+            "https://www.sahi.com/blogs/ltcg-tax-mutual-funds-stocks-budget-2026",
+            "https://cleartax.in/s/long-term-capital-gains-ltcg-tax"
+          ],
+          "reviewedOn": "2026-10-23",
+          "triggers": [],
+          "pairedAction": {"type": "OPEN_INSTRUMENTS", "label": {"en": "Tag debt holdings as liquid or locked"}},
+          "quiz": [
+            {
+              "q": {"en": "A bond fund has a modified duration of 5. Roughly how much does its price change if yields rise by one percentage point?"},
+              "options": [{"en": "Falls about 5%"}, {"en": "Rises about 5%"}, {"en": "Falls about 1%"}],
+              "answer": 0,
+              "explanation": {"en": "Modified duration approximates the percentage price change for a one-point yield move, in the opposite direction."}
+            },
+            {
+              "q": {"en": "What is the policy repo rate as of the 7 October 2026 MPC decision?"},
+              "options": [{"en": "5.50%"}, {"en": "6.50%"}, {"en": "7.10%"}],
+              "answer": 0,
+              "explanation": {"en": "Repo is 5.50%; locked instruments such as PPF (7.1%) and EPF (8.25%) pay 160 to 275 basis points more."}
+            },
+            {
+              "q": {"en": "Which return assumption should you use for an emergency fund held in liquid debt?"},
+              "options": [{"en": "The EPF rate"}, {"en": "Close to the repo rate"}, {"en": "The equity assumption"}],
+              "answer": 1,
+              "explanation": {"en": "Liquid and short-duration debt should be assumed near repo; higher rates belong only to money that is actually locked."}
+            },
+            {
+              "q": {"en": "What is a credit spread?"},
+              "options": [{"en": "The extra yield on a corporate bond over a G-sec of the same tenure"}, {"en": "The difference between buy and sell price"}, {"en": "The TDS rate on bond interest"}],
+              "answer": 0,
+              "explanation": {"en": "It compensates for default risk and lower liquidity, and it widens in stress."}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L5M2",
+      "title": {"en": "Retirement mechanics and tax", "hi": "सेवानिवृत्ति की प्रक्रिया और कर"},
+      "lessons": [
+        {
+          "id": "L5M2L1",
+          "title": {"en": "Retirement withdrawal mechanics: SWP, buckets and tax", "hi": "सेवानिवृत्ति में निकासी: SWP, बकेट और कर"},
+          "minutes": 6,
+          "body": "en/L5M2L1.md",
+          "bodyHi": null,
+          "sources": [
+            "https://www.mutualfundssahihai.com/en",
+            "https://www.basunivesh.com/safe-withdrawal-rate-india/",
+            "https://arthgyaan.com/blog/does-the-4-percent-rule-work-in-india.html",
+            "https://cleartax.in/s/long-term-capital-gains-ltcg-tax",
+            "https://www.tatamutualfund.com/blogs/post-budget-2026-new-tax-map-equity-investors",
+            "https://cleartax.in/s/income-tax-slabs",
+            "https://www.sahi.com/blogs/ltcg-tax-mutual-funds-stocks-budget-2026",
+            "https://cleartax.in/s/tds-rate-chart",
+            "https://calcguru.in/small-savings-rates-october-december-2026/",
+            "https://cleartax.in/s/vpf-voluntary-provident-fund",
+            "https://cleartax.in/s/nps-national-pension-scheme",
+            "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63065"
+          ],
+          "reviewedOn": "2026-10-23",
+          "triggers": ["RETIREMENT_GOAL_CREATED"],
+          "pairedAction": {"type": "OPEN_RETIREMENT", "label": {"en": "Set up the withdrawal view"}},
+          "quiz": [
+            {
+              "q": {"en": "From which bucket does the SWP draw in the three-bucket template?"},
+              "options": [{"en": "Bucket 3, the long-term equity bucket"}, {"en": "Bucket 1, cash and short debt"}, {"en": "All three equally"}],
+              "answer": 1,
+              "explanation": {"en": "Bucket 1 funds spending; Buckets 2 and 3 refill it in good years and are left alone in bad ones."}
+            },
+            {
+              "q": {"en": "What is the surcharge cap on long-term capital gains?"},
+              "options": [{"en": "10%"}, {"en": "15%"}, {"en": "37%"}],
+              "answer": 1,
+              "explanation": {"en": "Surcharge on LTCG is capped at 15% even for incomes where the normal surcharge would be higher."}
+            },
+            {
+              "q": {"en": "How are debt-fund units bought on or after 1 April 2023 taxed on redemption?"},
+              "options": [{"en": "12.5% after 24 months"}, {"en": "At slab rate regardless of holding period"}, {"en": "Exempt"}],
+              "answer": 1,
+              "explanation": {"en": "Such units are always short-term for tax; a low retirement slab can make this less costly than it sounds."}
+            },
+            {
+              "q": {"en": "Can the section 87A rebate be used against long-term equity gains?"},
+              "options": [{"en": "Yes, up to ₹60,000"}, {"en": "No, it is not available against special-rate income"}, {"en": "Only under the old regime"}],
+              "answer": 1,
+              "explanation": {"en": "A person with zero slab tax still pays 12.5% on equity LTCG above ₹1.25 lakh."}
+            }
+          ]
+        },
+        {
+          "id": "L5M2L2",
+          "title": {"en": "Tax-loss harvesting and per-lot accounting", "hi": "टैक्स-लॉस हार्वेस्टिंग और लॉट-स्तर लेखा"},
+          "minutes": 6,
+          "body": "en/L5M2L2.md",
+          "bodyHi": null,
+          "sources": [
+            "https://www.tatamutualfund.com/blogs/post-budget-2026-new-tax-map-equity-investors",
+            "https://cleartax.in/s/long-term-capital-gains-ltcg-tax",
+            "https://cleartax.in/s/income-tax-slabs",
+            "https://www.sahi.com/blogs/ltcg-tax-mutual-funds-stocks-budget-2026",
+            "https://cleartax.in/s/set-off-carry-forward-capital-losses"
+          ],
+          "reviewedOn": "2026-10-23",
+          "triggers": ["TAX_SEASON"],
+          "pairedAction": {"type": "OPEN_CAPITAL_GAINS", "label": {"en": "Sort your lots by unrealised gain"}},
+          "quiz": [
+            {
+              "q": {"en": "How is the holding period of a SIP investment determined for tax?"},
+              "options": [{"en": "From the first SIP instalment for all units"}, {"en": "Separately for each instalment, counting actual days"}, {"en": "From the date the SIP was stopped"}],
+              "answer": 1,
+              "explanation": {"en": "Each instalment is its own lot with its own date; the oldest units are treated as sold first."}
+            },
+            {
+              "q": {"en": "What does grandfathering mean for equity bought on or before 31 January 2018?"},
+              "options": [{"en": "It is exempt from all tax"}, {"en": "Its cost is stepped up to the price on that date, so earlier gains are not taxed"}, {"en": "It is taxed at 20%"}],
+              "answer": 1,
+              "explanation": {"en": "The 31 January 2018 price becomes the cost basis for tax, so pre-2018 gains escape LTCG."}
+            },
+            {
+              "q": {"en": "₹3 lakh of long-term equity gain in a year gives how much tax before surcharge and cess?"},
+              "options": [{"en": "₹37,500"}, {"en": "₹21,875"}, {"en": "₹0"}],
+              "answer": 1,
+              "explanation": {"en": "₹3 lakh minus the ₹1.25 lakh exemption is ₹1.75 lakh, taxed at 12.5% equals ₹21,875."}
+            },
+            {
+              "q": {"en": "A long-term capital loss can be set off against what?"},
+              "options": [{"en": "Salary income"}, {"en": "Long-term capital gains only"}, {"en": "Any income"}],
+              "answer": 1,
+              "explanation": {"en": "LTCL offsets LTCG only; STCL can offset either; losses never leave the capital-gains head."}
+            },
+            {
+              "q": {"en": "What condition applies to carrying unused capital losses forward for eight years?"},
+              "options": [{"en": "The return must be filed by the due date"}, {"en": "The loss must exceed ₹1 lakh"}, {"en": "You must hold the asset for 24 months"}],
+              "answer": 0,
+              "explanation": {"en": "A belated return disqualifies the carry-forward."}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L5M3",
+      "title": {"en": "Optional branches: read the warnings", "hi": "वैकल्पिक शाखाएँ: चेतावनियाँ पढ़ें"},
+      "lessons": [
+        {
+          "id": "L5M3L1",
+          "title": {"en": "Derivatives for hedging only", "hi": "डेरिवेटिव केवल हेजिंग के लिए"},
+          "minutes": 7,
+          "body": "en/L5M3L1.md",
+          "bodyHi": null,
+          "sources": [
+            "https://moneylife.in/article/91-percentage-of-retail-traders-lost-money-in-derivatives-losses-in-fo-surged-41-percentage-to-rs105-lakh-crore-in-fy25-sebi-study/77613.html",
+            "https://www.business-standard.com/amp/markets/news/individual-investors-shrink-20-percent-fo-segment-125070800801_1.html",
+            "https://www.moneylife.in/article/retail-fo-traders-lose-91685-crore-in-fy2526-despite-sebi-curbs-average-loss-hits-117-lakh-govt/81318.html",
+            "https://www.tatamutualfund.com/blogs/post-budget-2026-new-tax-map-equity-investors",
+            "https://razorpay.com/learn/union-budget-2026-27-new-tax-rules-highlights-and-more/",
+            "https://www.nism.ac.in/curriculum-equity-derivatives-certification-examination"
+          ],
+          "reviewedOn": "2026-10-23",
+          "triggers": ["FIRST_FO_VIEW"],
+          "pairedAction": {"type": "OPEN_CHECKLIST", "label": {"en": "Record what each open F&O position hedges"}},
+          "quiz": [
+            {
+              "q": {"en": "What share of individual F&O traders lost money in FY 2024-25 according to SEBI's July 2025 study?"},
+              "options": [{"en": "About 50%"}, {"en": "About 75%"}, {"en": "About 91%"}],
+              "answer": 2,
+              "explanation": {"en": "About 91% of roughly 96 lakh individuals lost money, net ₹1,05,603 crore, an average of about ₹1.1 lakh each."}
+            },
+            {
+              "q": {"en": "From 1 April 2026, what is the STT on options sold?"},
+              "options": [{"en": "0.05%"}, {"en": "0.10%"}, {"en": "0.15%"}],
+              "answer": 2,
+              "explanation": {"en": "Options sold rose from 0.10% to 0.15%; futures rose from 0.02% to 0.05%; options exercised from 0.125% to 0.15%."}
+            },
+            {
+              "q": {"en": "What is a protective put?"},
+              "options": [{"en": "A put sold for income"}, {"en": "A put bought against a holding to set a floor on its value"}, {"en": "A futures contract on an index"}],
+              "answer": 1,
+              "explanation": {"en": "It is insurance: the premium is the cost, the strike is the floor, and it is worth buying only against a loss you cannot absorb."}
+            },
+            {
+              "q": {"en": "How are F&O profits and losses treated for income tax?"},
+              "options": [{"en": "As capital gains at 12.5%"}, {"en": "As business income at slab"}, {"en": "They are exempt"}],
+              "answer": 1,
+              "explanation": {"en": "F&O is business income, with the bookkeeping obligations that implies."}
+            },
+            {
+              "q": {"en": "What does an option buyer's maximum loss equal?"},
+              "options": [{"en": "The premium paid"}, {"en": "The full contract value"}, {"en": "Unlimited"}],
+              "answer": 0,
+              "explanation": {"en": "Buyers can lose at most the premium; sellers carry losses that can be many times the premium received."}
+            }
+          ]
+        },
+        {
+          "id": "L5M3L2",
+          "title": {"en": "International investing and algo trading: what is verified, what is not", "hi": "अंतरराष्ट्रीय निवेश और एल्गो ट्रेडिंग: क्या सत्यापित है, क्या नहीं"},
+          "minutes": 5,
+          "body": "en/L5M3L2.md",
+          "bodyHi": null,
+          "sources": [
+            "https://razorpay.com/learn/union-budget-2026-27-new-tax-rules-highlights-and-more/",
+            "https://cleartax.in/s/long-term-capital-gains-ltcg-tax",
+            "https://www.sebi.gov.in/legal/circulars/feb-2025/safer-participation-of-retail-investors-in-algorithmic-trading_91614.html",
+            "https://zerodha.com/products/mcp/",
+            "https://support.zerodha.com/category/trading-and-markets/general-kite/kite-api/articles/what-are-the-charges-for-kite-apis"
+          ],
+          "reviewedOn": "2026-10-23",
+          "triggers": [],
+          "pairedAction": {"type": "OPEN_GLOSSARY", "label": {"en": "Read the LRS and feeder-fund entries"}},
+          "quiz": [
+            {
+              "q": {"en": "What does the app say about SEBI's overseas-investment limits for Indian mutual funds?"},
+              "options": [{"en": "They are USD 7 billion, verified"}, {"en": "The figures were not verified in the bundled data; check SEBI's current circulars"}, {"en": "There are no limits"}],
+              "answer": 1,
+              "explanation": {"en": "The research note flags the USD 7 billion and USD 1 billion ETF figures as unverified, so the app says so rather than stating them as fact."}
+            },
+            {
+              "q": {"en": "What is verified about SEBI's February 2025 retail algo-trading circular?"},
+              "options": [{"en": "Its full provisions"}, {"en": "Only its existence, number and date"}, {"en": "Nothing"}],
+              "answer": 1,
+              "explanation": {"en": "The circular's body could not be retrieved, so its provisions are flagged unverified and you are told to read it directly."}
+            },
+            {
+              "q": {"en": "What is the main case for investing abroad, as this lesson frames it?"},
+              "options": [{"en": "Higher returns"}, {"en": "Diversification across economies, currencies and regulators"}, {"en": "Lower tax"}],
+              "answer": 1,
+              "explanation": {"en": "The case is diversification; the costs are currency risk, higher expense ratios and tax and reporting friction. No return claim is made."}
+            },
+            {
+              "q": {"en": "Why does the lesson describe a read-only connector as a safer pattern?"},
+              "options": [{"en": "It can view holdings but cannot place orders"}, {"en": "It trades faster"}, {"en": "It is free of tax"}],
+              "answer": 0,
+              "explanation": {"en": "A tool that can explain a portfolio without being able to trade it removes the execution risk entirely."}
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {"term": {"en": "Factor", "hi": "फैक्टर"}, "definition": {"en": "A stock characteristic, such as momentum, quality, low volatility or value, associated with a return premium over long periods but arriving irregularly."}, "lessonId": "L5M1L1"},
+    {"term": {"en": "Maximum drawdown", "hi": "अधिकतम ड्रॉडाउन"}, "definition": {"en": "The largest peak-to-trough fall in an index or portfolio over a period; the app shows it beside any return figure."}, "lessonId": "L5M1L1"},
+    {"term": {"en": "Modified duration", "hi": "मॉडिफाइड ड्यूरेशन"}, "definition": {"en": "The approximate percentage change in a bond's price for a one-percentage-point change in yield, in the opposite direction."}, "lessonId": "L5M1L2"},
+    {"term": {"en": "Credit spread", "hi": "क्रेडिट स्प्रेड"}, "definition": {"en": "The extra yield a corporate bond pays over a government security of the same tenure, compensating for default and liquidity risk."}, "lessonId": "L5M1L2"},
+    {"term": {"en": "Systematic withdrawal plan (SWP)", "hi": "सिस्टमैटिक विदड्रॉल प्लान"}, "definition": {"en": "A fixed periodic redemption from a mutual-fund folio; each instalment is a separate sale taxed lot by lot."}, "lessonId": "L5M2L1"},
+    {"term": {"en": "Grandfathering", "hi": "ग्रैंडफादरिंग"}, "definition": {"en": "For equity bought on or before 31 January 2018, the step-up of the tax cost to the price on that date."}, "lessonId": "L5M2L2"},
+    {"term": {"en": "Protective put", "hi": "प्रोटेक्टिव पुट"}, "definition": {"en": "A put option bought against a holding to set a floor on its value; insurance with a premium and a deductible."}, "lessonId": "L5M3L1"},
+    {"term": {"en": "Put-call parity", "hi": "पुट-कॉल पैरिटी"}, "definition": {"en": "The no-arbitrage relationship that a call plus cash equals a put plus the underlying for the same strike and expiry."}, "lessonId": "L5M3L1"},
+    {"term": {"en": "Liberalised Remittance Scheme (LRS)", "hi": "उदारीकृत विप्रेषण योजना"}, "definition": {"en": "RBI's framework under which resident individuals send money abroad, including for buying foreign securities; limits and TCS rules were not covered in the bundled data."}, "lessonId": "L5M3L2"},
+    {"term": {"en": "Feeder fund (fund of funds)", "hi": "फीडर फंड"}, "definition": {"en": "An Indian mutual fund that invests in units of a foreign fund rather than directly in securities; subject to SEBI overseas limits and non-equity tax treatment."}, "lessonId": "L5M3L2"}
+  ]
+}
