@@ -44,6 +44,8 @@ data class BundledSet(
     val categories: MfCategoriesFile? = null, val categoriesStamp: DataStamp? = null,
     val templates: TemplatesFile? = null, val templatesStamp: DataStamp? = null,
     val checklists: ChecklistsFile? = null, val checklistsStamp: DataStamp? = null,
+    /** manifest.json `validUntil`; drives DataExpiryBanner. */
+    val validUntil: String? = null,
 )
 
 @HiltViewModel
@@ -66,6 +68,7 @@ class ExploreViewModel @Inject constructor(
                 runCatching { bundled.mfCategories() }.getOrNull(), runCatching { bundled.stamp("mf_categories.json") }.getOrNull(),
                 runCatching { bundled.templates() }.getOrNull(), runCatching { bundled.stamp("templates.json") }.getOrNull(),
                 runCatching { bundled.checklists() }.getOrNull(), runCatching { bundled.stamp("checklists.json") }.getOrNull(),
+                runCatching { bundled.manifest().validUntil }.getOrNull(),
             )
             prefs.markTriggerSeen("FIRST_EXPLORE_VISIT")
         }

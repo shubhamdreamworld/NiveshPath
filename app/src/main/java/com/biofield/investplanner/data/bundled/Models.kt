@@ -8,7 +8,14 @@ typealias LText = Map<String, String>
 fun LText?.pick(lang: String): String = this?.get(lang)?.takeIf { it.isNotBlank() } ?: this?.get("en") ?: this?.values?.firstOrNull() ?: ""
 
 @Serializable
-data class DataManifest(val datasetVersion: String, val appVersionMin: String, val asOfDate: String, val assets: List<ManifestAsset>)
+data class DataManifest(
+    val datasetVersion: String,
+    val appVersionMin: String,
+    val asOfDate: String,
+    /** ISO date after which the bundled figures should no longer be used silently (a banner is shown). */
+    val validUntil: String? = null,
+    val assets: List<ManifestAsset>,
+)
 
 @Serializable
 data class ManifestAsset(val name: String, val asOf: String, val cadenceDays: Int, val sources: List<String> = emptyList())

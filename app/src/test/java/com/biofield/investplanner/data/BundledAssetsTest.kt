@@ -70,11 +70,34 @@ class BundledAssetsTest {
             for (g in l.glossary) assertTrue("glossary lessonId ${g.lessonId}", g.lessonId == null || g.lessonId in ids || levels.any { lv -> lv.modules.any { m -> m.lessons.any { it.id == g.lessonId } } })
         }
         assertTrue("total lessons $lessons", lessons >= 36)
-        // Levels 0 and 1 are bilingual
-        for (l in levels.filter { it.id <= 1 }) for (x in l.modules.flatMap { it.lessons }) {
+        // Levels 0–3 are bilingual: body, title, every quiz question/option/explanation and the paired action.
+        for (l in levels.filter { it.id <= 3 }) for (x in l.modules.flatMap { it.lessons }) {
             assertTrue("${x.id} needs a Hindi body", x.bodyHi != null)
             assertFalse("${x.id} needs a Hindi title", x.title["hi"].isNullOrBlank())
+            val hiWords = File(root, "curriculum/${x.bodyHi}").readText().split(Regex("\\s+")).count { it.any(Char::isLetterOrDigit) }
+            assertTrue("${x.id} Hindi body has $hiWords words", hiWords in 250..1100)
+            for ((i, q) in x.quiz.withIndex()) {
+                assertFalse("${x.id} quiz $i needs a Hindi question", q.q["hi"].isNullOrBlank())
+                assertTrue("${x.id} quiz $i needs Hindi options", q.options.all { !it["hi"].isNullOrBlank() })
+                assertFalse("${x.id} quiz $i needs a Hindi explanation", q.explanation["hi"].isNullOrBlank())
+            }
+            x.pairedAction?.let { assertFalse("${x.id} paired action needs Hindi", it.label["hi"].isNullOrBlank()) }
         }
+    }
+
+    @Test fun `data manifest carries a validUntil date that matches the small-savings rate period`() {
+        val m = json.decodeFromString(DataManifest.serializer(), read("manifest.json"))
+        val until = m.validUntil
+        assertTrue("validUntil missing", !until.isNullOrBlank())
+        java.time.LocalDate.parse(until)
+        val instruments = json.decodeFromString(InstrumentsFile.serializer(), read("instruments.json"))
+        // The quarterly small-savings schemes (PPF, SSY, SCSS, NSC, KVP, POMIS, POTD) share one notified period; the
+        // dataset is valid until that quarter ends. EPF (financial-year rate) and RBI rows carry their own periods.
+        val smallSavings = setOf("PPF", "SSY", "SCSS", "NSC", "KVP", "POMIS")
+        val periodEnds = instruments.items.filter { it.code in smallSavings || it.code.startsWith("POTD") }
+            .mapNotNull { it.ratePeriod?.substringAfter("/", "") }.filter { it.isNotBlank() }.toSet()
+        assertEquals("small-savings rate periods $periodEnds should end on validUntil", setOf(until), periodEnds)
+        assertFalse(com.biofield.investplanner.calc.DataValidity.isExpired(until, java.time.LocalDate.parse(m.asOfDate)))
     }
 
     @Test fun `no lesson body names a fund house as a recommendation phrase`() {

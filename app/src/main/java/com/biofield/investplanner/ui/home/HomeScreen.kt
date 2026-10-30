@@ -25,6 +25,9 @@ import androidx.compose.material3.TextButton
 import androidx.compose.material3.TopAppBar
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
@@ -32,9 +35,13 @@ import androidx.compose.ui.unit.dp
 import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.biofield.investplanner.R
+import com.biofield.investplanner.calc.DataValidity
 import com.biofield.investplanner.calc.Money
+import com.biofield.investplanner.calc.TermCoverSizer
 import com.biofield.investplanner.ui.AppNav
 import com.biofield.investplanner.ui.common.ConventionTag
+import com.biofield.investplanner.ui.common.DataExpiryBanner
+import com.biofield.investplanner.ui.common.MoneyField
 import com.biofield.investplanner.ui.common.DonutChart
 import com.biofield.investplanner.ui.common.DonutSlice
 import com.biofield.investplanner.ui.common.EmptyState
@@ -69,6 +76,7 @@ fun HomeScreen(nav: AppNav, vm: HomeViewModel = hiltViewModel()) {
         )
     }) { pad ->
         LazyColumn(Modifier.fillMaxSize().padding(pad), contentPadding = PaddingValues(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
+            if (s.dataValidUntil != null && DataValidity.isExpired(s.dataValidUntil)) item(key = "expiry") { DataExpiryBanner(s.dataValidUntil) }
             // 1. Monthly surplus
             item(key = "surplus") {
                 SectionCard(title = stringResource(R.string.home_surplus), trailing = {
@@ -99,6 +107,8 @@ fun HomeScreen(nav: AppNav, vm: HomeViewModel = hiltViewModel()) {
                     }
                 }
             }
+            // Term cover sizing (TermCoverSizer; review v1.0.1 noted it had no screen)
+            if (s.profile != null) item(key = "term_cover") { TermCoverCard(s, nav) }
             // 2. Goal progress
             item(key = "goals_header") { Text(stringResource(R.string.home_goal_progress), style = MaterialTheme.typography.titleMedium) }
             if (s.goals.isEmpty()) item(key = "goals_empty") {
@@ -148,6 +158,27 @@ fun HomeScreen(nav: AppNav, vm: HomeViewModel = hiltViewModel()) {
                 }
             }
         }
+    }
+}
+
+/** 10–20× annual income convention, editable, with the "illustrative only" footer. Never a recommendation. */
+@Composable
+private fun TermCoverCard(s: HomeState, nav: AppNav) {
+    val p = s.profile ?: return
+    val defaultIncome = ((s.cashFlow?.takeHome ?: p.monthlyTakeHome) * 12).takeIf { it > 0 }?.let { "%.0f".format(it) } ?: ""
+    var income by rememberSaveable(p.monthlyTakeHome) { mutableStateOf(defaultIncome) }
+    val annual = income.replace(",", "").toDoubleOrNull() ?: 0.0
+    val cover = TermCoverSizer.size(annual)
+    SectionCard(title = stringResource(R.string.term_cover_title)) {
+        Text(stringResource(R.string.term_cover_body), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+        MoneyField(stringResource(R.string.term_cover_income), income, { income = it }, modifier = Modifier.fillMaxWidth())
+        if (annual > 0) {
+            InfoRow(stringResource(R.string.term_cover_low), rupees(cover.low, compact = true))
+            InfoRow(stringResource(R.string.term_cover_high), rupees(cover.high, compact = true), emphasis = true)
+        }
+        if (p.hasTermCover) Text(stringResource(R.string.term_cover_recorded), style = MaterialTheme.typography.bodySmall)
+        Text(stringResource(R.string.illustrative_only), style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+        TextButton(onClick = { nav.to(LessonRoute("L0M3L2")) }, modifier = Modifier.heightIn(min = 48.dp)) { Text(stringResource(R.string.term_cover_lesson)) }
     }
 }
 

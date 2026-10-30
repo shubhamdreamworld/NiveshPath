@@ -57,6 +57,8 @@ data class HomeState(
     val reviewsDue: Int = 0,
     val nextAction: NextAction = NextAction("START_LEARNING", "L0M1L1"),
     val loaded: Boolean = false,
+    /** manifest.json `validUntil` for the data-expiry banner. */
+    val dataValidUntil: String? = null,
 )
 
 @HiltViewModel
@@ -89,10 +91,12 @@ class HomeViewModel @Inject constructor(
 
     private var lessonsTotal = 0
     private var hasTaxProfile = false
+    private var dataValidUntil: String? = null
 
     init {
         viewModelScope.launch {
             lessonsTotal = runCatching { bundled.allLessons().size }.getOrDefault(0)
+            dataValidUntil = runCatching { bundled.manifest().validUntil }.getOrNull()
             hasTaxProfile = runCatching { taxDao.all().isNotEmpty() }.getOrDefault(false)
             // Monthly net-worth snapshot (one per calendar month, refreshed on open).
             runCatching { portfolioRepo.snapshotNow(); prefs.setLastSnapshotMonth(YearMonth.now().toString()) }
@@ -121,7 +125,7 @@ class HomeViewModel @Inject constructor(
         val change = past?.let { c.port.netWorth - (it.assets - it.liabilities) }
         val next = chooseNext(c, emergency, goals, l)
         fireTeachableMoments(c, emergency, emiTotal, cfRes.takeHome, l.seenTriggers)
-        return HomeState(c.p, cf, c.loans, emiTotal, cfRes.surplus, cfRes.savingsRatePct, emergency, goals, c.port, change, l.completed, lessonsTotal, l.due, next, loaded = true)
+        return HomeState(c.p, cf, c.loans, emiTotal, cfRes.surplus, cfRes.savingsRatePct, emergency, goals, c.port, change, l.completed, lessonsTotal, l.due, next, loaded = true, dataValidUntil = dataValidUntil)
     }
 
     private fun chooseNext(c: Core, em: EmergencyFundSizer.Result?, goals: List<GoalCard>, l: LearnPart): NextAction {

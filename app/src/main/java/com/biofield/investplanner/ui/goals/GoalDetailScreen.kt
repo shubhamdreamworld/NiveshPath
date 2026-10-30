@@ -25,6 +25,7 @@ import androidx.compose.ui.unit.dp
 import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.biofield.investplanner.R
+import com.biofield.investplanner.calc.EpfProjection
 import com.biofield.investplanner.calc.Inflation
 import com.biofield.investplanner.calc.Money
 import com.biofield.investplanner.calc.Scenario
@@ -37,6 +38,7 @@ import com.biofield.investplanner.ui.common.InfoRow
 import com.biofield.investplanner.ui.common.LabeledSlider
 import com.biofield.investplanner.ui.common.LineChart
 import com.biofield.investplanner.ui.common.MoneyField
+import com.biofield.investplanner.ui.common.NumberField
 import com.biofield.investplanner.ui.common.NominalRealToggle
 import com.biofield.investplanner.ui.common.ScenarioChips
 import com.biofield.investplanner.ui.common.SectionCard
@@ -142,6 +144,7 @@ fun GoalDetailScreen(nav: AppNav, goalId: Long, vm: GoalDetailViewModel = hiltVi
                 Text(stringResource(R.string.goal_buckets), style = MaterialTheme.typography.bodySmall)
                 TextButton(onClick = { nav.to(LessonRoute("L4M2L3")) }, modifier = Modifier.heightIn(min = 48.dp)) { Text(stringResource(R.string.goal_swr_lesson)) }
             }
+            EpfCard(s, years, needed = vm.retirementCorpusNeeded(g, years), display = ::disp)
         }
 
         // What-if
@@ -177,5 +180,40 @@ fun GoalDetailScreen(nav: AppNav, goalId: Long, vm: GoalDetailViewModel = hiltVi
                 }
             }
         }
+    }
+}
+
+/** EpfProjection (EPFO running-balance method) seeded from the profile; every input editable, nothing stored. */
+@Composable
+private fun EpfCard(s: GoalDetailState, years: Double, needed: Double, display: (Double, Double) -> Double) {
+    var basic by rememberSaveable(s.basicDaMonthly) { mutableStateOf(if (s.basicDaMonthly > 0) "%.0f".format(s.basicDaMonthly) else "") }
+    var opening by rememberSaveable { mutableStateOf("") }
+    var rate by rememberSaveable { mutableStateOf("8.25") }
+    var growth by rememberSaveable { mutableStateOf("5") }
+    val yrs = years.toInt().coerceIn(1, 60)
+    SectionCard(title = stringResource(R.string.epf_title)) {
+        Text(stringResource(R.string.epf_body), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+        MoneyField(stringResource(R.string.epf_basic_da), basic, { basic = it }, modifier = Modifier.fillMaxWidth())
+        MoneyField(stringResource(R.string.epf_opening), opening, { opening = it }, modifier = Modifier.fillMaxWidth())
+        Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            NumberField(stringResource(R.string.epf_rate), rate, { rate = it }, modifier = Modifier.weight(1f), suffix = "%", supporting = stringResource(R.string.epf_rate_note))
+            NumberField(stringResource(R.string.epf_growth), growth, { growth = it }, modifier = Modifier.weight(1f), suffix = "%")
+        }
+        val b = basic.replace(",", "").toDoubleOrNull() ?: 0.0
+        if (b > 0) {
+            val rows = EpfProjection.project(
+                EpfProjection.Input(
+                    openingBalance = opening.replace(",", "").toDoubleOrNull() ?: 0.0, monthlyBasicDa = b, years = yrs,
+                    ratePct = rate.toDoubleOrNull()?.coerceIn(0.0, 20.0) ?: 8.25, annualSalaryGrowthPct = growth.toDoubleOrNull()?.coerceIn(0.0, 30.0) ?: 0.0, rateProvisional = true,
+                ),
+            )
+            val closing = rows.lastOrNull()?.closing ?: 0.0
+            InfoRow(stringResource(R.string.epf_years), yrs.toString())
+            InfoRow(stringResource(R.string.epf_contributions), rupees(rows.sumOf { it.contributions }, compact = true))
+            InfoRow(stringResource(R.string.epf_interest), rupees(rows.sumOf { it.interest }, compact = true))
+            InfoRow(stringResource(R.string.epf_closing), rupees(display(closing, years), compact = true), emphasis = true)
+            if (needed > 0) Text(stringResource(R.string.epf_of_corpus, Money.pct((closing / needed * 100.0).coerceIn(0.0, 999.0), 0)), style = MaterialTheme.typography.bodySmall)
+        }
+        Text(stringResource(R.string.illustrative_only), style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
     }
 }

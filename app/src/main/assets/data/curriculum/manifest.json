@@ -1,5 +1,5 @@
 {
-  "contentVersion": "2026.10",
+  "contentVersion": "2026.10.2",
   "languages": ["en", "hi"],
   "levelFiles": ["levels/level0.json", "levels/level1.json", "levels/level2.json", "levels/level3.json", "levels/level4.json", "levels/level5.json"],
   "diagnostic": {

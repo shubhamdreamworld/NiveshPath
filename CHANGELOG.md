@@ -1,5 +1,32 @@
 # Changelog
 
+## 1.0.2 — 2026-10-30
+
+Content and completeness release (versionCode 3). No new permissions, no network code, no dependency changes. The CA /
+SEBI-counsel review of tax readings and compliance posture remains the owner's gate before distribution.
+
+- **Hindi lessons, Levels 2 and 3.** All 14 lesson bodies (`curriculum/hi/L2*.md`, `L3*.md`), their 62 quiz items
+  (question, options, explanation) and paired-action labels are now in Hindi, in the style of the existing Level 0–1
+  translations: plain Devanagari, the English term in brackets on first use, acronyms (NAV, SIP, SEBI, TER, XIRR…) in
+  Latin letters, every number, rate, threshold, date and source citation unchanged. `bodyHi` wired in `level2.json`
+  and `level3.json`; curriculum `contentVersion` 2026.10.2. The Learn list no longer shows the "English" tag for these
+  28 lessons when the app language is Hindi.
+- **Term-cover sizing card** on Home (`TermCoverSizer`, previously unit-tested but not on any screen): annual income
+  pre-filled from cash flow / profile and editable, 10× and 20× income shown as a range, "illustrative only" footer,
+  link to the protection lesson. Shown whenever a profile exists; notes when the profile already records term cover.
+- **EPF projection card** on retirement goal detail (`EpfProjection`, previously unit-tested but not on any screen):
+  basic + DA from the profile, current balance, rate (default 8.25 %, labelled provisional) and salary growth editable;
+  total contributions, interest and balance at retirement (nominal/real follows the screen toggle) and the share of
+  the SWR corpus it covers. EPS diversion is stated as not modelled.
+- **Data expiry.** `manifest.json` gains `validUntil` (2026-12-31, the end of the quarter for which the bundled
+  small-savings rates were notified). `DataValidity` is a pure rule; `DataExpiryBanner` shows "Figures valid until …"
+  before the date and a tertiary-container banner after it on Home, Explore and the instrument explorer. The
+  instrument explorer also states that small-savings rates are reset by the Ministry of Finance each quarter. No
+  rate value was changed.
+- Tests: 62 unit tests (was 58): data-expiry rule (boundary, malformed, days left); Levels 0–3 Hindi body length and
+  quiz/option/explanation/paired-action parity; `validUntil` equals the small-savings `ratePeriod` end.
+- Release: `release/NiveshPath-v1.0.2.apk` + `.sha256`, same `InvestPlanner` key.
+
 ## 1.0.1 — 2026-10-23
 
 Independent review release: bug fixes only, no new features, no dependency changes. Details in `docs/REVIEW-v1.0.1.md`.

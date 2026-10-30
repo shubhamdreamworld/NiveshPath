@@ -121,6 +121,27 @@ fun DataStamp(asOf: String, stale: Boolean = false, modifier: Modifier = Modifie
     }
 }
 
+/**
+ * Gentle banner shown once the bundled dataset's `validUntil` date has passed (DataValidity). Below the date it
+ * renders a one-line "valid until" label so the user always knows the figures have an expiry.
+ */
+@Composable
+fun DataExpiryBanner(validUntil: String?, modifier: Modifier = Modifier, today: java.time.LocalDate = java.time.LocalDate.now()) {
+    val status = com.biofield.investplanner.calc.DataValidity.check(validUntil, today)
+    if (status.validUntil == null) return
+    if (status.expired) {
+        Surface(modifier.fillMaxWidth(), color = MaterialTheme.colorScheme.tertiaryContainer, shape = MaterialTheme.shapes.medium) {
+            Text(
+                stringResource(R.string.data_expired_banner, formatIsoDate(validUntil)),
+                style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onTertiaryContainer,
+                modifier = Modifier.padding(horizontal = 12.dp, vertical = 8.dp),
+            )
+        }
+    } else {
+        Text(stringResource(R.string.data_valid_until, formatIsoDate(validUntil)), style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = modifier)
+    }
+}
+
 /** Persistent educational footer for every Explore screen. */
 @Composable
 fun DisclaimerFooter(modifier: Modifier = Modifier, extra: String? = null) {

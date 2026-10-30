@@ -1,22 +1,33 @@
 {
   "id": 3,
-  "title": {"en": "Direct equity, debt and portfolio construction", "hi": "डायरेक्ट इक्विटी, डेट और पोर्टफोलियो निर्माण"},
+  "title": {
+    "en": "Direct equity, debt and portfolio construction",
+    "hi": "डायरेक्ट इक्विटी, डेट और पोर्टफोलियो निर्माण"
+  },
   "description": {
     "en": "Read an annual report and its ratios, understand valuation and its limits, judge quality, learn how bonds and government securities work, see where REITs, gold and SGBs stand, build and rebalance an allocation, and use the capital-gains set-off rules. Completing this level unlocks the factor-index explorer.",
     "hi": "वार्षिक रिपोर्ट और उसके अनुपात पढ़ें, मूल्यांकन और उसकी सीमाएँ समझें, गुणवत्ता का आकलन करें, बॉन्ड और सरकारी प्रतिभूतियों की कार्यप्रणाली जानें, REIT, सोना और SGB की स्थिति देखें, एसेट एलोकेशन बनाएँ और रीबैलेंस करें, और कैपिटल गेन सेट-ऑफ नियमों का उपयोग करें। यह स्तर पूरा करने पर फैक्टर-इंडेक्स एक्सप्लोरर खुलता है।"
   },
-  "unlocks": ["FACTOR_EXPLORER"],
+  "unlocks": [
+    "FACTOR_EXPLORER"
+  ],
   "modules": [
     {
       "id": "L3M1",
-      "title": {"en": "Direct equity", "hi": "डायरेक्ट इक्विटी"},
+      "title": {
+        "en": "Direct equity",
+        "hi": "डायरेक्ट इक्विटी"
+      },
       "lessons": [
         {
           "id": "L3M1L1",
-          "title": {"en": "Reading an annual report and the core ratios", "hi": "वार्षिक रिपोर्ट पढ़ना और मुख्य अनुपात"},
+          "title": {
+            "en": "Reading an annual report and the core ratios",
+            "hi": "वार्षिक रिपोर्ट पढ़ना और मुख्य अनुपात"
+          },
           "minutes": 7,
           "body": "en/L3M1L1.md",
-          "bodyHi": null,
+          "bodyHi": "hi/L3M1L1.md",
           "sources": [
             "https://www.nism.ac.in/curriculum-investment-adviser-level-1",
             "https://zerodha.com/varsity/modules/",
@@ -25,57 +36,128 @@
             "https://www.sahi.com/blogs/ltcg-tax-mutual-funds-stocks-budget-2026"
           ],
           "reviewedOn": "2026-10-23",
-          "triggers": ["FIRST_HOLDING_ADDED"],
-          "pairedAction": {"type": "OPEN_INSTRUMENTS", "label": {"en": "Read the direct-equity card, then log one listed holding", "hi": "डायरेक्ट इक्विटी कार्ड पढ़ें, फिर एक सूचीबद्ध होल्डिंग दर्ज करें"}},
+          "triggers": [
+            "FIRST_HOLDING_ADDED"
+          ],
+          "pairedAction": {
+            "type": "OPEN_INSTRUMENTS",
+            "label": {
+              "en": "Read the direct-equity card, then log one listed holding",
+              "hi": "डायरेक्ट इक्विटी कार्ड पढ़ें, फिर एक सूचीबद्ध होल्डिंग दर्ज करें"
+            }
+          },
           "quiz": [
             {
-              "q": {"en": "Which statement shows cash actually received and paid, split into operating, investing and financing?"},
+              "q": {
+                "en": "Which statement shows cash actually received and paid, split into operating, investing and financing?",
+                "hi": "कौन-सा विवरण वास्तव में मिला और चुकाया गया नकद दिखाता है, जो परिचालन, निवेश और वित्तीय गतिविधियों में बँटा होता है?"
+              },
               "options": [
-                {"en": "Profit and loss statement"},
-                {"en": "Balance sheet"},
-                {"en": "Cash flow statement"}
+                {
+                  "en": "Profit and loss statement",
+                  "hi": "लाभ-हानि विवरण"
+                },
+                {
+                  "en": "Balance sheet",
+                  "hi": "बैलेंस शीट"
+                },
+                {
+                  "en": "Cash flow statement",
+                  "hi": "कैश फ्लो विवरण"
+                }
               ],
               "answer": 2,
-              "explanation": {"en": "The cash flow statement records real cash movements; profit is an accounting measure that can run ahead of cash."}
+              "explanation": {
+                "en": "The cash flow statement records real cash movements; profit is an accounting measure that can run ahead of cash.",
+                "hi": "कैश फ्लो विवरण नकद की असली आवाजाही दर्ज करता है; मुनाफ़ा एक लेखा-माप है जो नकद से आगे चल सकता है।"
+              }
             },
             {
-              "q": {"en": "A company reports a high ROE together with a high debt-to-equity ratio and falling interest coverage. What should you conclude?"},
+              "q": {
+                "en": "A company reports a high ROE together with a high debt-to-equity ratio and falling interest coverage. What should you conclude?",
+                "hi": "एक कंपनी ऊँचे डेट-टू-इक्विटी अनुपात और गिरते ब्याज कवरेज के साथ ऊँचा ROE दिखाती है। आपको क्या निष्कर्ष निकालना चाहिए?"
+              },
               "options": [
-                {"en": "The business is clearly excellent"},
-                {"en": "The high ROE may be driven by borrowing, and a bad year could strain interest payments"},
-                {"en": "Interest coverage is irrelevant when ROE is high"}
+                {
+                  "en": "The business is clearly excellent",
+                  "hi": "कारोबार स्पष्ट रूप से उत्कृष्ट है"
+                },
+                {
+                  "en": "The high ROE may be driven by borrowing, and a bad year could strain interest payments",
+                  "hi": "ऊँचा ROE उधारी से आ रहा हो सकता है, और एक बुरा साल ब्याज चुकाने पर दबाव डाल सकता है"
+                },
+                {
+                  "en": "Interest coverage is irrelevant when ROE is high",
+                  "hi": "ROE ऊँचा हो तो ब्याज कवरेज का कोई मतलब नहीं"
+                }
               ],
               "answer": 1,
-              "explanation": {"en": "Leverage inflates ROE; cross-checking with D/E and interest coverage shows whether the return rests on operations or on debt."}
+              "explanation": {
+                "en": "Leverage inflates ROE; cross-checking with D/E and interest coverage shows whether the return rests on operations or on debt.",
+                "hi": "उधारी ROE को फुला देती है; D/E और ब्याज कवरेज से क्रॉस-चेक करने पर पता चलता है कि रिटर्न परिचालन पर टिका है या कर्ज़ पर।"
+              }
             },
             {
-              "q": {"en": "The lesson says a ratio should be read:"},
+              "q": {
+                "en": "The lesson says a ratio should be read:",
+                "hi": "पाठ के अनुसार किसी अनुपात को पढ़ना चाहिए:"
+              },
               "options": [
-                {"en": "As a single number that ranks companies"},
-                {"en": "Against the company's own trend and its industry peers in the same year"},
-                {"en": "Only when it is below 10"}
+                {
+                  "en": "As a single number that ranks companies",
+                  "hi": "एक अकेले अंक के रूप में जो कंपनियों की रैंकिंग करता है"
+                },
+                {
+                  "en": "Against the company's own trend and its industry peers in the same year",
+                  "hi": "कंपनी के अपने रुझान और उसी साल के उद्योग समकक्षों के मुकाबले"
+                },
+                {
+                  "en": "Only when it is below 10",
+                  "hi": "केवल तब जब वह 10 से नीचे हो"
+                }
               ],
               "answer": 1,
-              "explanation": {"en": "A ratio is a question, not an answer; trend, peers and cross-checks give it meaning."}
+              "explanation": {
+                "en": "A ratio is a question, not an answer; trend, peers and cross-checks give it meaning.",
+                "hi": "अनुपात एक सवाल है, जवाब नहीं; रुझान, समकक्ष और क्रॉस-चेक उसे मतलब देते हैं।"
+              }
             },
             {
-              "q": {"en": "From 1 April 2026, money received in a share buyback is taxed in your hands as:"},
+              "q": {
+                "en": "From 1 April 2026, money received in a share buyback is taxed in your hands as:",
+                "hi": "1 अप्रैल 2026 से शेयर बायबैक में मिला पैसा आपके हाथ में किस रूप में कर योग्य है?"
+              },
               "options": [
-                {"en": "Dividend income"},
-                {"en": "Capital gain"},
-                {"en": "Exempt income"}
+                {
+                  "en": "Dividend income",
+                  "hi": "लाभांश आय"
+                },
+                {
+                  "en": "Capital gain",
+                  "hi": "पूँजीगत लाभ"
+                },
+                {
+                  "en": "Exempt income",
+                  "hi": "कर-मुक्त आय"
+                }
               ],
               "answer": 1,
-              "explanation": {"en": "Budget 2026 moved buyback proceeds from dividend treatment to capital-gains treatment from 1 April 2026."}
+              "explanation": {
+                "en": "Budget 2026 moved buyback proceeds from dividend treatment to capital-gains treatment from 1 April 2026.",
+                "hi": "बजट 2026 ने 1 अप्रैल 2026 से बायबैक की रकम को लाभांश की जगह पूँजीगत लाभ के रूप में कर योग्य बना दिया।"
+              }
             }
           ]
         },
         {
           "id": "L3M1L2",
-          "title": {"en": "Valuation: relative methods vs discounted cash flow", "hi": "मूल्यांकन: तुलनात्मक तरीके बनाम डिस्काउंटेड कैश फ्लो"},
+          "title": {
+            "en": "Valuation: relative methods vs discounted cash flow",
+            "hi": "मूल्यांकन: तुलनात्मक तरीके बनाम डिस्काउंटेड कैश फ्लो"
+          },
           "minutes": 6,
           "body": "en/L3M1L2.md",
-          "bodyHi": null,
+          "bodyHi": "hi/L3M1L2.md",
           "sources": [
             "https://www.nism.ac.in/curriculum-investment-adviser-level-1",
             "https://zerodha.com/varsity/chapter/smart-beta-funds/",
@@ -83,57 +165,128 @@
             "https://www.angelone.in/news/market-updates/sebi-issues-further-clarifications-on-finfluencer-regulations"
           ],
           "reviewedOn": "2026-10-23",
-          "triggers": ["FIRST_EXPLORE_VISIT"],
-          "pairedAction": {"type": "OPEN_MARKET_CONTEXT", "label": {"en": "Read the Nifty 50 P/E tile and its as-of date", "hi": "Nifty 50 P/E टाइल और उसकी तारीख देखें"}},
+          "triggers": [
+            "FIRST_EXPLORE_VISIT"
+          ],
+          "pairedAction": {
+            "type": "OPEN_MARKET_CONTEXT",
+            "label": {
+              "en": "Read the Nifty 50 P/E tile and its as-of date",
+              "hi": "Nifty 50 P/E टाइल और उसकी तारीख देखें"
+            }
+          },
           "quiz": [
             {
-              "q": {"en": "The main weakness of relative valuation is that:"},
+              "q": {
+                "en": "The main weakness of relative valuation is that:",
+                "hi": "तुलनात्मक मूल्यांकन की मुख्य कमज़ोरी यह है कि:"
+              },
               "options": [
-                {"en": "It requires forecasting ten years of cash flows"},
-                {"en": "It only tells you whether a company is cheap relative to peers, who may all be overpriced"},
-                {"en": "It cannot be computed for listed companies"}
+                {
+                  "en": "It requires forecasting ten years of cash flows",
+                  "hi": "इसमें दस साल के कैश फ्लो का पूर्वानुमान लगाना पड़ता है"
+                },
+                {
+                  "en": "It only tells you whether a company is cheap relative to peers, who may all be overpriced",
+                  "hi": "यह केवल बताता है कि कंपनी समकक्षों की तुलना में सस्ती है या नहीं, जबकि सभी समकक्ष महँगे हो सकते हैं"
+                },
+                {
+                  "en": "It cannot be computed for listed companies",
+                  "hi": "इसे सूचीबद्ध कंपनियों के लिए निकाला नहीं जा सकता"
+                }
               ],
               "answer": 1,
-              "explanation": {"en": "Multiples compare a company with its peers or history; if the whole sector is expensive, every company in it can look reasonable."}
+              "explanation": {
+                "en": "Multiples compare a company with its peers or history; if the whole sector is expensive, every company in it can look reasonable.",
+                "hi": "मल्टीपल कंपनी की तुलना उसके समकक्षों या इतिहास से करते हैं; अगर पूरा सेक्टर महँगा है, तो उसकी हर कंपनी उचित दिख सकती है।"
+              }
             },
             {
-              "q": {"en": "In a DCF model, which input typically dominates the result and is known least well?"},
+              "q": {
+                "en": "In a DCF model, which input typically dominates the result and is known least well?",
+                "hi": "DCF मॉडल में कौन-सा इनपुट आम तौर पर नतीजे पर हावी रहता है और जिसके बारे में सबसे कम पता होता है?"
+              },
               "options": [
-                {"en": "The terminal value and the discount rate"},
-                {"en": "Last year's revenue"},
-                {"en": "The number of shares outstanding"}
+                {
+                  "en": "The terminal value and the discount rate",
+                  "hi": "टर्मिनल वैल्यू और डिस्काउंट दर"
+                },
+                {
+                  "en": "Last year's revenue",
+                  "hi": "पिछले साल की आय"
+                },
+                {
+                  "en": "The number of shares outstanding",
+                  "hi": "बकाया शेयरों की संख्या"
+                }
               ],
               "answer": 0,
-              "explanation": {"en": "Small changes in the discount rate or terminal growth move the value a lot, and the terminal value is often most of the total."}
+              "explanation": {
+                "en": "Small changes in the discount rate or terminal growth move the value a lot, and the terminal value is often most of the total.",
+                "hi": "डिस्काउंट दर या टर्मिनल वृद्धि में छोटे बदलाव मूल्य को बहुत हिला देते हैं, और टर्मिनल वैल्यू अक्सर कुल का सबसे बड़ा हिस्सा होती है।"
+              }
             },
             {
-              "q": {"en": "What does NiveshPath's Market Context screen do with the Nifty 50 P/E?"},
+              "q": {
+                "en": "What does NiveshPath's Market Context screen do with the Nifty 50 P/E?",
+                "hi": "NiveshPath की मार्केट कॉन्टेक्स्ट स्क्रीन Nifty 50 P/E के साथ क्या करती है?"
+              },
               "options": [
-                {"en": "Tells you when to buy or sell"},
-                {"en": "Shows where it sits within its own bundled history, with an as-of date and the words 'context, not a signal'"},
-                {"en": "Predicts next year's index level"}
+                {
+                  "en": "Tells you when to buy or sell",
+                  "hi": "बताती है कि कब खरीदें या बेचें"
+                },
+                {
+                  "en": "Shows where it sits within its own bundled history, with an as-of date and the words 'context, not a signal'",
+                  "hi": "दिखाती है कि वह अपने बंडल किए गए इतिहास में कहाँ बैठता है, as-of तारीख़ और 'संदर्भ, संकेत नहीं' शब्दों के साथ"
+                },
+                {
+                  "en": "Predicts next year's index level",
+                  "hi": "अगले साल के इंडेक्स स्तर की भविष्यवाणी करती है"
+                }
               ],
               "answer": 1,
-              "explanation": {"en": "India-specific predictive evidence was not verified, and SEBI's January 2025 clarification bars educators from using recent data to predict trends."}
+              "explanation": {
+                "en": "India-specific predictive evidence was not verified, and SEBI's January 2025 clarification bars educators from using recent data to predict trends.",
+                "hi": "भारत-विशिष्ट भविष्यवाणी के प्रमाण सत्यापित नहीं हुए, और SEBI का जनवरी 2025 का स्पष्टीकरण शिक्षकों को हाल के डेटा से रुझानों की भविष्यवाणी करने से रोकता है।"
+              }
             },
             {
-              "q": {"en": "The 7.5% ten-year G-sec and 10% equity figures used in Indian planning models are:"},
+              "q": {
+                "en": "The 7.5% ten-year G-sec and 10% equity figures used in Indian planning models are:",
+                "hi": "भारतीय प्लानिंग मॉडलों में उपयोग होने वाले 7.5% दस-वर्षीय G-sec और 10% इक्विटी के आँकड़े हैं:"
+              },
               "options": [
-                {"en": "Official SEBI return assumptions"},
-                {"en": "Practitioner conventions, not official figures"},
-                {"en": "Guaranteed returns"}
+                {
+                  "en": "Official SEBI return assumptions",
+                  "hi": "SEBI की आधिकारिक रिटर्न धारणाएँ"
+                },
+                {
+                  "en": "Practitioner conventions, not official figures",
+                  "hi": "पेशेवरों की परंपराएँ, आधिकारिक आँकड़े नहीं"
+                },
+                {
+                  "en": "Guaranteed returns",
+                  "hi": "गारंटीशुदा रिटर्न"
+                }
               ],
               "answer": 1,
-              "explanation": {"en": "No regulator publishes return assumptions; these are conventions from practitioner models, editable in the app's assumptions drawer."}
+              "explanation": {
+                "en": "No regulator publishes return assumptions; these are conventions from practitioner models, editable in the app's assumptions drawer.",
+                "hi": "कोई नियामक रिटर्न धारणाएँ प्रकाशित नहीं करता; ये पेशेवर मॉडलों की परंपराएँ हैं, जिन्हें ऐप के धारणा ड्रॉअर में बदला जा सकता है।"
+              }
             }
           ]
         },
         {
           "id": "L3M1L3",
-          "title": {"en": "Qualitative judgement, and index vs active for direct equity", "hi": "गुणात्मक आकलन, और डायरेक्ट इक्विटी में इंडेक्स बनाम एक्टिव"},
+          "title": {
+            "en": "Qualitative judgement, and index vs active for direct equity",
+            "hi": "गुणात्मक आकलन, और डायरेक्ट इक्विटी में इंडेक्स बनाम एक्टिव"
+          },
           "minutes": 6,
           "body": "en/L3M1L3.md",
-          "bodyHi": null,
+          "bodyHi": "hi/L3M1L3.md",
           "sources": [
             "https://www.nism.ac.in/curriculum-investment-adviser-level-1",
             "https://zerodha.com/varsity/modules/",
@@ -144,48 +297,117 @@
             "https://www.outlookmoney.com/invest/equity/sebi-investor-survey-63-per-cent-households-aware-of-market-products-participation-lags-at-950-per-cent"
           ],
           "reviewedOn": "2026-10-23",
-          "triggers": ["FIRST_HOLDING_ADDED", "FIRST_FO_VIEW"],
-          "pairedAction": {"type": "OPEN_CHECKLIST", "label": {"en": "Complete the pre-investment checklist for direct equity", "hi": "डायरेक्ट इक्विटी के लिए निवेश-पूर्व चेकलिस्ट पूरी करें"}},
+          "triggers": [
+            "FIRST_HOLDING_ADDED",
+            "FIRST_FO_VIEW"
+          ],
+          "pairedAction": {
+            "type": "OPEN_CHECKLIST",
+            "label": {
+              "en": "Complete the pre-investment checklist for direct equity",
+              "hi": "डायरेक्ट इक्विटी के लिए निवेश-पूर्व चेकलिस्ट पूरी करें"
+            }
+          },
           "quiz": [
             {
-              "q": {"en": "What is the test of whether a company really has a moat?"},
+              "q": {
+                "en": "What is the test of whether a company really has a moat?",
+                "hi": "किसी कंपनी के पास सच में मोट है या नहीं, इसकी परीक्षा क्या है?"
+              },
               "options": [
-                {"en": "Management says so in the annual report"},
-                {"en": "Returns on capital stayed high for many years while competitors tried to compete"},
-                {"en": "The share price rose last year"}
+                {
+                  "en": "Management says so in the annual report",
+                  "hi": "प्रबंधन वार्षिक रिपोर्ट में ऐसा कहता है"
+                },
+                {
+                  "en": "Returns on capital stayed high for many years while competitors tried to compete",
+                  "hi": "प्रतिस्पर्धियों की कोशिशों के बीच भी पूँजी पर रिटर्न कई सालों तक ऊँचा रहा"
+                },
+                {
+                  "en": "The share price rose last year",
+                  "hi": "पिछले साल शेयर की कीमत बढ़ी"
+                }
               ],
               "answer": 1,
-              "explanation": {"en": "A moat shows up as persistently high returns on capital through downturns, not as a claim or a recent price move."}
+              "explanation": {
+                "en": "A moat shows up as persistently high returns on capital through downturns, not as a claim or a recent price move.",
+                "hi": "मोट मंदी के बीच भी पूँजी पर लगातार ऊँचे रिटर्न के रूप में दिखता है, किसी दावे या हाल की कीमत की चाल के रूप में नहीं।"
+              }
             },
             {
-              "q": {"en": "Why should you ask where in its sector's cycle a company's five-year record fell?"},
+              "q": {
+                "en": "Why should you ask where in its sector's cycle a company's five-year record fell?",
+                "hi": "आपको यह क्यों पूछना चाहिए कि किसी कंपनी का पाँच साल का रिकॉर्ड उसके सेक्टर के चक्र में कहाँ पड़ा?"
+              },
               "options": [
-                {"en": "Because a record built entirely in an upswing has not been tested"},
-                {"en": "Because cycles do not affect profits"},
-                {"en": "Because SEBI requires it"}
+                {
+                  "en": "Because a record built entirely in an upswing has not been tested",
+                  "hi": "क्योंकि पूरी तरह तेज़ी में बने रिकॉर्ड की परीक्षा नहीं हुई है"
+                },
+                {
+                  "en": "Because cycles do not affect profits",
+                  "hi": "क्योंकि चक्र मुनाफ़े को प्रभावित नहीं करते"
+                },
+                {
+                  "en": "Because SEBI requires it",
+                  "hi": "क्योंकि SEBI इसकी माँग करता है"
+                }
               ],
               "answer": 0,
-              "explanation": {"en": "Cyclical industries swing with the economy; a good run during a boom says little about resilience."}
+              "explanation": {
+                "en": "Cyclical industries swing with the economy; a good run during a boom says little about resilience.",
+                "hi": "चक्रीय उद्योग अर्थव्यवस्था के साथ झूलते हैं; तेज़ी के दौर का अच्छा प्रदर्शन मज़बूती के बारे में बहुत कम बताता है।"
+              }
             },
             {
-              "q": {"en": "Carhart (1997) found that the results:"},
+              "q": {
+                "en": "Carhart (1997) found that the results:",
+                "hi": "Carhart (1997) ने पाया कि नतीजे:"
+              },
               "options": [
-                {"en": "Strongly support the existence of skilled fund managers"},
-                {"en": "Do not support the existence of skilled or informed fund managers"},
-                {"en": "Show star ratings predict winners"}
+                {
+                  "en": "Strongly support the existence of skilled fund managers",
+                  "hi": "कुशल फंड प्रबंधकों के अस्तित्व का मज़बूती से समर्थन करते हैं"
+                },
+                {
+                  "en": "Do not support the existence of skilled or informed fund managers",
+                  "hi": "कुशल या जानकार फंड प्रबंधकों के अस्तित्व का समर्थन नहीं करते"
+                },
+                {
+                  "en": "Show star ratings predict winners",
+                  "hi": "दिखाते हैं कि स्टार रेटिंग विजेताओं की भविष्यवाणी करती है"
+                }
               ],
               "answer": 1,
-              "explanation": {"en": "Factors and expenses explained persistence; the study found no support for manager skill, which frames the index-vs-active question."}
+              "explanation": {
+                "en": "Factors and expenses explained persistence; the study found no support for manager skill, which frames the index-vs-active question.",
+                "hi": "कारकों और खर्चों ने निरंतरता को समझा दिया; अध्ययन को प्रबंधक कौशल का कोई समर्थन नहीं मिला, जो इंडेक्स-बनाम-एक्टिव सवाल का ढाँचा तय करता है।"
+              }
             },
             {
-              "q": {"en": "SEBI's July 2025 study of individual futures-and-options traders found that about:"},
+              "q": {
+                "en": "SEBI's July 2025 study of individual futures-and-options traders found that about:",
+                "hi": "SEBI के जुलाई 2025 के व्यक्तिगत फ्यूचर्स-एंड-ऑप्शंस ट्रेडरों पर अध्ययन में पाया गया कि लगभग:"
+              },
               "options": [
-                {"en": "9% lost money"},
-                {"en": "50% lost money"},
-                {"en": "91% lost money"}
+                {
+                  "en": "9% lost money",
+                  "hi": "9% ने पैसा खोया"
+                },
+                {
+                  "en": "50% lost money",
+                  "hi": "50% ने पैसा खोया"
+                },
+                {
+                  "en": "91% lost money",
+                  "hi": "91% ने पैसा खोया"
+                }
               ],
               "answer": 2,
-              "explanation": {"en": "About 91% of individual F&O traders lost money in FY 2024-25, with net losses of ₹1,05,603 crore; trading is not investing."}
+              "explanation": {
+                "en": "About 91% of individual F&O traders lost money in FY 2024-25, with net losses of ₹1,05,603 crore; trading is not investing.",
+                "hi": "FY 2024-25 में लगभग 91% व्यक्तिगत F&O ट्रेडरों ने पैसा खोया, जिसमें शुद्ध नुकसान ₹1,05,603 करोड़ था; ट्रेडिंग निवेश नहीं है।"
+              }
             }
           ]
         }
@@ -193,14 +415,20 @@
     },
     {
       "id": "L3M2",
-      "title": {"en": "Debt, government bonds and other asset classes", "hi": "डेट, सरकारी बॉन्ड और अन्य एसेट क्लास"},
+      "title": {
+        "en": "Debt, government bonds and other asset classes",
+        "hi": "डेट, सरकारी बॉन्ड और अन्य एसेट क्लास"
+      },
       "lessons": [
         {
           "id": "L3M2L1",
-          "title": {"en": "Bonds: price, yield, duration, credit risk and the yield curve", "hi": "बॉन्ड: कीमत, यील्ड, ड्यूरेशन, क्रेडिट जोखिम और यील्ड कर्व"},
+          "title": {
+            "en": "Bonds: price, yield, duration, credit risk and the yield curve",
+            "hi": "बॉन्ड: कीमत, यील्ड, ड्यूरेशन, क्रेडिट जोखिम और यील्ड कर्व"
+          },
           "minutes": 7,
           "body": "en/L3M2L1.md",
-          "bodyHi": null,
+          "bodyHi": "hi/L3M2L1.md",
           "sources": [
             "https://www.nism.ac.in/curriculum-investment-adviser-level-1",
             "https://zerodha.com/varsity/chapter/investing-in-bonds/",
@@ -210,67 +438,153 @@
             "https://cleartax.in/s/tds-rate-chart"
           ],
           "reviewedOn": "2026-10-23",
-          "triggers": ["FIRST_EXPLORE_VISIT"],
-          "pairedAction": {"type": "OPEN_INSTRUMENTS", "label": {"en": "Match debt-fund duration bands to your nearest goal", "hi": "डेट-फंड ड्यूरेशन बैंड को अपने निकटतम लक्ष्य से मिलाएँ"}},
+          "triggers": [
+            "FIRST_EXPLORE_VISIT"
+          ],
+          "pairedAction": {
+            "type": "OPEN_INSTRUMENTS",
+            "label": {
+              "en": "Match debt-fund duration bands to your nearest goal",
+              "hi": "डेट-फंड ड्यूरेशन बैंड को अपने निकटतम लक्ष्य से मिलाएँ"
+            }
+          },
           "quiz": [
             {
-              "q": {"en": "When market yields rise, the price of an existing fixed-coupon bond:"},
+              "q": {
+                "en": "When market yields rise, the price of an existing fixed-coupon bond:",
+                "hi": "जब बाज़ार की यील्ड बढ़ती है, तो मौजूदा निश्चित-कूपन बॉन्ड की कीमत:"
+              },
               "options": [
-                {"en": "Rises"},
-                {"en": "Falls"},
-                {"en": "Stays the same"}
+                {
+                  "en": "Rises",
+                  "hi": "बढ़ती है"
+                },
+                {
+                  "en": "Falls",
+                  "hi": "गिरती है"
+                },
+                {
+                  "en": "Stays the same",
+                  "hi": "वैसी ही रहती है"
+                }
               ],
               "answer": 1,
-              "explanation": {"en": "The fixed coupon becomes less attractive against new, higher-yielding bonds, so the price falls until the yield is competitive."}
+              "explanation": {
+                "en": "The fixed coupon becomes less attractive against new, higher-yielding bonds, so the price falls until the yield is competitive.",
+                "hi": "निश्चित कूपन नए, ज़्यादा यील्ड वाले बॉन्डों के मुकाबले कम आकर्षक हो जाता है, इसलिए कीमत तब तक गिरती है जब तक यील्ड प्रतिस्पर्धी न हो जाए।"
+              }
             },
             {
-              "q": {"en": "Which number should you use to compare the return of two bonds held to maturity?"},
+              "q": {
+                "en": "Which number should you use to compare the return of two bonds held to maturity?",
+                "hi": "परिपक्वता तक रखे गए दो बॉन्डों के रिटर्न की तुलना के लिए आपको कौन-सा अंक उपयोग करना चाहिए?"
+              },
               "options": [
-                {"en": "Coupon rate"},
-                {"en": "Yield to maturity (YTM)"},
-                {"en": "Face value"}
+                {
+                  "en": "Coupon rate",
+                  "hi": "कूपन दर"
+                },
+                {
+                  "en": "Yield to maturity (YTM)",
+                  "hi": "यील्ड टू मैच्योरिटी (YTM)"
+                },
+                {
+                  "en": "Face value",
+                  "hi": "अंकित मूल्य"
+                }
               ],
               "answer": 1,
-              "explanation": {"en": "YTM counts every coupon and the gain or loss between today's price and face value; the coupon alone ignores the price you pay."}
+              "explanation": {
+                "en": "YTM counts every coupon and the gain or loss between today's price and face value; the coupon alone ignores the price you pay.",
+                "hi": "YTM हर कूपन और आज की कीमत व अंकित मूल्य के बीच का लाभ या हानि गिनता है; अकेला कूपन आपकी चुकाई कीमत को नज़रअंदाज़ करता है।"
+              }
             },
             {
-              "q": {"en": "A fund in SEBI's Long Duration category (Macaulay duration over 7 years) will, compared with a Liquid fund:"},
+              "q": {
+                "en": "A fund in SEBI's Long Duration category (Macaulay duration over 7 years) will, compared with a Liquid fund:",
+                "hi": "SEBI की लॉन्ग ड्यूरेशन श्रेणी (मैकॉले ड्यूरेशन 7 साल से ऊपर) का फंड, लिक्विड फंड की तुलना में:"
+              },
               "options": [
-                {"en": "Swing far more when interest rates move"},
-                {"en": "Swing less when interest rates move"},
-                {"en": "Be unaffected by interest rates"}
+                {
+                  "en": "Swing far more when interest rates move",
+                  "hi": "ब्याज दरें बदलने पर कहीं ज़्यादा झूलेगा"
+                },
+                {
+                  "en": "Swing less when interest rates move",
+                  "hi": "ब्याज दरें बदलने पर कम झूलेगा"
+                },
+                {
+                  "en": "Be unaffected by interest rates",
+                  "hi": "ब्याज दरों से अप्रभावित रहेगा"
+                }
               ],
               "answer": 0,
-              "explanation": {"en": "Duration measures rate sensitivity; longer duration means larger price moves for the same change in yields."}
+              "explanation": {
+                "en": "Duration measures rate sensitivity; longer duration means larger price moves for the same change in yields.",
+                "hi": "ड्यूरेशन दर-संवेदनशीलता मापता है; लंबी ड्यूरेशन का मतलब है यील्ड में समान बदलाव पर कीमत में बड़ी हलचल।"
+              }
             },
             {
-              "q": {"en": "A Credit Risk fund under SEBI's categories must hold at least 65% in:"},
+              "q": {
+                "en": "A Credit Risk fund under SEBI's categories must hold at least 65% in:",
+                "hi": "SEBI की श्रेणियों के तहत क्रेडिट रिस्क फंड को कम से कम 65% किसमें रखना होता है?"
+              },
               "options": [
-                {"en": "Government securities"},
-                {"en": "Papers rated below the highest rating"},
-                {"en": "The highest-rated papers"}
+                {
+                  "en": "Government securities",
+                  "hi": "सरकारी प्रतिभूतियाँ"
+                },
+                {
+                  "en": "Papers rated below the highest rating",
+                  "hi": "सबसे ऊँची रेटिंग से नीचे के पेपर"
+                },
+                {
+                  "en": "The highest-rated papers",
+                  "hi": "सबसे ऊँची रेटिंग वाले पेपर"
+                }
               ],
               "answer": 1,
-              "explanation": {"en": "Credit Risk funds take on lower-rated paper for a higher yield; Corporate Bond funds must hold at least 80% in the highest-rated papers."}
+              "explanation": {
+                "en": "Credit Risk funds take on lower-rated paper for a higher yield; Corporate Bond funds must hold at least 80% in the highest-rated papers.",
+                "hi": "क्रेडिट रिस्क फंड ज़्यादा यील्ड के लिए कम रेटिंग वाले पेपर लेते हैं; कॉरपोरेट बॉन्ड फंड को कम से कम 80% सबसे ऊँची रेटिंग वाले पेपरों में रखना होता है।"
+              }
             },
             {
-              "q": {"en": "Interest on bonds and debentures attracts TDS under Section 193 at:"},
+              "q": {
+                "en": "Interest on bonds and debentures attracts TDS under Section 193 at:",
+                "hi": "बॉन्ड और डिबेंचर पर ब्याज पर धारा 193 के तहत TDS लगता है:"
+              },
               "options": [
-                {"en": "10% once interest exceeds ₹10,000 in a year"},
-                {"en": "20% on all interest"},
-                {"en": "No TDS; interest is tax-free"}
+                {
+                  "en": "10% once interest exceeds ₹10,000 in a year",
+                  "hi": "10%, जब साल में ब्याज ₹10,000 से ज़्यादा हो"
+                },
+                {
+                  "en": "20% on all interest",
+                  "hi": "सभी ब्याज पर 20%"
+                },
+                {
+                  "en": "No TDS; interest is tax-free",
+                  "hi": "कोई TDS नहीं; ब्याज कर-मुक्त है"
+                }
               ],
               "answer": 0,
-              "explanation": {"en": "TDS of 10% applies above the ₹10,000 threshold; the interest itself is taxed at your slab rate."}
+              "explanation": {
+                "en": "TDS of 10% applies above the ₹10,000 threshold; the interest itself is taxed at your slab rate.",
+                "hi": "₹10,000 की सीमा से ऊपर 10% TDS लगता है; ब्याज खुद आपकी स्लैब दर से कर योग्य है।"
+              }
             }
           ]
         },
         {
           "id": "L3M2L2",
-          "title": {"en": "Government bonds for individuals, REITs and InvITs, gold and SGBs", "hi": "व्यक्तियों के लिए सरकारी बॉन्ड, REIT और InvIT, सोना और SGB"},
+          "title": {
+            "en": "Government bonds for individuals, REITs and InvITs, gold and SGBs",
+            "hi": "व्यक्तियों के लिए सरकारी बॉन्ड, REIT और InvIT, सोना और SGB"
+          },
           "minutes": 7,
           "body": "en/L3M2L2.md",
-          "bodyHi": null,
+          "bodyHi": "hi/L3M2L2.md",
           "sources": [
             "https://www.rbi.org.in/Scripts/FAQView.aspx?Id=145",
             "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63065",
@@ -283,58 +597,141 @@
             "https://www.outlookbusiness.com/amp/story/economy-and-policy/govt-likely-to-discontinue-sovereign-gold-bond-schemes-confirms-finance-ministry"
           ],
           "reviewedOn": "2026-10-23",
-          "triggers": ["FIRST_EXPLORE_VISIT"],
-          "pairedAction": {"type": "OPEN_INSTRUMENTS", "label": {"en": "Read the Retail Direct, FRSB and SGB cards", "hi": "रिटेल डायरेक्ट, FRSB और SGB कार्ड पढ़ें"}},
+          "triggers": [
+            "FIRST_EXPLORE_VISIT"
+          ],
+          "pairedAction": {
+            "type": "OPEN_INSTRUMENTS",
+            "label": {
+              "en": "Read the Retail Direct, FRSB and SGB cards",
+              "hi": "रिटेल डायरेक्ट, FRSB और SGB कार्ड पढ़ें"
+            }
+          },
           "quiz": [
             {
-              "q": {"en": "What is the minimum bid for a government security on RBI Retail Direct?"},
+              "q": {
+                "en": "What is the minimum bid for a government security on RBI Retail Direct?",
+                "hi": "RBI Retail Direct पर किसी सरकारी प्रतिभूति के लिए न्यूनतम बोली क्या है?"
+              },
               "options": [
-                {"en": "₹1,000"},
-                {"en": "₹10,000"},
-                {"en": "₹1 lakh"}
+                {
+                  "en": "₹1,000",
+                  "hi": "₹1,000"
+                },
+                {
+                  "en": "₹10,000",
+                  "hi": "₹10,000"
+                },
+                {
+                  "en": "₹1 lakh",
+                  "hi": "₹1 लाख"
+                }
               ],
               "answer": 1,
-              "explanation": {"en": "RBI's FAQ sets the minimum at ₹10,000 (1 gram for SGBs), with no account or bid fees and T+1 settlement."}
+              "explanation": {
+                "en": "RBI's FAQ sets the minimum at ₹10,000 (1 gram for SGBs), with no account or bid fees and T+1 settlement.",
+                "hi": "RBI का FAQ न्यूनतम ₹10,000 (SGB के लिए 1 ग्राम) तय करता है, बिना खाता या बोली शुल्क के और T+1 सेटलमेंट के साथ।"
+              }
             },
             {
-              "q": {"en": "The RBI Floating Rate Savings Bond coupon for July to December 2026 is 8.05% because:"},
+              "q": {
+                "en": "The RBI Floating Rate Savings Bond coupon for July to December 2026 is 8.05% because:",
+                "hi": "जुलाई से दिसंबर 2026 के लिए RBI फ्लोटिंग रेट सेविंग्स बॉन्ड का कूपन 8.05% है, क्योंकि:"
+              },
               "options": [
-                {"en": "It is fixed at issue for 7 years"},
-                {"en": "It equals the NSC rate of 7.70% plus 0.35%, reset every six months"},
-                {"en": "It tracks the repo rate"}
+                {
+                  "en": "It is fixed at issue for 7 years",
+                  "hi": "यह निर्गम के समय 7 साल के लिए तय हो जाता है"
+                },
+                {
+                  "en": "It equals the NSC rate of 7.70% plus 0.35%, reset every six months",
+                  "hi": "यह NSC दर 7.70% जमा 0.35% के बराबर है, जो हर छह महीने रीसेट होता है"
+                },
+                {
+                  "en": "It tracks the repo rate",
+                  "hi": "यह रेपो दर के साथ चलता है"
+                }
               ],
               "answer": 1,
-              "explanation": {"en": "The coupon resets half-yearly to NSC plus 35 basis points; the bond runs 7 years and the interest is fully taxable."}
+              "explanation": {
+                "en": "The coupon resets half-yearly to NSC plus 35 basis points; the bond runs 7 years and the interest is fully taxable.",
+                "hi": "कूपन हर छमाही NSC जमा 35 बेसिस पॉइंट पर रीसेट होता है; बॉन्ड 7 साल चलता है और ब्याज पूरी तरह कर-योग्य है।"
+              }
             },
             {
-              "q": {"en": "Units of a listed REIT or InvIT become long-term for capital-gains tax after:"},
+              "q": {
+                "en": "Units of a listed REIT or InvIT become long-term for capital-gains tax after:",
+                "hi": "सूचीबद्ध REIT या InvIT की यूनिटें पूँजीगत-लाभ कर के लिए दीर्घकालिक कब बनती हैं?"
+              },
               "options": [
-                {"en": "12 months"},
-                {"en": "24 months"},
-                {"en": "36 months"}
+                {
+                  "en": "12 months",
+                  "hi": "12 महीने बाद"
+                },
+                {
+                  "en": "24 months",
+                  "hi": "24 महीने बाद"
+                },
+                {
+                  "en": "36 months",
+                  "hi": "36 महीने बाद"
+                }
               ],
               "answer": 0,
-              "explanation": {"en": "Business-trust units fall under Section 112A with a 12-month threshold; how their distributions are taxed is not covered in bundled data."}
+              "explanation": {
+                "en": "Business-trust units fall under Section 112A with a 12-month threshold; how their distributions are taxed is not covered in bundled data.",
+                "hi": "बिज़नेस-ट्रस्ट यूनिटें धारा 112A के तहत 12 महीने की सीमा के साथ आती हैं; उनके वितरण पर कर कैसे लगता है, यह बंडल किए गए डेटा में नहीं है।"
+              }
             },
             {
-              "q": {"en": "What is the status of new Sovereign Gold Bond issues?"},
+              "q": {
+                "en": "What is the status of new Sovereign Gold Bond issues?",
+                "hi": "नए सॉवरेन गोल्ड बॉन्ड निर्गमों की स्थिति क्या है?"
+              },
               "options": [
-                {"en": "A new tranche opens every quarter"},
-                {"en": "No new tranche has been issued since February 2024 and the Finance Minister indicated the scheme is ending"},
-                {"en": "SGBs were replaced by digital gold"}
+                {
+                  "en": "A new tranche opens every quarter",
+                  "hi": "हर तिमाही एक नई किस्त खुलती है"
+                },
+                {
+                  "en": "No new tranche has been issued since February 2024 and the Finance Minister indicated the scheme is ending",
+                  "hi": "फ़रवरी 2024 के बाद कोई नई किस्त जारी नहीं हुई और वित्त मंत्री ने संकेत दिया कि योजना बंद हो रही है"
+                },
+                {
+                  "en": "SGBs were replaced by digital gold",
+                  "hi": "SGB की जगह डिजिटल गोल्ड ने ले ली"
+                }
               ],
               "answer": 1,
-              "explanation": {"en": "The last tranche was Series IV of 2023-24; existing bonds continue with their 2.5% coupon and 8-year tenure."}
+              "explanation": {
+                "en": "The last tranche was Series IV of 2023-24; existing bonds continue with their 2.5% coupon and 8-year tenure.",
+                "hi": "आख़िरी किस्त 2023-24 की Series IV थी; मौजूदा बॉन्ड अपने 2.5% कूपन और 8 साल की अवधि के साथ जारी रहते हैं।"
+              }
             },
             {
-              "q": {"en": "On the holding period for long-term treatment of secondary-market SGB sales, the bundled sources:"},
+              "q": {
+                "en": "On the holding period for long-term treatment of secondary-market SGB sales, the bundled sources:",
+                "hi": "सेकेंडरी-बाज़ार में SGB बिक्री को दीर्घकालिक मानने की होल्डिंग अवधि पर बंडल किए गए स्रोत:"
+              },
               "options": [
-                {"en": "Agree on 12 months"},
-                {"en": "Agree on 24 months"},
-                {"en": "Conflict (12 vs 24 months), so the app flags it as unverified"}
+                {
+                  "en": "Agree on 12 months",
+                  "hi": "12 महीने पर सहमत हैं"
+                },
+                {
+                  "en": "Agree on 24 months",
+                  "hi": "24 महीने पर सहमत हैं"
+                },
+                {
+                  "en": "Conflict (12 vs 24 months), so the app flags it as unverified",
+                  "hi": "आपस में टकराते हैं (12 बनाम 24 महीने), इसलिए ऐप इसे असत्यापित के रूप में फ़्लैग करता है"
+                }
               ],
               "answer": 2,
-              "explanation": {"en": "Two secondary sources disagree and the official text was not retrieved; confirm with the Income-tax Department before relying on either."}
+              "explanation": {
+                "en": "Two secondary sources disagree and the official text was not retrieved; confirm with the Income-tax Department before relying on either.",
+                "hi": "दो सेकेंडरी स्रोत असहमत हैं और आधिकारिक पाठ प्राप्त नहीं हुआ; किसी पर भरोसा करने से पहले आयकर विभाग से पुष्टि करें।"
+              }
             }
           ]
         }
@@ -342,14 +739,20 @@
     },
     {
       "id": "L3M3",
-      "title": {"en": "Portfolio construction and tax", "hi": "पोर्टफोलियो निर्माण और टैक्स"},
+      "title": {
+        "en": "Portfolio construction and tax",
+        "hi": "पोर्टफोलियो निर्माण और टैक्स"
+      },
       "lessons": [
         {
           "id": "L3M3L1",
-          "title": {"en": "Asset allocation, rebalancing, diversification and the behaviour gap", "hi": "एसेट एलोकेशन, रीबैलेंसिंग, विविधीकरण और व्यवहार-अंतर"},
+          "title": {
+            "en": "Asset allocation, rebalancing, diversification and the behaviour gap",
+            "hi": "एसेट एलोकेशन, रीबैलेंसिंग, विविधीकरण और व्यवहार-अंतर"
+          },
           "minutes": 7,
           "body": "en/L3M3L1.md",
-          "bodyHi": null,
+          "bodyHi": "hi/L3M3L1.md",
           "sources": [
             "https://www.nism.ac.in/curriculum-investment-adviser-level-1",
             "https://www.basunivesh.com/safe-withdrawal-rate-india/",
@@ -360,57 +763,129 @@
             "https://mas360.moneylife.in/article/mf-investors-are-making-lesser-returns-than-their-schemes-finds-axis-mutual-fund/3667.html"
           ],
           "reviewedOn": "2026-10-23",
-          "triggers": ["DRAWDOWN_10", "FIRST_GOAL_CREATED"],
-          "pairedAction": {"type": "OPEN_TEMPLATES", "label": {"en": "Set a target allocation and view your drift", "hi": "लक्ष्य एलोकेशन तय करें और अपना ड्रिफ्ट देखें"}},
+          "triggers": [
+            "DRAWDOWN_10",
+            "FIRST_GOAL_CREATED"
+          ],
+          "pairedAction": {
+            "type": "OPEN_TEMPLATES",
+            "label": {
+              "en": "Set a target allocation and view your drift",
+              "hi": "लक्ष्य एलोकेशन तय करें और अपना ड्रिफ्ट देखें"
+            }
+          },
           "quiz": [
             {
-              "q": {"en": "Strategic asset allocation should change when:"},
+              "q": {
+                "en": "Strategic asset allocation should change when:",
+                "hi": "रणनीतिक परिसंपत्ति आबंटन कब बदलना चाहिए?"
+              },
               "options": [
-                {"en": "The market falls 10%"},
-                {"en": "Your life, goals or horizon change"},
-                {"en": "A new fund category launches"}
+                {
+                  "en": "The market falls 10%",
+                  "hi": "जब बाज़ार 10% गिरे"
+                },
+                {
+                  "en": "Your life, goals or horizon change",
+                  "hi": "जब आपका जीवन, लक्ष्य या अवधि बदले"
+                },
+                {
+                  "en": "A new fund category launches",
+                  "hi": "जब कोई नई फंड श्रेणी लॉन्च हो"
+                }
               ],
               "answer": 1,
-              "explanation": {"en": "The strategic split is set from your goals and capacity for loss; leaning away from it because of market views is tactical allocation."}
+              "explanation": {
+                "en": "The strategic split is set from your goals and capacity for loss; leaning away from it because of market views is tactical allocation.",
+                "hi": "रणनीतिक बँटवारा आपके लक्ष्यों और नुकसान झेलने की क्षमता से तय होता है; बाज़ार की राय के कारण उससे हटना सामरिक आबंटन है।"
+              }
             },
             {
-              "q": {"en": "In Axis MF's 2003 to 2022 study, equity funds returned 19.1% a year. What did the average lump-sum investor in them earn?"},
+              "q": {
+                "en": "In Axis MF's 2003 to 2022 study, equity funds returned 19.1% a year. What did the average lump-sum investor in them earn?",
+                "hi": "Axis MF के 2003 से 2022 के अध्ययन में इक्विटी फंडों ने 19.1% सालाना रिटर्न दिया। उनमें औसत एकमुश्त निवेशक ने क्या कमाया?"
+              },
               "options": [
-                {"en": "19.1%"},
-                {"en": "15.2%"},
-                {"en": "13.8%"}
+                {
+                  "en": "19.1%",
+                  "hi": "19.1%"
+                },
+                {
+                  "en": "15.2%",
+                  "hi": "15.2%"
+                },
+                {
+                  "en": "13.8%",
+                  "hi": "13.8%"
+                }
               ],
               "answer": 2,
-              "explanation": {"en": "Lump-sum investors earned 13.8% and SIP investors 15.2%; the gap came from churn and chasing recent flows."}
+              "explanation": {
+                "en": "Lump-sum investors earned 13.8% and SIP investors 15.2%; the gap came from churn and chasing recent flows.",
+                "hi": "एकमुश्त निवेशकों ने 13.8% और SIP निवेशकों ने 15.2% कमाया; अंतर बार-बार बदलाव और हाल के प्रवाह का पीछा करने से आया।"
+              }
             },
             {
-              "q": {"en": "What does NiveshPath do when your allocation drifts from your chosen template?"},
+              "q": {
+                "en": "What does NiveshPath do when your allocation drifts from your chosen template?",
+                "hi": "जब आपका आबंटन आपके चुने टेम्पलेट से खिसक जाता है, तो NiveshPath क्या करता है?"
+              },
               "options": [
-                {"en": "Tells you to sell the overweight asset"},
-                {"en": "Shows the drift and the tax-if-sold per lot, without instructing any trade"},
-                {"en": "Automatically rebalances your account"}
+                {
+                  "en": "Tells you to sell the overweight asset",
+                  "hi": "आपको ज़्यादा भार वाली परिसंपत्ति बेचने को कहता है"
+                },
+                {
+                  "en": "Shows the drift and the tax-if-sold per lot, without instructing any trade",
+                  "hi": "ड्रिफ्ट और हर लॉट पर बेचने-पर-कर दिखाता है, बिना किसी ट्रेड का निर्देश दिए"
+                },
+                {
+                  "en": "Automatically rebalances your account",
+                  "hi": "आपके खाते को अपने आप री-बैलेंस कर देता है"
+                }
               ],
               "answer": 1,
-              "explanation": {"en": "The app is educational and local-only; it displays drift and tax consequences but never issues buy or sell instructions."}
+              "explanation": {
+                "en": "The app is educational and local-only; it displays drift and tax consequences but never issues buy or sell instructions.",
+                "hi": "ऐप शैक्षिक और केवल-लोकल है; यह ड्रिफ्ट और कर के नतीजे दिखाता है लेकिन कभी खरीदने या बेचने का निर्देश नहीं देता।"
+              }
             },
             {
-              "q": {"en": "Why is comparing a 60/40 portfolio with the Nifty 50 alone a poor benchmark?"},
+              "q": {
+                "en": "Why is comparing a 60/40 portfolio with the Nifty 50 alone a poor benchmark?",
+                "hi": "60/40 पोर्टफ़ोलियो की तुलना अकेले Nifty 50 से करना खराब बेंचमार्क क्यों है?"
+              },
               "options": [
-                {"en": "Because the Nifty 50 has no dividends"},
-                {"en": "Because the yardstick should match the portfolio's target split across asset classes"},
-                {"en": "Because benchmarks are not allowed"}
+                {
+                  "en": "Because the Nifty 50 has no dividends",
+                  "hi": "क्योंकि Nifty 50 में डिविडेंड नहीं होते"
+                },
+                {
+                  "en": "Because the yardstick should match the portfolio's target split across asset classes",
+                  "hi": "क्योंकि पैमाना परिसंपत्ति वर्गों में पोर्टफ़ोलियो के लक्ष्य बँटवारे से मेल खाना चाहिए"
+                },
+                {
+                  "en": "Because benchmarks are not allowed",
+                  "hi": "क्योंकि बेंचमार्क की अनुमति नहीं है"
+                }
               ],
               "answer": 1,
-              "explanation": {"en": "A blended benchmark built from an index per asset class in target weights is the fair test for a mixed portfolio."}
+              "explanation": {
+                "en": "A blended benchmark built from an index per asset class in target weights is the fair test for a mixed portfolio.",
+                "hi": "हर परिसंपत्ति वर्ग के एक सूचकांक से लक्ष्य भार में बना मिश्रित बेंचमार्क ही मिले-जुले पोर्टफ़ोलियो की उचित परीक्षा है।"
+              }
             }
           ]
         },
         {
           "id": "L3M3L2",
-          "title": {"en": "Capital-gains set-off rules and tax-loss harvesting", "hi": "कैपिटल गेन सेट-ऑफ नियम और टैक्स-लॉस हार्वेस्टिंग"},
+          "title": {
+            "en": "Capital-gains set-off rules and tax-loss harvesting",
+            "hi": "कैपिटल गेन सेट-ऑफ नियम और टैक्स-लॉस हार्वेस्टिंग"
+          },
           "minutes": 7,
           "body": "en/L3M3L2.md",
-          "bodyHi": null,
+          "bodyHi": "hi/L3M3L2.md",
           "sources": [
             "https://cleartax.in/s/set-off-carry-forward-capital-losses",
             "https://cleartax.in/s/long-term-capital-gains-ltcg-tax",
@@ -420,58 +895,142 @@
             "https://razorpay.com/learn/union-budget-2026-27-new-tax-rules-highlights-and-more/"
           ],
           "reviewedOn": "2026-10-23",
-          "triggers": ["TAX_SEASON", "DRAWDOWN_10"],
-          "pairedAction": {"type": "OPEN_CAPITAL_GAINS", "label": {"en": "Read the year-to-date gains and losses by lot", "hi": "लॉट-वार वर्ष-दर-तारीख लाभ और हानि देखें"}},
+          "triggers": [
+            "TAX_SEASON",
+            "DRAWDOWN_10"
+          ],
+          "pairedAction": {
+            "type": "OPEN_CAPITAL_GAINS",
+            "label": {
+              "en": "Read the year-to-date gains and losses by lot",
+              "hi": "लॉट-वार वर्ष-दर-तारीख लाभ और हानि देखें"
+            }
+          },
           "quiz": [
             {
-              "q": {"en": "A long-term capital loss can be set off against:"},
+              "q": {
+                "en": "A long-term capital loss can be set off against:",
+                "hi": "दीर्घकालिक पूँजीगत हानि किसके विरुद्ध सेट-ऑफ़ हो सकती है?"
+              },
               "options": [
-                {"en": "Any capital gain, short- or long-term"},
-                {"en": "Only long-term capital gains"},
-                {"en": "Salary income"}
+                {
+                  "en": "Any capital gain, short- or long-term",
+                  "hi": "किसी भी पूँजीगत लाभ, अल्पकालिक या दीर्घकालिक"
+                },
+                {
+                  "en": "Only long-term capital gains",
+                  "hi": "केवल दीर्घकालिक पूँजीगत लाभ"
+                },
+                {
+                  "en": "Salary income",
+                  "hi": "वेतन आय"
+                }
               ],
               "answer": 1,
-              "explanation": {"en": "LTCL offsets only LTCG; STCL can offset either; no capital loss can be set off against salary or other heads."}
+              "explanation": {
+                "en": "LTCL offsets only LTCG; STCL can offset either; no capital loss can be set off against salary or other heads.",
+                "hi": "LTCL केवल LTCG को ऑफ़सेट करती है; STCL दोनों को कर सकती है; कोई भी पूँजीगत हानि वेतन या अन्य आय-शीर्ष के विरुद्ध सेट-ऑफ़ नहीं हो सकती।"
+              }
             },
             {
-              "q": {"en": "For how long can an unused capital loss be carried forward, and what is the condition?"},
+              "q": {
+                "en": "For how long can an unused capital loss be carried forward, and what is the condition?",
+                "hi": "बची हुई पूँजीगत हानि कितने समय तक कैरी-फ़ॉरवर्ड हो सकती है, और शर्त क्या है?"
+              },
               "options": [
-                {"en": "4 years, no condition"},
-                {"en": "8 assessment years, provided the return is filed by the due date"},
-                {"en": "Indefinitely"}
+                {
+                  "en": "4 years, no condition",
+                  "hi": "4 साल, कोई शर्त नहीं"
+                },
+                {
+                  "en": "8 assessment years, provided the return is filed by the due date",
+                  "hi": "8 आकलन वर्ष, बशर्ते रिटर्न नियत तारीख़ तक दाखिल हो"
+                },
+                {
+                  "en": "Indefinitely",
+                  "hi": "अनिश्चित काल तक"
+                }
               ],
               "answer": 1,
-              "explanation": {"en": "Carry-forward runs 8 assessment years but is forfeited if the return is filed late."}
+              "explanation": {
+                "en": "Carry-forward runs 8 assessment years but is forfeited if the return is filed late.",
+                "hi": "कैरी-फ़ॉरवर्ड 8 आकलन वर्ष चलता है, लेकिन रिटर्न देर से दाखिल करने पर छिन जाता है।"
+              }
             },
             {
-              "q": {"en": "You have ₹80,000 of long-term equity gains this year and a lot with a long-term loss. If you sell the lot, what happens to the loss?"},
+              "q": {
+                "en": "You have ₹80,000 of long-term equity gains this year and a lot with a long-term loss. If you sell the lot, what happens to the loss?",
+                "hi": "इस साल आपके पास ₹80,000 का दीर्घकालिक इक्विटी लाभ है और एक लॉट दीर्घकालिक हानि में है। अगर आप वह लॉट बेचें, तो हानि का क्या होगा?"
+              },
               "options": [
-                {"en": "It saves tax immediately at 12.5%"},
-                {"en": "It offsets nothing this year because the gains are already under the ₹1.25 lakh exemption, and it carries forward"},
-                {"en": "It can be set off against salary"}
+                {
+                  "en": "It saves tax immediately at 12.5%",
+                  "hi": "यह तुरंत 12.5% पर कर बचाती है"
+                },
+                {
+                  "en": "It offsets nothing this year because the gains are already under the ₹1.25 lakh exemption, and it carries forward",
+                  "hi": "इस साल यह कुछ ऑफ़सेट नहीं करती क्योंकि लाभ पहले से ₹1.25 लाख छूट के भीतर हैं, और यह आगे चली जाती है"
+                },
+                {
+                  "en": "It can be set off against salary",
+                  "hi": "इसे वेतन के विरुद्ध सेट-ऑफ़ किया जा सकता है"
+                }
               ],
               "answer": 1,
-              "explanation": {"en": "Gains below the exemption are untaxed, so there is nothing to offset; the realised loss simply carries forward."}
+              "explanation": {
+                "en": "Gains below the exemption are untaxed, so there is nothing to offset; the realised loss simply carries forward.",
+                "hi": "छूट से नीचे के लाभ पर कर नहीं है, इसलिए ऑफ़सेट करने को कुछ नहीं; वास्तविक की गई हानि बस कैरी-फ़ॉरवर्ड हो जाती है।"
+              }
             },
             {
-              "q": {"en": "What does the lesson say about rules on buying the same asset back after a tax-loss sale?"},
+              "q": {
+                "en": "What does the lesson say about rules on buying the same asset back after a tax-loss sale?",
+                "hi": "टैक्स-लॉस बिक्री के बाद वही परिसंपत्ति दोबारा खरीदने के नियमों पर पाठ क्या कहता है?"
+              },
               "options": [
-                {"en": "Repurchase is always allowed with no consequence"},
-                {"en": "Repurchase is banned for 30 days"},
-                {"en": "Any such rules are not covered in bundled data; check current law"}
+                {
+                  "en": "Repurchase is always allowed with no consequence",
+                  "hi": "दोबारा खरीद हमेशा बिना किसी नतीजे के मान्य है"
+                },
+                {
+                  "en": "Repurchase is banned for 30 days",
+                  "hi": "दोबारा खरीद 30 दिन के लिए प्रतिबंधित है"
+                },
+                {
+                  "en": "Any such rules are not covered in bundled data; check current law",
+                  "hi": "ऐसे कोई भी नियम बंडल किए गए डेटा में नहीं हैं; वर्तमान कानून देखें"
+                }
               ],
               "answer": 2,
-              "explanation": {"en": "The bundled research did not cover repurchase restrictions, so the app asks you to verify the law rather than assume an outcome."}
+              "explanation": {
+                "en": "The bundled research did not cover repurchase restrictions, so the app asks you to verify the law rather than assume an outcome.",
+                "hi": "बंडल किए गए शोध में दोबारा खरीद की पाबंदियाँ शामिल नहीं थीं, इसलिए ऐप कोई नतीजा मानने के बजाय आपसे कानून की पुष्टि करने को कहता है।"
+              }
             },
             {
-              "q": {"en": "Which costs can eat into the benefit of tax-loss harvesting?"},
+              "q": {
+                "en": "Which costs can eat into the benefit of tax-loss harvesting?",
+                "hi": "कौन-सी लागतें टैक्स-लॉस हार्वेस्टिंग के लाभ को खा सकती हैं?"
+              },
               "options": [
-                {"en": "Exit loads, STT, days out of the market and a larger future gain from the lower repurchase cost"},
-                {"en": "None; the benefit is always pure"},
-                {"en": "Only the brokerage"}
+                {
+                  "en": "Exit loads, STT, days out of the market and a larger future gain from the lower repurchase cost",
+                  "hi": "एग्ज़िट लोड, STT, बाज़ार से बाहर रहे दिन और कम दोबारा-खरीद लागत से भविष्य में बड़ा लाभ"
+                },
+                {
+                  "en": "None; the benefit is always pure",
+                  "hi": "कोई नहीं; लाभ हमेशा शुद्ध होता है"
+                },
+                {
+                  "en": "Only the brokerage",
+                  "hi": "केवल ब्रोकरेज"
+                }
               ],
               "answer": 0,
-              "explanation": {"en": "Harvesting usually defers tax rather than removing it, and the transaction costs are real."}
+              "explanation": {
+                "en": "Harvesting usually defers tax rather than removing it, and the transaction costs are real.",
+                "hi": "हार्वेस्टिंग आम तौर पर कर को हटाने के बजाय टालती है, और लेन-देन की लागतें वास्तविक हैं।"
+              }
             }
           ]
         }
@@ -479,15 +1038,105 @@
     }
   ],
   "glossary": [
-    {"term": {"en": "Price to earnings (P/E)", "hi": "प्राइस-टू-अर्निंग्स (P/E)"}, "definition": {"en": "Share price divided by earnings per share: how many rupees the market pays for one rupee of last year's profit. Comparable only within an industry and against the company's own history."}, "lessonId": "L3M1L1"},
-    {"term": {"en": "Return on equity (ROE)", "hi": "रिटर्न ऑन इक्विटी (ROE)"}, "definition": {"en": "Net profit divided by shareholders' equity: profit earned on the owners' capital. Check whether it rests on operations or on borrowing."}, "lessonId": "L3M1L1"},
-    {"term": {"en": "Discounted cash flow (DCF)", "hi": "डिस्काउंटेड कैश फ्लो (DCF)"}, "definition": {"en": "Valuing a business as the present value of its forecast future cash flows; highly sensitive to the discount rate and terminal value."}, "lessonId": "L3M1L2"},
-    {"term": {"en": "Moat", "hi": "मोट (प्रतिस्पर्धी सुरक्षा)"}, "definition": {"en": "A durable advantage, such as a brand, network, cost edge or licence, that keeps competitors from eroding a company's returns on capital."}, "lessonId": "L3M1L3"},
-    {"term": {"en": "Yield to maturity (YTM)", "hi": "यील्ड टू मैच्योरिटी (YTM)"}, "definition": {"en": "The total annual return earned by buying a bond at today's price and holding it to maturity, counting coupons and the price-to-face-value difference."}, "lessonId": "L3M2L1"},
-    {"term": {"en": "Duration", "hi": "ड्यूरेशन"}, "definition": {"en": "A measure of how much a bond's price changes for a given change in yields; longer maturity and lower coupon increase it."}, "lessonId": "L3M2L1"},
-    {"term": {"en": "Credit spread", "hi": "क्रेडिट स्प्रेड"}, "definition": {"en": "The extra yield a corporate bond offers over a government bond of the same maturity, as compensation for default risk."}, "lessonId": "L3M2L1"},
-    {"term": {"en": "Non-competitive bid", "hi": "गैर-प्रतिस्पर्धी बोली"}, "definition": {"en": "A bid in a government-securities auction that accepts the weighted-average price; the method individuals use on RBI Retail Direct."}, "lessonId": "L3M2L2"},
-    {"term": {"en": "Behaviour gap", "hi": "व्यवहार-अंतर"}, "definition": {"en": "The difference between what a fund returned and what its investors earned, caused by timing, churn and chasing recent flows."}, "lessonId": "L3M3L1"},
-    {"term": {"en": "Set-off", "hi": "सेट-ऑफ"}, "definition": {"en": "Using a capital loss to reduce a taxable capital gain in the same year; STCL against any gain, LTCL only against LTCG."}, "lessonId": "L3M3L2"}
+    {
+      "term": {
+        "en": "Price to earnings (P/E)",
+        "hi": "प्राइस-टू-अर्निंग्स (P/E)"
+      },
+      "definition": {
+        "en": "Share price divided by earnings per share: how many rupees the market pays for one rupee of last year's profit. Comparable only within an industry and against the company's own history."
+      },
+      "lessonId": "L3M1L1"
+    },
+    {
+      "term": {
+        "en": "Return on equity (ROE)",
+        "hi": "रिटर्न ऑन इक्विटी (ROE)"
+      },
+      "definition": {
+        "en": "Net profit divided by shareholders' equity: profit earned on the owners' capital. Check whether it rests on operations or on borrowing."
+      },
+      "lessonId": "L3M1L1"
+    },
+    {
+      "term": {
+        "en": "Discounted cash flow (DCF)",
+        "hi": "डिस्काउंटेड कैश फ्लो (DCF)"
+      },
+      "definition": {
+        "en": "Valuing a business as the present value of its forecast future cash flows; highly sensitive to the discount rate and terminal value."
+      },
+      "lessonId": "L3M1L2"
+    },
+    {
+      "term": {
+        "en": "Moat",
+        "hi": "मोट (प्रतिस्पर्धी सुरक्षा)"
+      },
+      "definition": {
+        "en": "A durable advantage, such as a brand, network, cost edge or licence, that keeps competitors from eroding a company's returns on capital."
+      },
+      "lessonId": "L3M1L3"
+    },
+    {
+      "term": {
+        "en": "Yield to maturity (YTM)",
+        "hi": "यील्ड टू मैच्योरिटी (YTM)"
+      },
+      "definition": {
+        "en": "The total annual return earned by buying a bond at today's price and holding it to maturity, counting coupons and the price-to-face-value difference."
+      },
+      "lessonId": "L3M2L1"
+    },
+    {
+      "term": {
+        "en": "Duration",
+        "hi": "ड्यूरेशन"
+      },
+      "definition": {
+        "en": "A measure of how much a bond's price changes for a given change in yields; longer maturity and lower coupon increase it."
+      },
+      "lessonId": "L3M2L1"
+    },
+    {
+      "term": {
+        "en": "Credit spread",
+        "hi": "क्रेडिट स्प्रेड"
+      },
+      "definition": {
+        "en": "The extra yield a corporate bond offers over a government bond of the same maturity, as compensation for default risk."
+      },
+      "lessonId": "L3M2L1"
+    },
+    {
+      "term": {
+        "en": "Non-competitive bid",
+        "hi": "गैर-प्रतिस्पर्धी बोली"
+      },
+      "definition": {
+        "en": "A bid in a government-securities auction that accepts the weighted-average price; the method individuals use on RBI Retail Direct."
+      },
+      "lessonId": "L3M2L2"
+    },
+    {
+      "term": {
+        "en": "Behaviour gap",
+        "hi": "व्यवहार-अंतर"
+      },
+      "definition": {
+        "en": "The difference between what a fund returned and what its investors earned, caused by timing, churn and chasing recent flows."
+      },
+      "lessonId": "L3M3L1"
+    },
+    {
+      "term": {
+        "en": "Set-off",
+        "hi": "सेट-ऑफ"
+      },
+      "definition": {
+        "en": "Using a capital loss to reduce a taxable capital gain in the same year; STCL against any gain, LTCL only against LTCG."
+      },
+      "lessonId": "L3M3L2"
+    }
   ]
 }

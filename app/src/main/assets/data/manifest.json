@@ -2,6 +2,8 @@
   "datasetVersion": "2026Q4.1",
   "appVersionMin": "1.0.0",
   "asOfDate": "2026-10-23",
+  "validUntil": "2026-12-31",
+  "validUntilNote": "End of the quarter for which the bundled small-savings rates (ratePeriod 2026-10-01/2026-12-31) are published. After this date the app shows a banner; the figures themselves are unchanged until an app update ships a new dataset.",
   "assets": [
     {"name": "rulepacks/FY2025-26.json", "asOf": "2026-10-23", "cadenceDays": 365, "sources": ["https://cleartax.in/s/income-tax-slabs", "https://cleartax.in/s/long-term-capital-gains-ltcg-tax", "https://cleartax.in/s/tds-rate-chart"]},
     {"name": "rulepacks/FY2026-27.json", "asOf": "2026-10-23", "cadenceDays": 365, "sources": ["https://cleartax.in/s/income-tax-slabs", "https://razorpay.com/learn/union-budget-2026-27-new-tax-rules-highlights-and-more/", "https://www.sahi.com/blogs/ltcg-tax-mutual-funds-stocks-budget-2026", "https://www.tatamutualfund.com/blogs/post-budget-2026-new-tax-map-equity-investors"]},

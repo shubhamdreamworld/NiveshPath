@@ -88,6 +88,8 @@ data class GoalDetailState(
     val whatIfStepUp: Double? = null,
     val whatIfYears: Double? = null,
     val computing: Boolean = false,
+    /** From the household profile; seeds the EPF projection card on retirement goals. */
+    val basicDaMonthly: Double = 0.0,
 )
 
 @OptIn(FlowPreview::class)
@@ -96,6 +98,7 @@ class GoalDetailViewModel @Inject constructor(
     savedStateHandle: SavedStateHandle,
     private val goalDao: GoalDao,
     private val prefs: UserPrefs,
+    profileDao: ProfileDao,
 ) : ViewModel() {
     private val goalId: Long = savedStateHandle.get<Long>("goalId") ?: 0L
     private val whatIf = MutableStateFlow(Triple<Double?, Double?, Double?>(null, null, null))
@@ -116,7 +119,7 @@ class GoalDetailViewModel @Inject constructor(
         GoalDetailState(g, c, contributed, years, plans, Inflation.inflate(g.targetAmountToday, g.inflationPct, years), null, emptyList(), s.assumptions, w.first, w.second, w.third)
     }
 
-    val state: StateFlow<GoalDetailState> = combine(base, fanState, swrState, computing) { b, fan, swr, comp -> b.copy(fan = fan, swr = swr, computing = comp) }
+    val state: StateFlow<GoalDetailState> = combine(base, fanState, swrState, computing, profileDao.observe()) { b, fan, swr, comp, p -> b.copy(fan = fan, swr = swr, computing = comp, basicDaMonthly = p?.basicDaMonthly ?: 0.0) }
         .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), GoalDetailState())
 
     init {

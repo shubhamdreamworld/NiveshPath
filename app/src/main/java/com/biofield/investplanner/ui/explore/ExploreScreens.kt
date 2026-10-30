@@ -35,6 +35,7 @@ import com.biofield.investplanner.calc.Money
 import com.biofield.investplanner.ui.AppNav
 import com.biofield.investplanner.ui.common.BarRows
 import com.biofield.investplanner.ui.common.ConventionTag
+import com.biofield.investplanner.ui.common.DataExpiryBanner
 import com.biofield.investplanner.ui.common.DataStamp
 import com.biofield.investplanner.ui.common.DisclaimerFooter
 import com.biofield.investplanner.ui.common.InfoRow
@@ -95,6 +96,7 @@ fun ExploreScreen(nav: AppNav, vm: ExploreViewModel = hiltViewModel()) {
                 Text(stringResource(sub), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
             }
         }
+        item(key = "expiry") { DataExpiryBanner(d.validUntil) }
         item(key = "stamp") { d.marketStamp?.let { DataStamp(it.asOf, it.stale) } }
     }
 }
@@ -194,7 +196,14 @@ fun InstrumentsScreen(nav: AppNav, vm: ExploreViewModel = hiltViewModel()) {
     LazySubScreen(title = stringResource(R.string.instruments_title), nav = nav, footer = { DisclaimerFooter() }) {
         val f = d.instruments
         if (f == null) { item { Text(stringResource(R.string.loading)) }; return@LazySubScreen }
-        item(key = "stamp") { DataStamp(f.asOf, d.instrumentsStamp?.stale ?: false); f.nextExpectedReset?.let { Text(stringResource(R.string.instruments_next_reset, formatIsoDate(it)), style = MaterialTheme.typography.labelSmall) } }
+        item(key = "expiry") { DataExpiryBanner(d.validUntil) }
+        item(key = "stamp") {
+            Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                DataStamp(f.asOf, d.instrumentsStamp?.stale ?: false)
+                f.nextExpectedReset?.let { Text(stringResource(R.string.instruments_next_reset, formatIsoDate(it)), style = MaterialTheme.typography.labelSmall) }
+                Text(stringResource(R.string.instruments_quarterly_note), style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            }
+        }
         item(key = "filters") {
             Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
                 OutlinedTextField(value = query, onValueChange = { query = it }, label = { Text(stringResource(R.string.search)) }, singleLine = true, modifier = Modifier.fillMaxWidth())
