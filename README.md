@@ -69,3 +69,7 @@ Unit tests (JUnit 4, 62 tests): SIP/step-up/goal maths, inflation round-trips, X
 - **Review gate:** the tax readings, the Hindi financial terminology and the compliance posture have not been reviewed by a chartered accountant or SEBI counsel; that review remains the owner's gate before any distribution.
 
 See [`CHANGELOG.md`](CHANGELOG.md), [`docs/REVIEW-v1.0.1.md`](docs/REVIEW-v1.0.1.md), [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) and [`ROADMAP.md`](ROADMAP.md).
+
+## Licence
+
+Meera Ventures' own code is under the MIT License (see LICENSE). Libraries it uses keep their own licences.
